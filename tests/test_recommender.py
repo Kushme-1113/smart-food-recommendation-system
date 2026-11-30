@@ -58,11 +58,19 @@ def test_cold_start_and_impossible_budget_edge_case():
 
 
 def test_price_comparison_and_margin_simulation():
-    rec = FoodRecommender(_sample_catalog())
-    stats, comp = rec.compare_dish_prices("Dosa")
-    assert stats["min_price_inr"] == 80.0
-    assert stats["max_price_inr"] == 110.0
-    assert len(comp) == 2
+    prev_cow = pd.options.mode.copy_on_write
+    pd.options.mode.copy_on_write = True
+    try:
+        rec = FoodRecommender(_sample_catalog())
+        stats, comp = rec.compare_dish_prices("Dosa", area="HSR")
+        assert stats["min_price_inr"] == 110.0
+        assert len(comp) == 1
+        stats_all, comp_all = rec.compare_dish_prices("Dosa")
+        assert stats_all["min_price_inr"] == 80.0
+        assert stats_all["max_price_inr"] == 110.0
+        assert len(comp_all) == 2
+    finally:
+        pd.options.mode.copy_on_write = prev_cow
 
     sim = simulate_order_unit_economics(
         order_value_inr=250.0,

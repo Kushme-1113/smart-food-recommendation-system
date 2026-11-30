@@ -40,16 +40,16 @@ class FoodRecommender:
     ) -> np.ndarray:
         mask = np.ones(len(self.catalog), dtype=bool)
         if max_price is not None:
-            mask &= self.catalog["price_inr"].values <= float(max_price)
+            mask = mask & (self.catalog["price_inr"].to_numpy() <= float(max_price))
         if min_rating is not None:
-            mask &= self.catalog["bayesian_rating"].values >= float(min_rating)
+            mask = mask & (self.catalog["bayesian_rating"].to_numpy() >= float(min_rating))
         if area and area != "All":
-            mask &= self.catalog["area"].str.contains(area, case=False, na=False).values
+            mask = mask & self.catalog["area"].str.contains(area, case=False, na=False, regex=False).to_numpy(dtype=bool)
         if cuisine_filter and cuisine_filter != "All":
-            mask &= (
-                self.catalog["cuisines_text"].str.contains(cuisine_filter, case=False, na=False)
-                | self.catalog["food_category"].str.contains(cuisine_filter, case=False, na=False)
-            ).values
+            mask = mask & (
+                self.catalog["cuisines_text"].str.contains(cuisine_filter, case=False, na=False, regex=False)
+                | self.catalog["food_category"].str.contains(cuisine_filter, case=False, na=False, regex=False)
+            ).to_numpy(dtype=bool)
         return mask
 
     def search(
@@ -65,11 +65,11 @@ class FoodRecommender:
         if query and query.strip():
             q = query.strip()
             q_mask = (
-                self.catalog["dish_name"].str.contains(q, case=False, na=False)
-                | self.catalog["res_name"].str.contains(q, case=False, na=False)
-                | self.catalog["food_category"].str.contains(q, case=False, na=False)
-            ).values
-            mask &= q_mask
+                self.catalog["dish_name"].str.contains(q, case=False, na=False, regex=False)
+                | self.catalog["res_name"].str.contains(q, case=False, na=False, regex=False)
+                | self.catalog["food_category"].str.contains(q, case=False, na=False, regex=False)
+            ).to_numpy(dtype=bool)
+            mask = mask & q_mask
 
         sub = self.catalog[mask].sort_values(
             ["bayesian_rating", "price_inr"], ascending=[False, True]
@@ -188,10 +188,10 @@ class FoodRecommender:
         if preferred_cuisines:
             c_pat = "|".join([c.strip() for c in preferred_cuisines if c and c != "All"])
             if c_pat:
-                mask &= (
+                mask = mask & (
                     self.catalog["cuisines_text"].str.contains(c_pat, case=False, na=False)
                     | self.catalog["food_category"].str.contains(c_pat, case=False, na=False)
-                ).values
+                ).to_numpy(dtype=bool)
 
         sub = self.catalog[mask].copy()
         if sub.empty:
@@ -237,10 +237,12 @@ class FoodRecommender:
             return {"count": 0}, pd.DataFrame()
 
         mask = self.catalog["dish_name"].str.contains(
-            dish_keyword.strip(), case=False, na=False
-        ).values
+            dish_keyword.strip(), case=False, na=False, regex=False
+        ).to_numpy(dtype=bool)
         if area and area != "All":
-            mask &= self.catalog["area"].str.contains(area, case=False, na=False).values
+            mask = mask & self.catalog["area"].str.contains(
+                area, case=False, na=False, regex=False
+            ).to_numpy(dtype=bool)
 
         sub = self.catalog[mask].copy()
         if sub.empty:
