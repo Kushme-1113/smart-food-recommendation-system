@@ -1,0 +1,1201 @@
+item_id,res_name,cuisines_text,rating,rating_count_min,bayesian_rating,cost_for_2_inr,area,offer_text,food_category,dish_name,price_inr
+0,Spice Kitchen (HSR #1),"North Indian, Biryani, Mughlai",4.5,500,4.459,250.0,HSR,20% off up to ₹100,Biryani,Chicken Dum Biryani,251.0
+1,Spice Kitchen (HSR #1),"North Indian, Biryani, Mughlai",4.5,500,4.459,250.0,HSR,20% off up to ₹100,Biryani,Special Chicken Dum Biryani,314.0
+2,Spice Kitchen (HSR #1),"North Indian, Biryani, Mughlai",4.5,500,4.459,250.0,HSR,20% off up to ₹100,Biryani,Mini Chicken Dum Biryani,196.0
+3,Spice Kitchen (HSR #1),"North Indian, Biryani, Mughlai",4.5,500,4.459,250.0,HSR,20% off up to ₹100,Biryani,Veg Paneer Biryani,207.0
+4,Spice Kitchen (HSR #1),"North Indian, Biryani, Mughlai",4.5,500,4.459,250.0,HSR,20% off up to ₹100,Biryani,Special Veg Paneer Biryani,259.0
+5,Spice Kitchen (HSR #1),"North Indian, Biryani, Mughlai",4.5,500,4.459,250.0,HSR,20% off up to ₹100,Biryani,Mini Veg Paneer Biryani,175.0
+6,Spice Kitchen (HSR #1),"North Indian, Biryani, Mughlai",4.5,500,4.459,250.0,HSR,20% off up to ₹100,Main Course,Paneer Butter Masala,240.0
+7,Spice Kitchen (HSR #1),"North Indian, Biryani, Mughlai",4.5,500,4.459,250.0,HSR,20% off up to ₹100,Main Course,Special Paneer Butter Masala,300.0
+8,Spice Kitchen (HSR #1),"North Indian, Biryani, Mughlai",4.5,500,4.459,250.0,HSR,20% off up to ₹100,Main Course,Mini Paneer Butter Masala,187.0
+9,Spice Kitchen (HSR #1),"North Indian, Biryani, Mughlai",4.5,500,4.459,250.0,HSR,20% off up to ₹100,Breads,Butter Naan,175.0
+10,Spice Kitchen (HSR #1),"North Indian, Biryani, Mughlai",4.5,500,4.459,250.0,HSR,20% off up to ₹100,Breads,Special Butter Naan,175.0
+11,Spice Kitchen (HSR #1),"North Indian, Biryani, Mughlai",4.5,500,4.459,250.0,HSR,20% off up to ₹100,Breads,Mini Butter Naan,175.0
+12,Spice Kitchen (HSR #1),"North Indian, Biryani, Mughlai",4.5,500,4.459,250.0,HSR,20% off up to ₹100,Main Course,Dal Makhani,197.0
+13,Spice Kitchen (HSR #1),"North Indian, Biryani, Mughlai",4.5,500,4.459,250.0,HSR,20% off up to ₹100,Main Course,Special Dal Makhani,246.0
+14,Spice Kitchen (HSR #1),"North Indian, Biryani, Mughlai",4.5,500,4.459,250.0,HSR,20% off up to ₹100,Main Course,Mini Dal Makhani,175.0
+15,Spice Kitchen (HSR #1),"North Indian, Biryani, Mughlai",4.5,500,4.459,250.0,HSR,20% off up to ₹100,Breads,Tandoori Roti,175.0
+16,Spice Kitchen (HSR #1),"North Indian, Biryani, Mughlai",4.5,500,4.459,250.0,HSR,20% off up to ₹100,Breads,Special Tandoori Roti,175.0
+17,Spice Kitchen (HSR #1),"North Indian, Biryani, Mughlai",4.5,500,4.459,250.0,HSR,20% off up to ₹100,Breads,Mini Tandoori Roti,175.0
+18,Spice Kitchen (HSR #1),"North Indian, Biryani, Mughlai",4.5,500,4.459,250.0,HSR,20% off up to ₹100,Main Course,Chicken Tikka Masala,284.0
+19,Spice Kitchen (HSR #1),"North Indian, Biryani, Mughlai",4.5,500,4.459,250.0,HSR,20% off up to ₹100,Main Course,Special Chicken Tikka Masala,355.0
+20,Spice Kitchen (HSR #1),"North Indian, Biryani, Mughlai",4.5,500,4.459,250.0,HSR,20% off up to ₹100,Main Course,Mini Chicken Tikka Masala,221.0
+21,Spice Kitchen (HSR #1),"North Indian, Biryani, Mughlai",4.5,500,4.459,250.0,HSR,20% off up to ₹100,Desserts,Gulab Jamun,175.0
+22,Spice Kitchen (HSR #1),"North Indian, Biryani, Mughlai",4.5,500,4.459,250.0,HSR,20% off up to ₹100,Desserts,Special Gulab Jamun,175.0
+23,Spice Kitchen (HSR #1),"North Indian, Biryani, Mughlai",4.5,500,4.459,250.0,HSR,20% off up to ₹100,Desserts,Mini Gulab Jamun,175.0
+24,Udupi Bistro (Indiranagar #1),"South Indian, Beverages",3.9,500,3.914,250.0,Indiranagar,No offer,Dosa,Masala Dosa,175.0
+25,Udupi Bistro (Indiranagar #1),"South Indian, Beverages",3.9,500,3.914,250.0,Indiranagar,No offer,Dosa,Special Masala Dosa,175.0
+26,Udupi Bistro (Indiranagar #1),"South Indian, Beverages",3.9,500,3.914,250.0,Indiranagar,No offer,Dosa,Mini Masala Dosa,175.0
+27,Udupi Bistro (Indiranagar #1),"South Indian, Beverages",3.9,500,3.914,250.0,Indiranagar,No offer,Dosa,Butter Masala Dosa,175.0
+28,Udupi Bistro (Indiranagar #1),"South Indian, Beverages",3.9,500,3.914,250.0,Indiranagar,No offer,Dosa,Special Butter Masala Dosa,175.0
+29,Udupi Bistro (Indiranagar #1),"South Indian, Beverages",3.9,500,3.914,250.0,Indiranagar,No offer,Dosa,Mini Butter Masala Dosa,175.0
+30,Udupi Bistro (Indiranagar #1),"South Indian, Beverages",3.9,500,3.914,250.0,Indiranagar,No offer,Dosa,Mysore Masala Dosa,175.0
+31,Udupi Bistro (Indiranagar #1),"South Indian, Beverages",3.9,500,3.914,250.0,Indiranagar,No offer,Dosa,Special Mysore Masala Dosa,175.0
+32,Udupi Bistro (Indiranagar #1),"South Indian, Beverages",3.9,500,3.914,250.0,Indiranagar,No offer,Dosa,Mini Mysore Masala Dosa,175.0
+33,Udupi Bistro (Indiranagar #1),"South Indian, Beverages",3.9,500,3.914,250.0,Indiranagar,No offer,Breakfast,Idli Vada Combo,175.0
+34,Udupi Bistro (Indiranagar #1),"South Indian, Beverages",3.9,500,3.914,250.0,Indiranagar,No offer,Breakfast,Special Idli Vada Combo,175.0
+35,Udupi Bistro (Indiranagar #1),"South Indian, Beverages",3.9,500,3.914,250.0,Indiranagar,No offer,Breakfast,Mini Idli Vada Combo,175.0
+36,Udupi Bistro (Indiranagar #1),"South Indian, Beverages",3.9,500,3.914,250.0,Indiranagar,No offer,Breakfast,Rava Idli,175.0
+37,Udupi Bistro (Indiranagar #1),"South Indian, Beverages",3.9,500,3.914,250.0,Indiranagar,No offer,Breakfast,Special Rava Idli,175.0
+38,Udupi Bistro (Indiranagar #1),"South Indian, Beverages",3.9,500,3.914,250.0,Indiranagar,No offer,Breakfast,Mini Rava Idli,175.0
+39,Udupi Bistro (Indiranagar #1),"South Indian, Beverages",3.9,500,3.914,250.0,Indiranagar,No offer,Beverages,Filter Coffee,175.0
+40,Udupi Bistro (Indiranagar #1),"South Indian, Beverages",3.9,500,3.914,250.0,Indiranagar,No offer,Beverages,Special Filter Coffee,175.0
+41,Udupi Bistro (Indiranagar #1),"South Indian, Beverages",3.9,500,3.914,250.0,Indiranagar,No offer,Beverages,Mini Filter Coffee,175.0
+42,Udupi Bistro (Indiranagar #1),"South Indian, Beverages",3.9,500,3.914,250.0,Indiranagar,No offer,Rice,Curd Rice,175.0
+43,Udupi Bistro (Indiranagar #1),"South Indian, Beverages",3.9,500,3.914,250.0,Indiranagar,No offer,Rice,Special Curd Rice,175.0
+44,Udupi Bistro (Indiranagar #1),"South Indian, Beverages",3.9,500,3.914,250.0,Indiranagar,No offer,Rice,Mini Curd Rice,175.0
+45,Udupi Bistro (Indiranagar #1),"South Indian, Beverages",3.9,500,3.914,250.0,Indiranagar,No offer,Dosa,Ghee Roast Dosa,175.0
+46,Udupi Bistro (Indiranagar #1),"South Indian, Beverages",3.9,500,3.914,250.0,Indiranagar,No offer,Dosa,Special Ghee Roast Dosa,183.0
+47,Udupi Bistro (Indiranagar #1),"South Indian, Beverages",3.9,500,3.914,250.0,Indiranagar,No offer,Dosa,Mini Ghee Roast Dosa,175.0
+48,Wok Hub (Koramangala #1),"Chinese, Asian, Rice",4.0,20,4.036,500.0,Koramangala,Free delivery on ₹149+,Fried Rice,Veg Fried Rice,179.0
+49,Wok Hub (Koramangala #1),"Chinese, Asian, Rice",4.0,20,4.036,500.0,Koramangala,Free delivery on ₹149+,Fried Rice,Special Veg Fried Rice,223.0
+50,Wok Hub (Koramangala #1),"Chinese, Asian, Rice",4.0,20,4.036,500.0,Koramangala,Free delivery on ₹149+,Fried Rice,Mini Veg Fried Rice,175.0
+51,Wok Hub (Koramangala #1),"Chinese, Asian, Rice",4.0,20,4.036,500.0,Koramangala,Free delivery on ₹149+,Fried Rice,Chicken Fried Rice,226.0
+52,Wok Hub (Koramangala #1),"Chinese, Asian, Rice",4.0,20,4.036,500.0,Koramangala,Free delivery on ₹149+,Fried Rice,Special Chicken Fried Rice,283.0
+53,Wok Hub (Koramangala #1),"Chinese, Asian, Rice",4.0,20,4.036,500.0,Koramangala,Free delivery on ₹149+,Fried Rice,Mini Chicken Fried Rice,176.0
+54,Wok Hub (Koramangala #1),"Chinese, Asian, Rice",4.0,20,4.036,500.0,Koramangala,Free delivery on ₹149+,Noodles,Schezwan Noodles,196.0
+55,Wok Hub (Koramangala #1),"Chinese, Asian, Rice",4.0,20,4.036,500.0,Koramangala,Free delivery on ₹149+,Noodles,Special Schezwan Noodles,246.0
+56,Wok Hub (Koramangala #1),"Chinese, Asian, Rice",4.0,20,4.036,500.0,Koramangala,Free delivery on ₹149+,Noodles,Mini Schezwan Noodles,175.0
+57,Wok Hub (Koramangala #1),"Chinese, Asian, Rice",4.0,20,4.036,500.0,Koramangala,Free delivery on ₹149+,Starters,Paneer Chilli Dry,220.0
+58,Wok Hub (Koramangala #1),"Chinese, Asian, Rice",4.0,20,4.036,500.0,Koramangala,Free delivery on ₹149+,Starters,Special Paneer Chilli Dry,275.0
+59,Wok Hub (Koramangala #1),"Chinese, Asian, Rice",4.0,20,4.036,500.0,Koramangala,Free delivery on ₹149+,Starters,Mini Paneer Chilli Dry,175.0
+60,Wok Hub (Koramangala #1),"Chinese, Asian, Rice",4.0,20,4.036,500.0,Koramangala,Free delivery on ₹149+,Momos,Steamed Veg Momos,175.0
+61,Wok Hub (Koramangala #1),"Chinese, Asian, Rice",4.0,20,4.036,500.0,Koramangala,Free delivery on ₹149+,Momos,Special Steamed Veg Momos,175.0
+62,Wok Hub (Koramangala #1),"Chinese, Asian, Rice",4.0,20,4.036,500.0,Koramangala,Free delivery on ₹149+,Momos,Mini Steamed Veg Momos,175.0
+63,Wok Hub (Koramangala #1),"Chinese, Asian, Rice",4.0,20,4.036,500.0,Koramangala,Free delivery on ₹149+,Momos,Chicken Momos,175.0
+64,Wok Hub (Koramangala #1),"Chinese, Asian, Rice",4.0,20,4.036,500.0,Koramangala,Free delivery on ₹149+,Momos,Special Chicken Momos,201.0
+65,Wok Hub (Koramangala #1),"Chinese, Asian, Rice",4.0,20,4.036,500.0,Koramangala,Free delivery on ₹149+,Momos,Mini Chicken Momos,175.0
+66,Wok Hub (Koramangala #1),"Chinese, Asian, Rice",4.0,20,4.036,500.0,Koramangala,Free delivery on ₹149+,Soups,Hot & Sour Soup,175.0
+67,Wok Hub (Koramangala #1),"Chinese, Asian, Rice",4.0,20,4.036,500.0,Koramangala,Free delivery on ₹149+,Soups,Special Hot & Sour Soup,175.0
+68,Wok Hub (Koramangala #1),"Chinese, Asian, Rice",4.0,20,4.036,500.0,Koramangala,Free delivery on ₹149+,Soups,Mini Hot & Sour Soup,175.0
+69,Wok Hub (Koramangala #1),"Chinese, Asian, Rice",4.0,20,4.036,500.0,Koramangala,Free delivery on ₹149+,Beverages,Lemon Iced Tea,175.0
+70,Wok Hub (Koramangala #1),"Chinese, Asian, Rice",4.0,20,4.036,500.0,Koramangala,Free delivery on ₹149+,Beverages,Special Lemon Iced Tea,175.0
+71,Wok Hub (Koramangala #1),"Chinese, Asian, Rice",4.0,20,4.036,500.0,Koramangala,Free delivery on ₹149+,Beverages,Mini Lemon Iced Tea,175.0
+72,Urban Corner (JP Nagar #1),"Fast Food, Burgers, Beverages",4.3,50,4.175,200.0,JP Nagar,15% off on combos,Burgers,Crispy Veg Burger,175.0
+73,Urban Corner (JP Nagar #1),"Fast Food, Burgers, Beverages",4.3,50,4.175,200.0,JP Nagar,15% off on combos,Burgers,Special Crispy Veg Burger,175.0
+74,Urban Corner (JP Nagar #1),"Fast Food, Burgers, Beverages",4.3,50,4.175,200.0,JP Nagar,15% off on combos,Burgers,Mini Crispy Veg Burger,175.0
+75,Urban Corner (JP Nagar #1),"Fast Food, Burgers, Beverages",4.3,50,4.175,200.0,JP Nagar,15% off on combos,Burgers,Classic Chicken Burger,175.0
+76,Urban Corner (JP Nagar #1),"Fast Food, Burgers, Beverages",4.3,50,4.175,200.0,JP Nagar,15% off on combos,Burgers,Special Classic Chicken Burger,182.0
+77,Urban Corner (JP Nagar #1),"Fast Food, Burgers, Beverages",4.3,50,4.175,200.0,JP Nagar,15% off on combos,Burgers,Mini Classic Chicken Burger,175.0
+78,Urban Corner (JP Nagar #1),"Fast Food, Burgers, Beverages",4.3,50,4.175,200.0,JP Nagar,15% off on combos,Sides,Peri Peri Fries,175.0
+79,Urban Corner (JP Nagar #1),"Fast Food, Burgers, Beverages",4.3,50,4.175,200.0,JP Nagar,15% off on combos,Sides,Special Peri Peri Fries,175.0
+80,Urban Corner (JP Nagar #1),"Fast Food, Burgers, Beverages",4.3,50,4.175,200.0,JP Nagar,15% off on combos,Sides,Mini Peri Peri Fries,175.0
+81,Urban Corner (JP Nagar #1),"Fast Food, Burgers, Beverages",4.3,50,4.175,200.0,JP Nagar,15% off on combos,Burgers,Double Cheese Burger,175.0
+82,Urban Corner (JP Nagar #1),"Fast Food, Burgers, Beverages",4.3,50,4.175,200.0,JP Nagar,15% off on combos,Burgers,Special Double Cheese Burger,219.0
+83,Urban Corner (JP Nagar #1),"Fast Food, Burgers, Beverages",4.3,50,4.175,200.0,JP Nagar,15% off on combos,Burgers,Mini Double Cheese Burger,175.0
+84,Urban Corner (JP Nagar #1),"Fast Food, Burgers, Beverages",4.3,50,4.175,200.0,JP Nagar,15% off on combos,Beverages,Chocolate Thick Shake,175.0
+85,Urban Corner (JP Nagar #1),"Fast Food, Burgers, Beverages",4.3,50,4.175,200.0,JP Nagar,15% off on combos,Beverages,Special Chocolate Thick Shake,175.0
+86,Urban Corner (JP Nagar #1),"Fast Food, Burgers, Beverages",4.3,50,4.175,200.0,JP Nagar,15% off on combos,Beverages,Mini Chocolate Thick Shake,175.0
+87,Urban Corner (JP Nagar #1),"Fast Food, Burgers, Beverages",4.3,50,4.175,200.0,JP Nagar,15% off on combos,Beverages,Cold Coffee,175.0
+88,Urban Corner (JP Nagar #1),"Fast Food, Burgers, Beverages",4.3,50,4.175,200.0,JP Nagar,15% off on combos,Beverages,Special Cold Coffee,175.0
+89,Urban Corner (JP Nagar #1),"Fast Food, Burgers, Beverages",4.3,50,4.175,200.0,JP Nagar,15% off on combos,Beverages,Mini Cold Coffee,175.0
+90,Urban Corner (JP Nagar #1),"Fast Food, Burgers, Beverages",4.3,50,4.175,200.0,JP Nagar,15% off on combos,Sides,Loaded Nachos,175.0
+91,Urban Corner (JP Nagar #1),"Fast Food, Burgers, Beverages",4.3,50,4.175,200.0,JP Nagar,15% off on combos,Sides,Special Loaded Nachos,175.0
+92,Urban Corner (JP Nagar #1),"Fast Food, Burgers, Beverages",4.3,50,4.175,200.0,JP Nagar,15% off on combos,Sides,Mini Loaded Nachos,175.0
+93,Urban Corner (JP Nagar #1),"Fast Food, Burgers, Beverages",4.3,50,4.175,200.0,JP Nagar,15% off on combos,Desserts,Brownie Fudge,175.0
+94,Urban Corner (JP Nagar #1),"Fast Food, Burgers, Beverages",4.3,50,4.175,200.0,JP Nagar,15% off on combos,Desserts,Special Brownie Fudge,175.0
+95,Urban Corner (JP Nagar #1),"Fast Food, Burgers, Beverages",4.3,50,4.175,200.0,JP Nagar,15% off on combos,Desserts,Mini Brownie Fudge,175.0
+96,OvenCraft Point (Whitefield #1),"Italian, Pizza, Pasta",4.5,500,4.459,300.0,Whitefield,No offer,Pizza,Margherita Pizza,236.0
+97,OvenCraft Point (Whitefield #1),"Italian, Pizza, Pasta",4.5,500,4.459,300.0,Whitefield,No offer,Pizza,Special Margherita Pizza,295.0
+98,OvenCraft Point (Whitefield #1),"Italian, Pizza, Pasta",4.5,500,4.459,300.0,Whitefield,No offer,Pizza,Mini Margherita Pizza,184.0
+99,OvenCraft Point (Whitefield #1),"Italian, Pizza, Pasta",4.5,500,4.459,300.0,Whitefield,No offer,Pizza,Farmhouse Veg Pizza,305.0
+100,OvenCraft Point (Whitefield #1),"Italian, Pizza, Pasta",4.5,500,4.459,300.0,Whitefield,No offer,Pizza,Special Farmhouse Veg Pizza,381.0
+101,OvenCraft Point (Whitefield #1),"Italian, Pizza, Pasta",4.5,500,4.459,300.0,Whitefield,No offer,Pizza,Mini Farmhouse Veg Pizza,238.0
+102,OvenCraft Point (Whitefield #1),"Italian, Pizza, Pasta",4.5,500,4.459,300.0,Whitefield,No offer,Pizza,Peri Peri Chicken Pizza,344.0
+103,OvenCraft Point (Whitefield #1),"Italian, Pizza, Pasta",4.5,500,4.459,300.0,Whitefield,No offer,Pizza,Special Peri Peri Chicken Pizza,430.0
+104,OvenCraft Point (Whitefield #1),"Italian, Pizza, Pasta",4.5,500,4.459,300.0,Whitefield,No offer,Pizza,Mini Peri Peri Chicken Pizza,268.0
+105,OvenCraft Point (Whitefield #1),"Italian, Pizza, Pasta",4.5,500,4.459,300.0,Whitefield,No offer,Pasta,White Sauce Penne Pasta,226.0
+106,OvenCraft Point (Whitefield #1),"Italian, Pizza, Pasta",4.5,500,4.459,300.0,Whitefield,No offer,Pasta,Special White Sauce Penne Pasta,283.0
+107,OvenCraft Point (Whitefield #1),"Italian, Pizza, Pasta",4.5,500,4.459,300.0,Whitefield,No offer,Pasta,Mini White Sauce Penne Pasta,176.0
+108,OvenCraft Point (Whitefield #1),"Italian, Pizza, Pasta",4.5,500,4.459,300.0,Whitefield,No offer,Pasta,Arrabbiata Pasta,216.0
+109,OvenCraft Point (Whitefield #1),"Italian, Pizza, Pasta",4.5,500,4.459,300.0,Whitefield,No offer,Pasta,Special Arrabbiata Pasta,270.0
+110,OvenCraft Point (Whitefield #1),"Italian, Pizza, Pasta",4.5,500,4.459,300.0,Whitefield,No offer,Pasta,Mini Arrabbiata Pasta,175.0
+111,OvenCraft Point (Whitefield #1),"Italian, Pizza, Pasta",4.5,500,4.459,300.0,Whitefield,No offer,Sides,Garlic Breadsticks,175.0
+112,OvenCraft Point (Whitefield #1),"Italian, Pizza, Pasta",4.5,500,4.459,300.0,Whitefield,No offer,Sides,Special Garlic Breadsticks,175.0
+113,OvenCraft Point (Whitefield #1),"Italian, Pizza, Pasta",4.5,500,4.459,300.0,Whitefield,No offer,Sides,Mini Garlic Breadsticks,175.0
+114,OvenCraft Point (Whitefield #1),"Italian, Pizza, Pasta",4.5,500,4.459,300.0,Whitefield,No offer,Desserts,Choco Lava Cake,175.0
+115,OvenCraft Point (Whitefield #1),"Italian, Pizza, Pasta",4.5,500,4.459,300.0,Whitefield,No offer,Desserts,Special Choco Lava Cake,175.0
+116,OvenCraft Point (Whitefield #1),"Italian, Pizza, Pasta",4.5,500,4.459,300.0,Whitefield,No offer,Desserts,Mini Choco Lava Cake,175.0
+117,OvenCraft Point (Whitefield #1),"Italian, Pizza, Pasta",4.5,500,4.459,300.0,Whitefield,No offer,Beverages,Mint Mojito,175.0
+118,OvenCraft Point (Whitefield #1),"Italian, Pizza, Pasta",4.5,500,4.459,300.0,Whitefield,No offer,Beverages,Special Mint Mojito,175.0
+119,OvenCraft Point (Whitefield #1),"Italian, Pizza, Pasta",4.5,500,4.459,300.0,Whitefield,No offer,Beverages,Mini Mint Mojito,175.0
+120,Spice Express (BTM Layout #1),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Biryani,Chicken Dum Biryani,242.0
+121,Spice Express (BTM Layout #1),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Biryani,Special Chicken Dum Biryani,303.0
+122,Spice Express (BTM Layout #1),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Biryani,Mini Chicken Dum Biryani,189.0
+123,Spice Express (BTM Layout #1),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Biryani,Veg Paneer Biryani,200.0
+124,Spice Express (BTM Layout #1),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Biryani,Special Veg Paneer Biryani,250.0
+125,Spice Express (BTM Layout #1),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Biryani,Mini Veg Paneer Biryani,175.0
+126,Spice Express (BTM Layout #1),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Main Course,Paneer Butter Masala,232.0
+127,Spice Express (BTM Layout #1),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Main Course,Special Paneer Butter Masala,290.0
+128,Spice Express (BTM Layout #1),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Main Course,Mini Paneer Butter Masala,181.0
+129,Spice Express (BTM Layout #1),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Breads,Butter Naan,175.0
+130,Spice Express (BTM Layout #1),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Breads,Special Butter Naan,175.0
+131,Spice Express (BTM Layout #1),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Breads,Mini Butter Naan,175.0
+132,Spice Express (BTM Layout #1),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Main Course,Dal Makhani,190.0
+133,Spice Express (BTM Layout #1),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Main Course,Special Dal Makhani,237.0
+134,Spice Express (BTM Layout #1),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Main Course,Mini Dal Makhani,175.0
+135,Spice Express (BTM Layout #1),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Breads,Tandoori Roti,175.0
+136,Spice Express (BTM Layout #1),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Breads,Special Tandoori Roti,175.0
+137,Spice Express (BTM Layout #1),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Breads,Mini Tandoori Roti,175.0
+138,Spice Express (BTM Layout #1),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Main Course,Chicken Tikka Masala,274.0
+139,Spice Express (BTM Layout #1),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Main Course,Special Chicken Tikka Masala,342.0
+140,Spice Express (BTM Layout #1),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Main Course,Mini Chicken Tikka Masala,214.0
+141,Spice Express (BTM Layout #1),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Desserts,Gulab Jamun,175.0
+142,Spice Express (BTM Layout #1),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Desserts,Special Gulab Jamun,175.0
+143,Spice Express (BTM Layout #1),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Desserts,Mini Gulab Jamun,175.0
+144,Udupi Cafe (HSR #2),"South Indian, Beverages",4.0,100,4.017,200.0,HSR,20% off up to ₹100,Dosa,Masala Dosa,175.0
+145,Udupi Cafe (HSR #2),"South Indian, Beverages",4.0,100,4.017,200.0,HSR,20% off up to ₹100,Dosa,Special Masala Dosa,175.0
+146,Udupi Cafe (HSR #2),"South Indian, Beverages",4.0,100,4.017,200.0,HSR,20% off up to ₹100,Dosa,Mini Masala Dosa,175.0
+147,Udupi Cafe (HSR #2),"South Indian, Beverages",4.0,100,4.017,200.0,HSR,20% off up to ₹100,Dosa,Butter Masala Dosa,175.0
+148,Udupi Cafe (HSR #2),"South Indian, Beverages",4.0,100,4.017,200.0,HSR,20% off up to ₹100,Dosa,Special Butter Masala Dosa,175.0
+149,Udupi Cafe (HSR #2),"South Indian, Beverages",4.0,100,4.017,200.0,HSR,20% off up to ₹100,Dosa,Mini Butter Masala Dosa,175.0
+150,Udupi Cafe (HSR #2),"South Indian, Beverages",4.0,100,4.017,200.0,HSR,20% off up to ₹100,Dosa,Mysore Masala Dosa,175.0
+151,Udupi Cafe (HSR #2),"South Indian, Beverages",4.0,100,4.017,200.0,HSR,20% off up to ₹100,Dosa,Special Mysore Masala Dosa,175.0
+152,Udupi Cafe (HSR #2),"South Indian, Beverages",4.0,100,4.017,200.0,HSR,20% off up to ₹100,Dosa,Mini Mysore Masala Dosa,175.0
+153,Udupi Cafe (HSR #2),"South Indian, Beverages",4.0,100,4.017,200.0,HSR,20% off up to ₹100,Breakfast,Idli Vada Combo,175.0
+154,Udupi Cafe (HSR #2),"South Indian, Beverages",4.0,100,4.017,200.0,HSR,20% off up to ₹100,Breakfast,Special Idli Vada Combo,175.0
+155,Udupi Cafe (HSR #2),"South Indian, Beverages",4.0,100,4.017,200.0,HSR,20% off up to ₹100,Breakfast,Mini Idli Vada Combo,175.0
+156,Udupi Cafe (HSR #2),"South Indian, Beverages",4.0,100,4.017,200.0,HSR,20% off up to ₹100,Breakfast,Rava Idli,175.0
+157,Udupi Cafe (HSR #2),"South Indian, Beverages",4.0,100,4.017,200.0,HSR,20% off up to ₹100,Breakfast,Special Rava Idli,175.0
+158,Udupi Cafe (HSR #2),"South Indian, Beverages",4.0,100,4.017,200.0,HSR,20% off up to ₹100,Breakfast,Mini Rava Idli,175.0
+159,Udupi Cafe (HSR #2),"South Indian, Beverages",4.0,100,4.017,200.0,HSR,20% off up to ₹100,Beverages,Filter Coffee,175.0
+160,Udupi Cafe (HSR #2),"South Indian, Beverages",4.0,100,4.017,200.0,HSR,20% off up to ₹100,Beverages,Special Filter Coffee,175.0
+161,Udupi Cafe (HSR #2),"South Indian, Beverages",4.0,100,4.017,200.0,HSR,20% off up to ₹100,Beverages,Mini Filter Coffee,175.0
+162,Udupi Cafe (HSR #2),"South Indian, Beverages",4.0,100,4.017,200.0,HSR,20% off up to ₹100,Rice,Curd Rice,175.0
+163,Udupi Cafe (HSR #2),"South Indian, Beverages",4.0,100,4.017,200.0,HSR,20% off up to ₹100,Rice,Special Curd Rice,175.0
+164,Udupi Cafe (HSR #2),"South Indian, Beverages",4.0,100,4.017,200.0,HSR,20% off up to ₹100,Rice,Mini Curd Rice,175.0
+165,Udupi Cafe (HSR #2),"South Indian, Beverages",4.0,100,4.017,200.0,HSR,20% off up to ₹100,Dosa,Ghee Roast Dosa,175.0
+166,Udupi Cafe (HSR #2),"South Indian, Beverages",4.0,100,4.017,200.0,HSR,20% off up to ₹100,Dosa,Special Ghee Roast Dosa,181.0
+167,Udupi Cafe (HSR #2),"South Indian, Beverages",4.0,100,4.017,200.0,HSR,20% off up to ₹100,Dosa,Mini Ghee Roast Dosa,175.0
+168,Wok Darbar (Indiranagar #2),"Chinese, Asian, Rice",4.4,50,4.225,300.0,Indiranagar,Free delivery on ₹149+,Fried Rice,Veg Fried Rice,175.0
+169,Wok Darbar (Indiranagar #2),"Chinese, Asian, Rice",4.4,50,4.225,300.0,Indiranagar,Free delivery on ₹149+,Fried Rice,Special Veg Fried Rice,194.0
+170,Wok Darbar (Indiranagar #2),"Chinese, Asian, Rice",4.4,50,4.225,300.0,Indiranagar,Free delivery on ₹149+,Fried Rice,Mini Veg Fried Rice,175.0
+171,Wok Darbar (Indiranagar #2),"Chinese, Asian, Rice",4.4,50,4.225,300.0,Indiranagar,Free delivery on ₹149+,Fried Rice,Chicken Fried Rice,197.0
+172,Wok Darbar (Indiranagar #2),"Chinese, Asian, Rice",4.4,50,4.225,300.0,Indiranagar,Free delivery on ₹149+,Fried Rice,Special Chicken Fried Rice,246.0
+173,Wok Darbar (Indiranagar #2),"Chinese, Asian, Rice",4.4,50,4.225,300.0,Indiranagar,Free delivery on ₹149+,Fried Rice,Mini Chicken Fried Rice,175.0
+174,Wok Darbar (Indiranagar #2),"Chinese, Asian, Rice",4.4,50,4.225,300.0,Indiranagar,Free delivery on ₹149+,Noodles,Schezwan Noodles,175.0
+175,Wok Darbar (Indiranagar #2),"Chinese, Asian, Rice",4.4,50,4.225,300.0,Indiranagar,Free delivery on ₹149+,Noodles,Special Schezwan Noodles,214.0
+176,Wok Darbar (Indiranagar #2),"Chinese, Asian, Rice",4.4,50,4.225,300.0,Indiranagar,Free delivery on ₹149+,Noodles,Mini Schezwan Noodles,175.0
+177,Wok Darbar (Indiranagar #2),"Chinese, Asian, Rice",4.4,50,4.225,300.0,Indiranagar,Free delivery on ₹149+,Starters,Paneer Chilli Dry,192.0
+178,Wok Darbar (Indiranagar #2),"Chinese, Asian, Rice",4.4,50,4.225,300.0,Indiranagar,Free delivery on ₹149+,Starters,Special Paneer Chilli Dry,240.0
+179,Wok Darbar (Indiranagar #2),"Chinese, Asian, Rice",4.4,50,4.225,300.0,Indiranagar,Free delivery on ₹149+,Starters,Mini Paneer Chilli Dry,175.0
+180,Wok Darbar (Indiranagar #2),"Chinese, Asian, Rice",4.4,50,4.225,300.0,Indiranagar,Free delivery on ₹149+,Momos,Steamed Veg Momos,175.0
+181,Wok Darbar (Indiranagar #2),"Chinese, Asian, Rice",4.4,50,4.225,300.0,Indiranagar,Free delivery on ₹149+,Momos,Special Steamed Veg Momos,175.0
+182,Wok Darbar (Indiranagar #2),"Chinese, Asian, Rice",4.4,50,4.225,300.0,Indiranagar,Free delivery on ₹149+,Momos,Mini Steamed Veg Momos,175.0
+183,Wok Darbar (Indiranagar #2),"Chinese, Asian, Rice",4.4,50,4.225,300.0,Indiranagar,Free delivery on ₹149+,Momos,Chicken Momos,175.0
+184,Wok Darbar (Indiranagar #2),"Chinese, Asian, Rice",4.4,50,4.225,300.0,Indiranagar,Free delivery on ₹149+,Momos,Special Chicken Momos,175.0
+185,Wok Darbar (Indiranagar #2),"Chinese, Asian, Rice",4.4,50,4.225,300.0,Indiranagar,Free delivery on ₹149+,Momos,Mini Chicken Momos,175.0
+186,Wok Darbar (Indiranagar #2),"Chinese, Asian, Rice",4.4,50,4.225,300.0,Indiranagar,Free delivery on ₹149+,Soups,Hot & Sour Soup,175.0
+187,Wok Darbar (Indiranagar #2),"Chinese, Asian, Rice",4.4,50,4.225,300.0,Indiranagar,Free delivery on ₹149+,Soups,Special Hot & Sour Soup,175.0
+188,Wok Darbar (Indiranagar #2),"Chinese, Asian, Rice",4.4,50,4.225,300.0,Indiranagar,Free delivery on ₹149+,Soups,Mini Hot & Sour Soup,175.0
+189,Wok Darbar (Indiranagar #2),"Chinese, Asian, Rice",4.4,50,4.225,300.0,Indiranagar,Free delivery on ₹149+,Beverages,Lemon Iced Tea,175.0
+190,Wok Darbar (Indiranagar #2),"Chinese, Asian, Rice",4.4,50,4.225,300.0,Indiranagar,Free delivery on ₹149+,Beverages,Special Lemon Iced Tea,175.0
+191,Wok Darbar (Indiranagar #2),"Chinese, Asian, Rice",4.4,50,4.225,300.0,Indiranagar,Free delivery on ₹149+,Beverages,Mini Lemon Iced Tea,175.0
+192,Urban Junction (Koramangala #2),"Fast Food, Burgers, Beverages",4.6,100,4.417,500.0,Koramangala,Flat ₹50 off above ₹199,Burgers,Crispy Veg Burger,175.0
+193,Urban Junction (Koramangala #2),"Fast Food, Burgers, Beverages",4.6,100,4.417,500.0,Koramangala,Flat ₹50 off above ₹199,Burgers,Special Crispy Veg Burger,182.0
+194,Urban Junction (Koramangala #2),"Fast Food, Burgers, Beverages",4.6,100,4.417,500.0,Koramangala,Flat ₹50 off above ₹199,Burgers,Mini Crispy Veg Burger,175.0
+195,Urban Junction (Koramangala #2),"Fast Food, Burgers, Beverages",4.6,100,4.417,500.0,Koramangala,Flat ₹50 off above ₹199,Burgers,Classic Chicken Burger,189.0
+196,Urban Junction (Koramangala #2),"Fast Food, Burgers, Beverages",4.6,100,4.417,500.0,Koramangala,Flat ₹50 off above ₹199,Burgers,Special Classic Chicken Burger,236.0
+197,Urban Junction (Koramangala #2),"Fast Food, Burgers, Beverages",4.6,100,4.417,500.0,Koramangala,Flat ₹50 off above ₹199,Burgers,Mini Classic Chicken Burger,175.0
+198,Urban Junction (Koramangala #2),"Fast Food, Burgers, Beverages",4.6,100,4.417,500.0,Koramangala,Flat ₹50 off above ₹199,Sides,Peri Peri Fries,175.0
+199,Urban Junction (Koramangala #2),"Fast Food, Burgers, Beverages",4.6,100,4.417,500.0,Koramangala,Flat ₹50 off above ₹199,Sides,Special Peri Peri Fries,175.0
+200,Urban Junction (Koramangala #2),"Fast Food, Burgers, Beverages",4.6,100,4.417,500.0,Koramangala,Flat ₹50 off above ₹199,Sides,Mini Peri Peri Fries,175.0
+201,Urban Junction (Koramangala #2),"Fast Food, Burgers, Beverages",4.6,100,4.417,500.0,Koramangala,Flat ₹50 off above ₹199,Burgers,Double Cheese Burger,227.0
+202,Urban Junction (Koramangala #2),"Fast Food, Burgers, Beverages",4.6,100,4.417,500.0,Koramangala,Flat ₹50 off above ₹199,Burgers,Special Double Cheese Burger,284.0
+203,Urban Junction (Koramangala #2),"Fast Food, Burgers, Beverages",4.6,100,4.417,500.0,Koramangala,Flat ₹50 off above ₹199,Burgers,Mini Double Cheese Burger,177.0
+204,Urban Junction (Koramangala #2),"Fast Food, Burgers, Beverages",4.6,100,4.417,500.0,Koramangala,Flat ₹50 off above ₹199,Beverages,Chocolate Thick Shake,175.0
+205,Urban Junction (Koramangala #2),"Fast Food, Burgers, Beverages",4.6,100,4.417,500.0,Koramangala,Flat ₹50 off above ₹199,Beverages,Special Chocolate Thick Shake,196.0
+206,Urban Junction (Koramangala #2),"Fast Food, Burgers, Beverages",4.6,100,4.417,500.0,Koramangala,Flat ₹50 off above ₹199,Beverages,Mini Chocolate Thick Shake,175.0
+207,Urban Junction (Koramangala #2),"Fast Food, Burgers, Beverages",4.6,100,4.417,500.0,Koramangala,Flat ₹50 off above ₹199,Beverages,Cold Coffee,175.0
+208,Urban Junction (Koramangala #2),"Fast Food, Burgers, Beverages",4.6,100,4.417,500.0,Koramangala,Flat ₹50 off above ₹199,Beverages,Special Cold Coffee,175.0
+209,Urban Junction (Koramangala #2),"Fast Food, Burgers, Beverages",4.6,100,4.417,500.0,Koramangala,Flat ₹50 off above ₹199,Beverages,Mini Cold Coffee,175.0
+210,Urban Junction (Koramangala #2),"Fast Food, Burgers, Beverages",4.6,100,4.417,500.0,Koramangala,Flat ₹50 off above ₹199,Sides,Loaded Nachos,175.0
+211,Urban Junction (Koramangala #2),"Fast Food, Burgers, Beverages",4.6,100,4.417,500.0,Koramangala,Flat ₹50 off above ₹199,Sides,Special Loaded Nachos,216.0
+212,Urban Junction (Koramangala #2),"Fast Food, Burgers, Beverages",4.6,100,4.417,500.0,Koramangala,Flat ₹50 off above ₹199,Sides,Mini Loaded Nachos,175.0
+213,Urban Junction (Koramangala #2),"Fast Food, Burgers, Beverages",4.6,100,4.417,500.0,Koramangala,Flat ₹50 off above ₹199,Desserts,Brownie Fudge,175.0
+214,Urban Junction (Koramangala #2),"Fast Food, Burgers, Beverages",4.6,100,4.417,500.0,Koramangala,Flat ₹50 off above ₹199,Desserts,Special Brownie Fudge,175.0
+215,Urban Junction (Koramangala #2),"Fast Food, Burgers, Beverages",4.6,100,4.417,500.0,Koramangala,Flat ₹50 off above ₹199,Desserts,Mini Brownie Fudge,175.0
+216,OvenCraft Palace (JP Nagar #2),"Italian, Pizza, Pasta",4.6,50,4.325,200.0,JP Nagar,Free delivery on ₹149+,Pizza,Margherita Pizza,238.0
+217,OvenCraft Palace (JP Nagar #2),"Italian, Pizza, Pasta",4.6,50,4.325,200.0,JP Nagar,Free delivery on ₹149+,Pizza,Special Margherita Pizza,297.0
+218,OvenCraft Palace (JP Nagar #2),"Italian, Pizza, Pasta",4.6,50,4.325,200.0,JP Nagar,Free delivery on ₹149+,Pizza,Mini Margherita Pizza,185.0
+219,OvenCraft Palace (JP Nagar #2),"Italian, Pizza, Pasta",4.6,50,4.325,200.0,JP Nagar,Free delivery on ₹149+,Pizza,Farmhouse Veg Pizza,307.0
+220,OvenCraft Palace (JP Nagar #2),"Italian, Pizza, Pasta",4.6,50,4.325,200.0,JP Nagar,Free delivery on ₹149+,Pizza,Special Farmhouse Veg Pizza,384.0
+221,OvenCraft Palace (JP Nagar #2),"Italian, Pizza, Pasta",4.6,50,4.325,200.0,JP Nagar,Free delivery on ₹149+,Pizza,Mini Farmhouse Veg Pizza,239.0
+222,OvenCraft Palace (JP Nagar #2),"Italian, Pizza, Pasta",4.6,50,4.325,200.0,JP Nagar,Free delivery on ₹149+,Pizza,Peri Peri Chicken Pizza,346.0
+223,OvenCraft Palace (JP Nagar #2),"Italian, Pizza, Pasta",4.6,50,4.325,200.0,JP Nagar,Free delivery on ₹149+,Pizza,Special Peri Peri Chicken Pizza,433.0
+224,OvenCraft Palace (JP Nagar #2),"Italian, Pizza, Pasta",4.6,50,4.325,200.0,JP Nagar,Free delivery on ₹149+,Pizza,Mini Peri Peri Chicken Pizza,270.0
+225,OvenCraft Palace (JP Nagar #2),"Italian, Pizza, Pasta",4.6,50,4.325,200.0,JP Nagar,Free delivery on ₹149+,Pasta,White Sauce Penne Pasta,228.0
+226,OvenCraft Palace (JP Nagar #2),"Italian, Pizza, Pasta",4.6,50,4.325,200.0,JP Nagar,Free delivery on ₹149+,Pasta,Special White Sauce Penne Pasta,285.0
+227,OvenCraft Palace (JP Nagar #2),"Italian, Pizza, Pasta",4.6,50,4.325,200.0,JP Nagar,Free delivery on ₹149+,Pasta,Mini White Sauce Penne Pasta,178.0
+228,OvenCraft Palace (JP Nagar #2),"Italian, Pizza, Pasta",4.6,50,4.325,200.0,JP Nagar,Free delivery on ₹149+,Pasta,Arrabbiata Pasta,218.0
+229,OvenCraft Palace (JP Nagar #2),"Italian, Pizza, Pasta",4.6,50,4.325,200.0,JP Nagar,Free delivery on ₹149+,Pasta,Special Arrabbiata Pasta,272.0
+230,OvenCraft Palace (JP Nagar #2),"Italian, Pizza, Pasta",4.6,50,4.325,200.0,JP Nagar,Free delivery on ₹149+,Pasta,Mini Arrabbiata Pasta,175.0
+231,OvenCraft Palace (JP Nagar #2),"Italian, Pizza, Pasta",4.6,50,4.325,200.0,JP Nagar,Free delivery on ₹149+,Sides,Garlic Breadsticks,175.0
+232,OvenCraft Palace (JP Nagar #2),"Italian, Pizza, Pasta",4.6,50,4.325,200.0,JP Nagar,Free delivery on ₹149+,Sides,Special Garlic Breadsticks,175.0
+233,OvenCraft Palace (JP Nagar #2),"Italian, Pizza, Pasta",4.6,50,4.325,200.0,JP Nagar,Free delivery on ₹149+,Sides,Mini Garlic Breadsticks,175.0
+234,OvenCraft Palace (JP Nagar #2),"Italian, Pizza, Pasta",4.6,50,4.325,200.0,JP Nagar,Free delivery on ₹149+,Desserts,Choco Lava Cake,175.0
+235,OvenCraft Palace (JP Nagar #2),"Italian, Pizza, Pasta",4.6,50,4.325,200.0,JP Nagar,Free delivery on ₹149+,Desserts,Special Choco Lava Cake,175.0
+236,OvenCraft Palace (JP Nagar #2),"Italian, Pizza, Pasta",4.6,50,4.325,200.0,JP Nagar,Free delivery on ₹149+,Desserts,Mini Choco Lava Cake,175.0
+237,OvenCraft Palace (JP Nagar #2),"Italian, Pizza, Pasta",4.6,50,4.325,200.0,JP Nagar,Free delivery on ₹149+,Beverages,Mint Mojito,175.0
+238,OvenCraft Palace (JP Nagar #2),"Italian, Pizza, Pasta",4.6,50,4.325,200.0,JP Nagar,Free delivery on ₹149+,Beverages,Special Mint Mojito,175.0
+239,OvenCraft Palace (JP Nagar #2),"Italian, Pizza, Pasta",4.6,50,4.325,200.0,JP Nagar,Free delivery on ₹149+,Beverages,Mini Mint Mojito,175.0
+240,Spice Kitchen (Whitefield #2),"North Indian, Biryani, Mughlai",4.1,50,4.075,300.0,Whitefield,Free delivery on ₹149+,Biryani,Chicken Dum Biryani,264.0
+241,Spice Kitchen (Whitefield #2),"North Indian, Biryani, Mughlai",4.1,50,4.075,300.0,Whitefield,Free delivery on ₹149+,Biryani,Special Chicken Dum Biryani,330.0
+242,Spice Kitchen (Whitefield #2),"North Indian, Biryani, Mughlai",4.1,50,4.075,300.0,Whitefield,Free delivery on ₹149+,Biryani,Mini Chicken Dum Biryani,206.0
+243,Spice Kitchen (Whitefield #2),"North Indian, Biryani, Mughlai",4.1,50,4.075,300.0,Whitefield,Free delivery on ₹149+,Biryani,Veg Paneer Biryani,218.0
+244,Spice Kitchen (Whitefield #2),"North Indian, Biryani, Mughlai",4.1,50,4.075,300.0,Whitefield,Free delivery on ₹149+,Biryani,Special Veg Paneer Biryani,273.0
+245,Spice Kitchen (Whitefield #2),"North Indian, Biryani, Mughlai",4.1,50,4.075,300.0,Whitefield,Free delivery on ₹149+,Biryani,Mini Veg Paneer Biryani,175.0
+246,Spice Kitchen (Whitefield #2),"North Indian, Biryani, Mughlai",4.1,50,4.075,300.0,Whitefield,Free delivery on ₹149+,Main Course,Paneer Butter Masala,253.0
+247,Spice Kitchen (Whitefield #2),"North Indian, Biryani, Mughlai",4.1,50,4.075,300.0,Whitefield,Free delivery on ₹149+,Main Course,Special Paneer Butter Masala,316.0
+248,Spice Kitchen (Whitefield #2),"North Indian, Biryani, Mughlai",4.1,50,4.075,300.0,Whitefield,Free delivery on ₹149+,Main Course,Mini Paneer Butter Masala,197.0
+249,Spice Kitchen (Whitefield #2),"North Indian, Biryani, Mughlai",4.1,50,4.075,300.0,Whitefield,Free delivery on ₹149+,Breads,Butter Naan,175.0
+250,Spice Kitchen (Whitefield #2),"North Indian, Biryani, Mughlai",4.1,50,4.075,300.0,Whitefield,Free delivery on ₹149+,Breads,Special Butter Naan,175.0
+251,Spice Kitchen (Whitefield #2),"North Indian, Biryani, Mughlai",4.1,50,4.075,300.0,Whitefield,Free delivery on ₹149+,Breads,Mini Butter Naan,175.0
+252,Spice Kitchen (Whitefield #2),"North Indian, Biryani, Mughlai",4.1,50,4.075,300.0,Whitefield,Free delivery on ₹149+,Main Course,Dal Makhani,207.0
+253,Spice Kitchen (Whitefield #2),"North Indian, Biryani, Mughlai",4.1,50,4.075,300.0,Whitefield,Free delivery on ₹149+,Main Course,Special Dal Makhani,258.0
+254,Spice Kitchen (Whitefield #2),"North Indian, Biryani, Mughlai",4.1,50,4.075,300.0,Whitefield,Free delivery on ₹149+,Main Course,Mini Dal Makhani,175.0
+255,Spice Kitchen (Whitefield #2),"North Indian, Biryani, Mughlai",4.1,50,4.075,300.0,Whitefield,Free delivery on ₹149+,Breads,Tandoori Roti,175.0
+256,Spice Kitchen (Whitefield #2),"North Indian, Biryani, Mughlai",4.1,50,4.075,300.0,Whitefield,Free delivery on ₹149+,Breads,Special Tandoori Roti,175.0
+257,Spice Kitchen (Whitefield #2),"North Indian, Biryani, Mughlai",4.1,50,4.075,300.0,Whitefield,Free delivery on ₹149+,Breads,Mini Tandoori Roti,175.0
+258,Spice Kitchen (Whitefield #2),"North Indian, Biryani, Mughlai",4.1,50,4.075,300.0,Whitefield,Free delivery on ₹149+,Main Course,Chicken Tikka Masala,299.0
+259,Spice Kitchen (Whitefield #2),"North Indian, Biryani, Mughlai",4.1,50,4.075,300.0,Whitefield,Free delivery on ₹149+,Main Course,Special Chicken Tikka Masala,373.0
+260,Spice Kitchen (Whitefield #2),"North Indian, Biryani, Mughlai",4.1,50,4.075,300.0,Whitefield,Free delivery on ₹149+,Main Course,Mini Chicken Tikka Masala,233.0
+261,Spice Kitchen (Whitefield #2),"North Indian, Biryani, Mughlai",4.1,50,4.075,300.0,Whitefield,Free delivery on ₹149+,Desserts,Gulab Jamun,175.0
+262,Spice Kitchen (Whitefield #2),"North Indian, Biryani, Mughlai",4.1,50,4.075,300.0,Whitefield,Free delivery on ₹149+,Desserts,Special Gulab Jamun,175.0
+263,Spice Kitchen (Whitefield #2),"North Indian, Biryani, Mughlai",4.1,50,4.075,300.0,Whitefield,Free delivery on ₹149+,Desserts,Mini Gulab Jamun,175.0
+264,Udupi Bistro (BTM Layout #2),"South Indian, Beverages",4.0,1000,4.002,250.0,BTM Layout,15% off on combos,Dosa,Masala Dosa,175.0
+265,Udupi Bistro (BTM Layout #2),"South Indian, Beverages",4.0,1000,4.002,250.0,BTM Layout,15% off on combos,Dosa,Special Masala Dosa,175.0
+266,Udupi Bistro (BTM Layout #2),"South Indian, Beverages",4.0,1000,4.002,250.0,BTM Layout,15% off on combos,Dosa,Mini Masala Dosa,175.0
+267,Udupi Bistro (BTM Layout #2),"South Indian, Beverages",4.0,1000,4.002,250.0,BTM Layout,15% off on combos,Dosa,Butter Masala Dosa,175.0
+268,Udupi Bistro (BTM Layout #2),"South Indian, Beverages",4.0,1000,4.002,250.0,BTM Layout,15% off on combos,Dosa,Special Butter Masala Dosa,175.0
+269,Udupi Bistro (BTM Layout #2),"South Indian, Beverages",4.0,1000,4.002,250.0,BTM Layout,15% off on combos,Dosa,Mini Butter Masala Dosa,175.0
+270,Udupi Bistro (BTM Layout #2),"South Indian, Beverages",4.0,1000,4.002,250.0,BTM Layout,15% off on combos,Dosa,Mysore Masala Dosa,175.0
+271,Udupi Bistro (BTM Layout #2),"South Indian, Beverages",4.0,1000,4.002,250.0,BTM Layout,15% off on combos,Dosa,Special Mysore Masala Dosa,175.0
+272,Udupi Bistro (BTM Layout #2),"South Indian, Beverages",4.0,1000,4.002,250.0,BTM Layout,15% off on combos,Dosa,Mini Mysore Masala Dosa,175.0
+273,Udupi Bistro (BTM Layout #2),"South Indian, Beverages",4.0,1000,4.002,250.0,BTM Layout,15% off on combos,Breakfast,Idli Vada Combo,175.0
+274,Udupi Bistro (BTM Layout #2),"South Indian, Beverages",4.0,1000,4.002,250.0,BTM Layout,15% off on combos,Breakfast,Special Idli Vada Combo,175.0
+275,Udupi Bistro (BTM Layout #2),"South Indian, Beverages",4.0,1000,4.002,250.0,BTM Layout,15% off on combos,Breakfast,Mini Idli Vada Combo,175.0
+276,Udupi Bistro (BTM Layout #2),"South Indian, Beverages",4.0,1000,4.002,250.0,BTM Layout,15% off on combos,Breakfast,Rava Idli,175.0
+277,Udupi Bistro (BTM Layout #2),"South Indian, Beverages",4.0,1000,4.002,250.0,BTM Layout,15% off on combos,Breakfast,Special Rava Idli,175.0
+278,Udupi Bistro (BTM Layout #2),"South Indian, Beverages",4.0,1000,4.002,250.0,BTM Layout,15% off on combos,Breakfast,Mini Rava Idli,175.0
+279,Udupi Bistro (BTM Layout #2),"South Indian, Beverages",4.0,1000,4.002,250.0,BTM Layout,15% off on combos,Beverages,Filter Coffee,175.0
+280,Udupi Bistro (BTM Layout #2),"South Indian, Beverages",4.0,1000,4.002,250.0,BTM Layout,15% off on combos,Beverages,Special Filter Coffee,175.0
+281,Udupi Bistro (BTM Layout #2),"South Indian, Beverages",4.0,1000,4.002,250.0,BTM Layout,15% off on combos,Beverages,Mini Filter Coffee,175.0
+282,Udupi Bistro (BTM Layout #2),"South Indian, Beverages",4.0,1000,4.002,250.0,BTM Layout,15% off on combos,Rice,Curd Rice,175.0
+283,Udupi Bistro (BTM Layout #2),"South Indian, Beverages",4.0,1000,4.002,250.0,BTM Layout,15% off on combos,Rice,Special Curd Rice,175.0
+284,Udupi Bistro (BTM Layout #2),"South Indian, Beverages",4.0,1000,4.002,250.0,BTM Layout,15% off on combos,Rice,Mini Curd Rice,175.0
+285,Udupi Bistro (BTM Layout #2),"South Indian, Beverages",4.0,1000,4.002,250.0,BTM Layout,15% off on combos,Dosa,Ghee Roast Dosa,175.0
+286,Udupi Bistro (BTM Layout #2),"South Indian, Beverages",4.0,1000,4.002,250.0,BTM Layout,15% off on combos,Dosa,Special Ghee Roast Dosa,175.0
+287,Udupi Bistro (BTM Layout #2),"South Indian, Beverages",4.0,1000,4.002,250.0,BTM Layout,15% off on combos,Dosa,Mini Ghee Roast Dosa,175.0
+288,Wok Hub (HSR #3),"Chinese, Asian, Rice",4.1,250,4.092,250.0,HSR,Flat ₹50 off above ₹199,Fried Rice,Veg Fried Rice,175.0
+289,Wok Hub (HSR #3),"Chinese, Asian, Rice",4.1,250,4.092,250.0,HSR,Flat ₹50 off above ₹199,Fried Rice,Special Veg Fried Rice,175.0
+290,Wok Hub (HSR #3),"Chinese, Asian, Rice",4.1,250,4.092,250.0,HSR,Flat ₹50 off above ₹199,Fried Rice,Mini Veg Fried Rice,175.0
+291,Wok Hub (HSR #3),"Chinese, Asian, Rice",4.1,250,4.092,250.0,HSR,Flat ₹50 off above ₹199,Fried Rice,Chicken Fried Rice,175.0
+292,Wok Hub (HSR #3),"Chinese, Asian, Rice",4.1,250,4.092,250.0,HSR,Flat ₹50 off above ₹199,Fried Rice,Special Chicken Fried Rice,205.0
+293,Wok Hub (HSR #3),"Chinese, Asian, Rice",4.1,250,4.092,250.0,HSR,Flat ₹50 off above ₹199,Fried Rice,Mini Chicken Fried Rice,175.0
+294,Wok Hub (HSR #3),"Chinese, Asian, Rice",4.1,250,4.092,250.0,HSR,Flat ₹50 off above ₹199,Noodles,Schezwan Noodles,175.0
+295,Wok Hub (HSR #3),"Chinese, Asian, Rice",4.1,250,4.092,250.0,HSR,Flat ₹50 off above ₹199,Noodles,Special Schezwan Noodles,178.0
+296,Wok Hub (HSR #3),"Chinese, Asian, Rice",4.1,250,4.092,250.0,HSR,Flat ₹50 off above ₹199,Noodles,Mini Schezwan Noodles,175.0
+297,Wok Hub (HSR #3),"Chinese, Asian, Rice",4.1,250,4.092,250.0,HSR,Flat ₹50 off above ₹199,Starters,Paneer Chilli Dry,175.0
+298,Wok Hub (HSR #3),"Chinese, Asian, Rice",4.1,250,4.092,250.0,HSR,Flat ₹50 off above ₹199,Starters,Special Paneer Chilli Dry,199.0
+299,Wok Hub (HSR #3),"Chinese, Asian, Rice",4.1,250,4.092,250.0,HSR,Flat ₹50 off above ₹199,Starters,Mini Paneer Chilli Dry,175.0
+300,Wok Hub (HSR #3),"Chinese, Asian, Rice",4.1,250,4.092,250.0,HSR,Flat ₹50 off above ₹199,Momos,Steamed Veg Momos,175.0
+301,Wok Hub (HSR #3),"Chinese, Asian, Rice",4.1,250,4.092,250.0,HSR,Flat ₹50 off above ₹199,Momos,Special Steamed Veg Momos,175.0
+302,Wok Hub (HSR #3),"Chinese, Asian, Rice",4.1,250,4.092,250.0,HSR,Flat ₹50 off above ₹199,Momos,Mini Steamed Veg Momos,175.0
+303,Wok Hub (HSR #3),"Chinese, Asian, Rice",4.1,250,4.092,250.0,HSR,Flat ₹50 off above ₹199,Momos,Chicken Momos,175.0
+304,Wok Hub (HSR #3),"Chinese, Asian, Rice",4.1,250,4.092,250.0,HSR,Flat ₹50 off above ₹199,Momos,Special Chicken Momos,175.0
+305,Wok Hub (HSR #3),"Chinese, Asian, Rice",4.1,250,4.092,250.0,HSR,Flat ₹50 off above ₹199,Momos,Mini Chicken Momos,175.0
+306,Wok Hub (HSR #3),"Chinese, Asian, Rice",4.1,250,4.092,250.0,HSR,Flat ₹50 off above ₹199,Soups,Hot & Sour Soup,175.0
+307,Wok Hub (HSR #3),"Chinese, Asian, Rice",4.1,250,4.092,250.0,HSR,Flat ₹50 off above ₹199,Soups,Special Hot & Sour Soup,175.0
+308,Wok Hub (HSR #3),"Chinese, Asian, Rice",4.1,250,4.092,250.0,HSR,Flat ₹50 off above ₹199,Soups,Mini Hot & Sour Soup,175.0
+309,Wok Hub (HSR #3),"Chinese, Asian, Rice",4.1,250,4.092,250.0,HSR,Flat ₹50 off above ₹199,Beverages,Lemon Iced Tea,175.0
+310,Wok Hub (HSR #3),"Chinese, Asian, Rice",4.1,250,4.092,250.0,HSR,Flat ₹50 off above ₹199,Beverages,Special Lemon Iced Tea,175.0
+311,Wok Hub (HSR #3),"Chinese, Asian, Rice",4.1,250,4.092,250.0,HSR,Flat ₹50 off above ₹199,Beverages,Mini Lemon Iced Tea,175.0
+312,Urban Corner (Indiranagar #3),"Fast Food, Burgers, Beverages",3.8,20,3.979,200.0,Indiranagar,Free delivery on ₹149+,Burgers,Crispy Veg Burger,175.0
+313,Urban Corner (Indiranagar #3),"Fast Food, Burgers, Beverages",3.8,20,3.979,200.0,Indiranagar,Free delivery on ₹149+,Burgers,Special Crispy Veg Burger,175.0
+314,Urban Corner (Indiranagar #3),"Fast Food, Burgers, Beverages",3.8,20,3.979,200.0,Indiranagar,Free delivery on ₹149+,Burgers,Mini Crispy Veg Burger,175.0
+315,Urban Corner (Indiranagar #3),"Fast Food, Burgers, Beverages",3.8,20,3.979,200.0,Indiranagar,Free delivery on ₹149+,Burgers,Classic Chicken Burger,175.0
+316,Urban Corner (Indiranagar #3),"Fast Food, Burgers, Beverages",3.8,20,3.979,200.0,Indiranagar,Free delivery on ₹149+,Burgers,Special Classic Chicken Burger,197.0
+317,Urban Corner (Indiranagar #3),"Fast Food, Burgers, Beverages",3.8,20,3.979,200.0,Indiranagar,Free delivery on ₹149+,Burgers,Mini Classic Chicken Burger,175.0
+318,Urban Corner (Indiranagar #3),"Fast Food, Burgers, Beverages",3.8,20,3.979,200.0,Indiranagar,Free delivery on ₹149+,Sides,Peri Peri Fries,175.0
+319,Urban Corner (Indiranagar #3),"Fast Food, Burgers, Beverages",3.8,20,3.979,200.0,Indiranagar,Free delivery on ₹149+,Sides,Special Peri Peri Fries,175.0
+320,Urban Corner (Indiranagar #3),"Fast Food, Burgers, Beverages",3.8,20,3.979,200.0,Indiranagar,Free delivery on ₹149+,Sides,Mini Peri Peri Fries,175.0
+321,Urban Corner (Indiranagar #3),"Fast Food, Burgers, Beverages",3.8,20,3.979,200.0,Indiranagar,Free delivery on ₹149+,Burgers,Double Cheese Burger,190.0
+322,Urban Corner (Indiranagar #3),"Fast Food, Burgers, Beverages",3.8,20,3.979,200.0,Indiranagar,Free delivery on ₹149+,Burgers,Special Double Cheese Burger,237.0
+323,Urban Corner (Indiranagar #3),"Fast Food, Burgers, Beverages",3.8,20,3.979,200.0,Indiranagar,Free delivery on ₹149+,Burgers,Mini Double Cheese Burger,175.0
+324,Urban Corner (Indiranagar #3),"Fast Food, Burgers, Beverages",3.8,20,3.979,200.0,Indiranagar,Free delivery on ₹149+,Beverages,Chocolate Thick Shake,175.0
+325,Urban Corner (Indiranagar #3),"Fast Food, Burgers, Beverages",3.8,20,3.979,200.0,Indiranagar,Free delivery on ₹149+,Beverages,Special Chocolate Thick Shake,175.0
+326,Urban Corner (Indiranagar #3),"Fast Food, Burgers, Beverages",3.8,20,3.979,200.0,Indiranagar,Free delivery on ₹149+,Beverages,Mini Chocolate Thick Shake,175.0
+327,Urban Corner (Indiranagar #3),"Fast Food, Burgers, Beverages",3.8,20,3.979,200.0,Indiranagar,Free delivery on ₹149+,Beverages,Cold Coffee,175.0
+328,Urban Corner (Indiranagar #3),"Fast Food, Burgers, Beverages",3.8,20,3.979,200.0,Indiranagar,Free delivery on ₹149+,Beverages,Special Cold Coffee,175.0
+329,Urban Corner (Indiranagar #3),"Fast Food, Burgers, Beverages",3.8,20,3.979,200.0,Indiranagar,Free delivery on ₹149+,Beverages,Mini Cold Coffee,175.0
+330,Urban Corner (Indiranagar #3),"Fast Food, Burgers, Beverages",3.8,20,3.979,200.0,Indiranagar,Free delivery on ₹149+,Sides,Loaded Nachos,175.0
+331,Urban Corner (Indiranagar #3),"Fast Food, Burgers, Beverages",3.8,20,3.979,200.0,Indiranagar,Free delivery on ₹149+,Sides,Special Loaded Nachos,180.0
+332,Urban Corner (Indiranagar #3),"Fast Food, Burgers, Beverages",3.8,20,3.979,200.0,Indiranagar,Free delivery on ₹149+,Sides,Mini Loaded Nachos,175.0
+333,Urban Corner (Indiranagar #3),"Fast Food, Burgers, Beverages",3.8,20,3.979,200.0,Indiranagar,Free delivery on ₹149+,Desserts,Brownie Fudge,175.0
+334,Urban Corner (Indiranagar #3),"Fast Food, Burgers, Beverages",3.8,20,3.979,200.0,Indiranagar,Free delivery on ₹149+,Desserts,Special Brownie Fudge,175.0
+335,Urban Corner (Indiranagar #3),"Fast Food, Burgers, Beverages",3.8,20,3.979,200.0,Indiranagar,Free delivery on ₹149+,Desserts,Mini Brownie Fudge,175.0
+336,OvenCraft Point (Koramangala #3),"Italian, Pizza, Pasta",4.2,1000,4.193,400.0,Koramangala,Flat ₹50 off above ₹199,Pizza,Margherita Pizza,247.0
+337,OvenCraft Point (Koramangala #3),"Italian, Pizza, Pasta",4.2,1000,4.193,400.0,Koramangala,Flat ₹50 off above ₹199,Pizza,Special Margherita Pizza,309.0
+338,OvenCraft Point (Koramangala #3),"Italian, Pizza, Pasta",4.2,1000,4.193,400.0,Koramangala,Flat ₹50 off above ₹199,Pizza,Mini Margherita Pizza,193.0
+339,OvenCraft Point (Koramangala #3),"Italian, Pizza, Pasta",4.2,1000,4.193,400.0,Koramangala,Flat ₹50 off above ₹199,Pizza,Farmhouse Veg Pizza,320.0
+340,OvenCraft Point (Koramangala #3),"Italian, Pizza, Pasta",4.2,1000,4.193,400.0,Koramangala,Flat ₹50 off above ₹199,Pizza,Special Farmhouse Veg Pizza,399.0
+341,OvenCraft Point (Koramangala #3),"Italian, Pizza, Pasta",4.2,1000,4.193,400.0,Koramangala,Flat ₹50 off above ₹199,Pizza,Mini Farmhouse Veg Pizza,249.0
+342,OvenCraft Point (Koramangala #3),"Italian, Pizza, Pasta",4.2,1000,4.193,400.0,Koramangala,Flat ₹50 off above ₹199,Pizza,Peri Peri Chicken Pizza,361.0
+343,OvenCraft Point (Koramangala #3),"Italian, Pizza, Pasta",4.2,1000,4.193,400.0,Koramangala,Flat ₹50 off above ₹199,Pizza,Special Peri Peri Chicken Pizza,451.0
+344,OvenCraft Point (Koramangala #3),"Italian, Pizza, Pasta",4.2,1000,4.193,400.0,Koramangala,Flat ₹50 off above ₹199,Pizza,Mini Peri Peri Chicken Pizza,281.0
+345,OvenCraft Point (Koramangala #3),"Italian, Pizza, Pasta",4.2,1000,4.193,400.0,Koramangala,Flat ₹50 off above ₹199,Pasta,White Sauce Penne Pasta,237.0
+346,OvenCraft Point (Koramangala #3),"Italian, Pizza, Pasta",4.2,1000,4.193,400.0,Koramangala,Flat ₹50 off above ₹199,Pasta,Special White Sauce Penne Pasta,296.0
+347,OvenCraft Point (Koramangala #3),"Italian, Pizza, Pasta",4.2,1000,4.193,400.0,Koramangala,Flat ₹50 off above ₹199,Pasta,Mini White Sauce Penne Pasta,185.0
+348,OvenCraft Point (Koramangala #3),"Italian, Pizza, Pasta",4.2,1000,4.193,400.0,Koramangala,Flat ₹50 off above ₹199,Pasta,Arrabbiata Pasta,227.0
+349,OvenCraft Point (Koramangala #3),"Italian, Pizza, Pasta",4.2,1000,4.193,400.0,Koramangala,Flat ₹50 off above ₹199,Pasta,Special Arrabbiata Pasta,283.0
+350,OvenCraft Point (Koramangala #3),"Italian, Pizza, Pasta",4.2,1000,4.193,400.0,Koramangala,Flat ₹50 off above ₹199,Pasta,Mini Arrabbiata Pasta,177.0
+351,OvenCraft Point (Koramangala #3),"Italian, Pizza, Pasta",4.2,1000,4.193,400.0,Koramangala,Flat ₹50 off above ₹199,Sides,Garlic Breadsticks,175.0
+352,OvenCraft Point (Koramangala #3),"Italian, Pizza, Pasta",4.2,1000,4.193,400.0,Koramangala,Flat ₹50 off above ₹199,Sides,Special Garlic Breadsticks,175.0
+353,OvenCraft Point (Koramangala #3),"Italian, Pizza, Pasta",4.2,1000,4.193,400.0,Koramangala,Flat ₹50 off above ₹199,Sides,Mini Garlic Breadsticks,175.0
+354,OvenCraft Point (Koramangala #3),"Italian, Pizza, Pasta",4.2,1000,4.193,400.0,Koramangala,Flat ₹50 off above ₹199,Desserts,Choco Lava Cake,175.0
+355,OvenCraft Point (Koramangala #3),"Italian, Pizza, Pasta",4.2,1000,4.193,400.0,Koramangala,Flat ₹50 off above ₹199,Desserts,Special Choco Lava Cake,175.0
+356,OvenCraft Point (Koramangala #3),"Italian, Pizza, Pasta",4.2,1000,4.193,400.0,Koramangala,Flat ₹50 off above ₹199,Desserts,Mini Choco Lava Cake,175.0
+357,OvenCraft Point (Koramangala #3),"Italian, Pizza, Pasta",4.2,1000,4.193,400.0,Koramangala,Flat ₹50 off above ₹199,Beverages,Mint Mojito,175.0
+358,OvenCraft Point (Koramangala #3),"Italian, Pizza, Pasta",4.2,1000,4.193,400.0,Koramangala,Flat ₹50 off above ₹199,Beverages,Special Mint Mojito,175.0
+359,OvenCraft Point (Koramangala #3),"Italian, Pizza, Pasta",4.2,1000,4.193,400.0,Koramangala,Flat ₹50 off above ₹199,Beverages,Mini Mint Mojito,175.0
+360,Spice Express (JP Nagar #3),"North Indian, Biryani, Mughlai",4.4,1000,4.383,200.0,JP Nagar,20% off up to ₹100,Biryani,Chicken Dum Biryani,257.0
+361,Spice Express (JP Nagar #3),"North Indian, Biryani, Mughlai",4.4,1000,4.383,200.0,JP Nagar,20% off up to ₹100,Biryani,Special Chicken Dum Biryani,321.0
+362,Spice Express (JP Nagar #3),"North Indian, Biryani, Mughlai",4.4,1000,4.383,200.0,JP Nagar,20% off up to ₹100,Biryani,Mini Chicken Dum Biryani,200.0
+363,Spice Express (JP Nagar #3),"North Indian, Biryani, Mughlai",4.4,1000,4.383,200.0,JP Nagar,20% off up to ₹100,Biryani,Veg Paneer Biryani,212.0
+364,Spice Express (JP Nagar #3),"North Indian, Biryani, Mughlai",4.4,1000,4.383,200.0,JP Nagar,20% off up to ₹100,Biryani,Special Veg Paneer Biryani,265.0
+365,Spice Express (JP Nagar #3),"North Indian, Biryani, Mughlai",4.4,1000,4.383,200.0,JP Nagar,20% off up to ₹100,Biryani,Mini Veg Paneer Biryani,175.0
+366,Spice Express (JP Nagar #3),"North Indian, Biryani, Mughlai",4.4,1000,4.383,200.0,JP Nagar,20% off up to ₹100,Main Course,Paneer Butter Masala,246.0
+367,Spice Express (JP Nagar #3),"North Indian, Biryani, Mughlai",4.4,1000,4.383,200.0,JP Nagar,20% off up to ₹100,Main Course,Special Paneer Butter Masala,307.0
+368,Spice Express (JP Nagar #3),"North Indian, Biryani, Mughlai",4.4,1000,4.383,200.0,JP Nagar,20% off up to ₹100,Main Course,Mini Paneer Butter Masala,192.0
+369,Spice Express (JP Nagar #3),"North Indian, Biryani, Mughlai",4.4,1000,4.383,200.0,JP Nagar,20% off up to ₹100,Breads,Butter Naan,175.0
+370,Spice Express (JP Nagar #3),"North Indian, Biryani, Mughlai",4.4,1000,4.383,200.0,JP Nagar,20% off up to ₹100,Breads,Special Butter Naan,175.0
+371,Spice Express (JP Nagar #3),"North Indian, Biryani, Mughlai",4.4,1000,4.383,200.0,JP Nagar,20% off up to ₹100,Breads,Mini Butter Naan,175.0
+372,Spice Express (JP Nagar #3),"North Indian, Biryani, Mughlai",4.4,1000,4.383,200.0,JP Nagar,20% off up to ₹100,Main Course,Dal Makhani,201.0
+373,Spice Express (JP Nagar #3),"North Indian, Biryani, Mughlai",4.4,1000,4.383,200.0,JP Nagar,20% off up to ₹100,Main Course,Special Dal Makhani,251.0
+374,Spice Express (JP Nagar #3),"North Indian, Biryani, Mughlai",4.4,1000,4.383,200.0,JP Nagar,20% off up to ₹100,Main Course,Mini Dal Makhani,175.0
+375,Spice Express (JP Nagar #3),"North Indian, Biryani, Mughlai",4.4,1000,4.383,200.0,JP Nagar,20% off up to ₹100,Breads,Tandoori Roti,175.0
+376,Spice Express (JP Nagar #3),"North Indian, Biryani, Mughlai",4.4,1000,4.383,200.0,JP Nagar,20% off up to ₹100,Breads,Special Tandoori Roti,175.0
+377,Spice Express (JP Nagar #3),"North Indian, Biryani, Mughlai",4.4,1000,4.383,200.0,JP Nagar,20% off up to ₹100,Breads,Mini Tandoori Roti,175.0
+378,Spice Express (JP Nagar #3),"North Indian, Biryani, Mughlai",4.4,1000,4.383,200.0,JP Nagar,20% off up to ₹100,Main Course,Chicken Tikka Masala,290.0
+379,Spice Express (JP Nagar #3),"North Indian, Biryani, Mughlai",4.4,1000,4.383,200.0,JP Nagar,20% off up to ₹100,Main Course,Special Chicken Tikka Masala,363.0
+380,Spice Express (JP Nagar #3),"North Indian, Biryani, Mughlai",4.4,1000,4.383,200.0,JP Nagar,20% off up to ₹100,Main Course,Mini Chicken Tikka Masala,226.0
+381,Spice Express (JP Nagar #3),"North Indian, Biryani, Mughlai",4.4,1000,4.383,200.0,JP Nagar,20% off up to ₹100,Desserts,Gulab Jamun,175.0
+382,Spice Express (JP Nagar #3),"North Indian, Biryani, Mughlai",4.4,1000,4.383,200.0,JP Nagar,20% off up to ₹100,Desserts,Special Gulab Jamun,175.0
+383,Spice Express (JP Nagar #3),"North Indian, Biryani, Mughlai",4.4,1000,4.383,200.0,JP Nagar,20% off up to ₹100,Desserts,Mini Gulab Jamun,175.0
+384,Udupi Cafe (Whitefield #3),"South Indian, Beverages",4.6,250,4.508,200.0,Whitefield,No offer,Dosa,Masala Dosa,175.0
+385,Udupi Cafe (Whitefield #3),"South Indian, Beverages",4.6,250,4.508,200.0,Whitefield,No offer,Dosa,Special Masala Dosa,175.0
+386,Udupi Cafe (Whitefield #3),"South Indian, Beverages",4.6,250,4.508,200.0,Whitefield,No offer,Dosa,Mini Masala Dosa,175.0
+387,Udupi Cafe (Whitefield #3),"South Indian, Beverages",4.6,250,4.508,200.0,Whitefield,No offer,Dosa,Butter Masala Dosa,175.0
+388,Udupi Cafe (Whitefield #3),"South Indian, Beverages",4.6,250,4.508,200.0,Whitefield,No offer,Dosa,Special Butter Masala Dosa,175.0
+389,Udupi Cafe (Whitefield #3),"South Indian, Beverages",4.6,250,4.508,200.0,Whitefield,No offer,Dosa,Mini Butter Masala Dosa,175.0
+390,Udupi Cafe (Whitefield #3),"South Indian, Beverages",4.6,250,4.508,200.0,Whitefield,No offer,Dosa,Mysore Masala Dosa,175.0
+391,Udupi Cafe (Whitefield #3),"South Indian, Beverages",4.6,250,4.508,200.0,Whitefield,No offer,Dosa,Special Mysore Masala Dosa,175.0
+392,Udupi Cafe (Whitefield #3),"South Indian, Beverages",4.6,250,4.508,200.0,Whitefield,No offer,Dosa,Mini Mysore Masala Dosa,175.0
+393,Udupi Cafe (Whitefield #3),"South Indian, Beverages",4.6,250,4.508,200.0,Whitefield,No offer,Breakfast,Idli Vada Combo,175.0
+394,Udupi Cafe (Whitefield #3),"South Indian, Beverages",4.6,250,4.508,200.0,Whitefield,No offer,Breakfast,Special Idli Vada Combo,175.0
+395,Udupi Cafe (Whitefield #3),"South Indian, Beverages",4.6,250,4.508,200.0,Whitefield,No offer,Breakfast,Mini Idli Vada Combo,175.0
+396,Udupi Cafe (Whitefield #3),"South Indian, Beverages",4.6,250,4.508,200.0,Whitefield,No offer,Breakfast,Rava Idli,175.0
+397,Udupi Cafe (Whitefield #3),"South Indian, Beverages",4.6,250,4.508,200.0,Whitefield,No offer,Breakfast,Special Rava Idli,175.0
+398,Udupi Cafe (Whitefield #3),"South Indian, Beverages",4.6,250,4.508,200.0,Whitefield,No offer,Breakfast,Mini Rava Idli,175.0
+399,Udupi Cafe (Whitefield #3),"South Indian, Beverages",4.6,250,4.508,200.0,Whitefield,No offer,Beverages,Filter Coffee,175.0
+400,Udupi Cafe (Whitefield #3),"South Indian, Beverages",4.6,250,4.508,200.0,Whitefield,No offer,Beverages,Special Filter Coffee,175.0
+401,Udupi Cafe (Whitefield #3),"South Indian, Beverages",4.6,250,4.508,200.0,Whitefield,No offer,Beverages,Mini Filter Coffee,175.0
+402,Udupi Cafe (Whitefield #3),"South Indian, Beverages",4.6,250,4.508,200.0,Whitefield,No offer,Rice,Curd Rice,175.0
+403,Udupi Cafe (Whitefield #3),"South Indian, Beverages",4.6,250,4.508,200.0,Whitefield,No offer,Rice,Special Curd Rice,175.0
+404,Udupi Cafe (Whitefield #3),"South Indian, Beverages",4.6,250,4.508,200.0,Whitefield,No offer,Rice,Mini Curd Rice,175.0
+405,Udupi Cafe (Whitefield #3),"South Indian, Beverages",4.6,250,4.508,200.0,Whitefield,No offer,Dosa,Ghee Roast Dosa,175.0
+406,Udupi Cafe (Whitefield #3),"South Indian, Beverages",4.6,250,4.508,200.0,Whitefield,No offer,Dosa,Special Ghee Roast Dosa,175.0
+407,Udupi Cafe (Whitefield #3),"South Indian, Beverages",4.6,250,4.508,200.0,Whitefield,No offer,Dosa,Mini Ghee Roast Dosa,175.0
+408,Wok Darbar (BTM Layout #3),"Chinese, Asian, Rice",4.3,1000,4.288,200.0,BTM Layout,20% off up to ₹100,Fried Rice,Veg Fried Rice,175.0
+409,Wok Darbar (BTM Layout #3),"Chinese, Asian, Rice",4.3,1000,4.288,200.0,BTM Layout,20% off up to ₹100,Fried Rice,Special Veg Fried Rice,175.0
+410,Wok Darbar (BTM Layout #3),"Chinese, Asian, Rice",4.3,1000,4.288,200.0,BTM Layout,20% off up to ₹100,Fried Rice,Mini Veg Fried Rice,175.0
+411,Wok Darbar (BTM Layout #3),"Chinese, Asian, Rice",4.3,1000,4.288,200.0,BTM Layout,20% off up to ₹100,Fried Rice,Chicken Fried Rice,175.0
+412,Wok Darbar (BTM Layout #3),"Chinese, Asian, Rice",4.3,1000,4.288,200.0,BTM Layout,20% off up to ₹100,Fried Rice,Special Chicken Fried Rice,201.0
+413,Wok Darbar (BTM Layout #3),"Chinese, Asian, Rice",4.3,1000,4.288,200.0,BTM Layout,20% off up to ₹100,Fried Rice,Mini Chicken Fried Rice,175.0
+414,Wok Darbar (BTM Layout #3),"Chinese, Asian, Rice",4.3,1000,4.288,200.0,BTM Layout,20% off up to ₹100,Noodles,Schezwan Noodles,175.0
+415,Wok Darbar (BTM Layout #3),"Chinese, Asian, Rice",4.3,1000,4.288,200.0,BTM Layout,20% off up to ₹100,Noodles,Special Schezwan Noodles,175.0
+416,Wok Darbar (BTM Layout #3),"Chinese, Asian, Rice",4.3,1000,4.288,200.0,BTM Layout,20% off up to ₹100,Noodles,Mini Schezwan Noodles,175.0
+417,Wok Darbar (BTM Layout #3),"Chinese, Asian, Rice",4.3,1000,4.288,200.0,BTM Layout,20% off up to ₹100,Starters,Paneer Chilli Dry,175.0
+418,Wok Darbar (BTM Layout #3),"Chinese, Asian, Rice",4.3,1000,4.288,200.0,BTM Layout,20% off up to ₹100,Starters,Special Paneer Chilli Dry,196.0
+419,Wok Darbar (BTM Layout #3),"Chinese, Asian, Rice",4.3,1000,4.288,200.0,BTM Layout,20% off up to ₹100,Starters,Mini Paneer Chilli Dry,175.0
+420,Wok Darbar (BTM Layout #3),"Chinese, Asian, Rice",4.3,1000,4.288,200.0,BTM Layout,20% off up to ₹100,Momos,Steamed Veg Momos,175.0
+421,Wok Darbar (BTM Layout #3),"Chinese, Asian, Rice",4.3,1000,4.288,200.0,BTM Layout,20% off up to ₹100,Momos,Special Steamed Veg Momos,175.0
+422,Wok Darbar (BTM Layout #3),"Chinese, Asian, Rice",4.3,1000,4.288,200.0,BTM Layout,20% off up to ₹100,Momos,Mini Steamed Veg Momos,175.0
+423,Wok Darbar (BTM Layout #3),"Chinese, Asian, Rice",4.3,1000,4.288,200.0,BTM Layout,20% off up to ₹100,Momos,Chicken Momos,175.0
+424,Wok Darbar (BTM Layout #3),"Chinese, Asian, Rice",4.3,1000,4.288,200.0,BTM Layout,20% off up to ₹100,Momos,Special Chicken Momos,175.0
+425,Wok Darbar (BTM Layout #3),"Chinese, Asian, Rice",4.3,1000,4.288,200.0,BTM Layout,20% off up to ₹100,Momos,Mini Chicken Momos,175.0
+426,Wok Darbar (BTM Layout #3),"Chinese, Asian, Rice",4.3,1000,4.288,200.0,BTM Layout,20% off up to ₹100,Soups,Hot & Sour Soup,175.0
+427,Wok Darbar (BTM Layout #3),"Chinese, Asian, Rice",4.3,1000,4.288,200.0,BTM Layout,20% off up to ₹100,Soups,Special Hot & Sour Soup,175.0
+428,Wok Darbar (BTM Layout #3),"Chinese, Asian, Rice",4.3,1000,4.288,200.0,BTM Layout,20% off up to ₹100,Soups,Mini Hot & Sour Soup,175.0
+429,Wok Darbar (BTM Layout #3),"Chinese, Asian, Rice",4.3,1000,4.288,200.0,BTM Layout,20% off up to ₹100,Beverages,Lemon Iced Tea,175.0
+430,Wok Darbar (BTM Layout #3),"Chinese, Asian, Rice",4.3,1000,4.288,200.0,BTM Layout,20% off up to ₹100,Beverages,Special Lemon Iced Tea,175.0
+431,Wok Darbar (BTM Layout #3),"Chinese, Asian, Rice",4.3,1000,4.288,200.0,BTM Layout,20% off up to ₹100,Beverages,Mini Lemon Iced Tea,175.0
+432,Urban Junction (HSR #4),"Fast Food, Burgers, Beverages",3.7,1000,3.717,500.0,HSR,20% off up to ₹100,Burgers,Crispy Veg Burger,175.0
+433,Urban Junction (HSR #4),"Fast Food, Burgers, Beverages",3.7,1000,3.717,500.0,HSR,20% off up to ₹100,Burgers,Special Crispy Veg Burger,190.0
+434,Urban Junction (HSR #4),"Fast Food, Burgers, Beverages",3.7,1000,3.717,500.0,HSR,20% off up to ₹100,Burgers,Mini Crispy Veg Burger,175.0
+435,Urban Junction (HSR #4),"Fast Food, Burgers, Beverages",3.7,1000,3.717,500.0,HSR,20% off up to ₹100,Burgers,Classic Chicken Burger,197.0
+436,Urban Junction (HSR #4),"Fast Food, Burgers, Beverages",3.7,1000,3.717,500.0,HSR,20% off up to ₹100,Burgers,Special Classic Chicken Burger,246.0
+437,Urban Junction (HSR #4),"Fast Food, Burgers, Beverages",3.7,1000,3.717,500.0,HSR,20% off up to ₹100,Burgers,Mini Classic Chicken Burger,175.0
+438,Urban Junction (HSR #4),"Fast Food, Burgers, Beverages",3.7,1000,3.717,500.0,HSR,20% off up to ₹100,Sides,Peri Peri Fries,175.0
+439,Urban Junction (HSR #4),"Fast Food, Burgers, Beverages",3.7,1000,3.717,500.0,HSR,20% off up to ₹100,Sides,Special Peri Peri Fries,175.0
+440,Urban Junction (HSR #4),"Fast Food, Burgers, Beverages",3.7,1000,3.717,500.0,HSR,20% off up to ₹100,Sides,Mini Peri Peri Fries,175.0
+441,Urban Junction (HSR #4),"Fast Food, Burgers, Beverages",3.7,1000,3.717,500.0,HSR,20% off up to ₹100,Burgers,Double Cheese Burger,236.0
+442,Urban Junction (HSR #4),"Fast Food, Burgers, Beverages",3.7,1000,3.717,500.0,HSR,20% off up to ₹100,Burgers,Special Double Cheese Burger,295.0
+443,Urban Junction (HSR #4),"Fast Food, Burgers, Beverages",3.7,1000,3.717,500.0,HSR,20% off up to ₹100,Burgers,Mini Double Cheese Burger,184.0
+444,Urban Junction (HSR #4),"Fast Food, Burgers, Beverages",3.7,1000,3.717,500.0,HSR,20% off up to ₹100,Beverages,Chocolate Thick Shake,175.0
+445,Urban Junction (HSR #4),"Fast Food, Burgers, Beverages",3.7,1000,3.717,500.0,HSR,20% off up to ₹100,Beverages,Special Chocolate Thick Shake,204.0
+446,Urban Junction (HSR #4),"Fast Food, Burgers, Beverages",3.7,1000,3.717,500.0,HSR,20% off up to ₹100,Beverages,Mini Chocolate Thick Shake,175.0
+447,Urban Junction (HSR #4),"Fast Food, Burgers, Beverages",3.7,1000,3.717,500.0,HSR,20% off up to ₹100,Beverages,Cold Coffee,175.0
+448,Urban Junction (HSR #4),"Fast Food, Burgers, Beverages",3.7,1000,3.717,500.0,HSR,20% off up to ₹100,Beverages,Special Cold Coffee,175.0
+449,Urban Junction (HSR #4),"Fast Food, Burgers, Beverages",3.7,1000,3.717,500.0,HSR,20% off up to ₹100,Beverages,Mini Cold Coffee,175.0
+450,Urban Junction (HSR #4),"Fast Food, Burgers, Beverages",3.7,1000,3.717,500.0,HSR,20% off up to ₹100,Sides,Loaded Nachos,180.0
+451,Urban Junction (HSR #4),"Fast Food, Burgers, Beverages",3.7,1000,3.717,500.0,HSR,20% off up to ₹100,Sides,Special Loaded Nachos,225.0
+452,Urban Junction (HSR #4),"Fast Food, Burgers, Beverages",3.7,1000,3.717,500.0,HSR,20% off up to ₹100,Sides,Mini Loaded Nachos,175.0
+453,Urban Junction (HSR #4),"Fast Food, Burgers, Beverages",3.7,1000,3.717,500.0,HSR,20% off up to ₹100,Desserts,Brownie Fudge,175.0
+454,Urban Junction (HSR #4),"Fast Food, Burgers, Beverages",3.7,1000,3.717,500.0,HSR,20% off up to ₹100,Desserts,Special Brownie Fudge,175.0
+455,Urban Junction (HSR #4),"Fast Food, Burgers, Beverages",3.7,1000,3.717,500.0,HSR,20% off up to ₹100,Desserts,Mini Brownie Fudge,175.0
+456,OvenCraft Palace (Indiranagar #4),"Italian, Pizza, Pasta",4.2,500,4.186,250.0,Indiranagar,Flat ₹50 off above ₹199,Pizza,Margherita Pizza,255.0
+457,OvenCraft Palace (Indiranagar #4),"Italian, Pizza, Pasta",4.2,500,4.186,250.0,Indiranagar,Flat ₹50 off above ₹199,Pizza,Special Margherita Pizza,319.0
+458,OvenCraft Palace (Indiranagar #4),"Italian, Pizza, Pasta",4.2,500,4.186,250.0,Indiranagar,Flat ₹50 off above ₹199,Pizza,Mini Margherita Pizza,199.0
+459,OvenCraft Palace (Indiranagar #4),"Italian, Pizza, Pasta",4.2,500,4.186,250.0,Indiranagar,Flat ₹50 off above ₹199,Pizza,Farmhouse Veg Pizza,330.0
+460,OvenCraft Palace (Indiranagar #4),"Italian, Pizza, Pasta",4.2,500,4.186,250.0,Indiranagar,Flat ₹50 off above ₹199,Pizza,Special Farmhouse Veg Pizza,412.0
+461,OvenCraft Palace (Indiranagar #4),"Italian, Pizza, Pasta",4.2,500,4.186,250.0,Indiranagar,Flat ₹50 off above ₹199,Pizza,Mini Farmhouse Veg Pizza,257.0
+462,OvenCraft Palace (Indiranagar #4),"Italian, Pizza, Pasta",4.2,500,4.186,250.0,Indiranagar,Flat ₹50 off above ₹199,Pizza,Peri Peri Chicken Pizza,372.0
+463,OvenCraft Palace (Indiranagar #4),"Italian, Pizza, Pasta",4.2,500,4.186,250.0,Indiranagar,Flat ₹50 off above ₹199,Pizza,Special Peri Peri Chicken Pizza,465.0
+464,OvenCraft Palace (Indiranagar #4),"Italian, Pizza, Pasta",4.2,500,4.186,250.0,Indiranagar,Flat ₹50 off above ₹199,Pizza,Mini Peri Peri Chicken Pizza,290.0
+465,OvenCraft Palace (Indiranagar #4),"Italian, Pizza, Pasta",4.2,500,4.186,250.0,Indiranagar,Flat ₹50 off above ₹199,Pasta,White Sauce Penne Pasta,244.0
+466,OvenCraft Palace (Indiranagar #4),"Italian, Pizza, Pasta",4.2,500,4.186,250.0,Indiranagar,Flat ₹50 off above ₹199,Pasta,Special White Sauce Penne Pasta,306.0
+467,OvenCraft Palace (Indiranagar #4),"Italian, Pizza, Pasta",4.2,500,4.186,250.0,Indiranagar,Flat ₹50 off above ₹199,Pasta,Mini White Sauce Penne Pasta,191.0
+468,OvenCraft Palace (Indiranagar #4),"Italian, Pizza, Pasta",4.2,500,4.186,250.0,Indiranagar,Flat ₹50 off above ₹199,Pasta,Arrabbiata Pasta,234.0
+469,OvenCraft Palace (Indiranagar #4),"Italian, Pizza, Pasta",4.2,500,4.186,250.0,Indiranagar,Flat ₹50 off above ₹199,Pasta,Special Arrabbiata Pasta,292.0
+470,OvenCraft Palace (Indiranagar #4),"Italian, Pizza, Pasta",4.2,500,4.186,250.0,Indiranagar,Flat ₹50 off above ₹199,Pasta,Mini Arrabbiata Pasta,182.0
+471,OvenCraft Palace (Indiranagar #4),"Italian, Pizza, Pasta",4.2,500,4.186,250.0,Indiranagar,Flat ₹50 off above ₹199,Sides,Garlic Breadsticks,175.0
+472,OvenCraft Palace (Indiranagar #4),"Italian, Pizza, Pasta",4.2,500,4.186,250.0,Indiranagar,Flat ₹50 off above ₹199,Sides,Special Garlic Breadsticks,175.0
+473,OvenCraft Palace (Indiranagar #4),"Italian, Pizza, Pasta",4.2,500,4.186,250.0,Indiranagar,Flat ₹50 off above ₹199,Sides,Mini Garlic Breadsticks,175.0
+474,OvenCraft Palace (Indiranagar #4),"Italian, Pizza, Pasta",4.2,500,4.186,250.0,Indiranagar,Flat ₹50 off above ₹199,Desserts,Choco Lava Cake,175.0
+475,OvenCraft Palace (Indiranagar #4),"Italian, Pizza, Pasta",4.2,500,4.186,250.0,Indiranagar,Flat ₹50 off above ₹199,Desserts,Special Choco Lava Cake,175.0
+476,OvenCraft Palace (Indiranagar #4),"Italian, Pizza, Pasta",4.2,500,4.186,250.0,Indiranagar,Flat ₹50 off above ₹199,Desserts,Mini Choco Lava Cake,175.0
+477,OvenCraft Palace (Indiranagar #4),"Italian, Pizza, Pasta",4.2,500,4.186,250.0,Indiranagar,Flat ₹50 off above ₹199,Beverages,Mint Mojito,175.0
+478,OvenCraft Palace (Indiranagar #4),"Italian, Pizza, Pasta",4.2,500,4.186,250.0,Indiranagar,Flat ₹50 off above ₹199,Beverages,Special Mint Mojito,175.0
+479,OvenCraft Palace (Indiranagar #4),"Italian, Pizza, Pasta",4.2,500,4.186,250.0,Indiranagar,Flat ₹50 off above ₹199,Beverages,Mini Mint Mojito,175.0
+480,Spice Kitchen (Koramangala #4),"North Indian, Biryani, Mughlai",4.1,250,4.092,500.0,Koramangala,No offer,Biryani,Chicken Dum Biryani,268.0
+481,Spice Kitchen (Koramangala #4),"North Indian, Biryani, Mughlai",4.1,250,4.092,500.0,Koramangala,No offer,Biryani,Special Chicken Dum Biryani,335.0
+482,Spice Kitchen (Koramangala #4),"North Indian, Biryani, Mughlai",4.1,250,4.092,500.0,Koramangala,No offer,Biryani,Mini Chicken Dum Biryani,209.0
+483,Spice Kitchen (Koramangala #4),"North Indian, Biryani, Mughlai",4.1,250,4.092,500.0,Koramangala,No offer,Biryani,Veg Paneer Biryani,221.0
+484,Spice Kitchen (Koramangala #4),"North Indian, Biryani, Mughlai",4.1,250,4.092,500.0,Koramangala,No offer,Biryani,Special Veg Paneer Biryani,276.0
+485,Spice Kitchen (Koramangala #4),"North Indian, Biryani, Mughlai",4.1,250,4.092,500.0,Koramangala,No offer,Biryani,Mini Veg Paneer Biryani,175.0
+486,Spice Kitchen (Koramangala #4),"North Indian, Biryani, Mughlai",4.1,250,4.092,500.0,Koramangala,No offer,Main Course,Paneer Butter Masala,256.0
+487,Spice Kitchen (Koramangala #4),"North Indian, Biryani, Mughlai",4.1,250,4.092,500.0,Koramangala,No offer,Main Course,Special Paneer Butter Masala,320.0
+488,Spice Kitchen (Koramangala #4),"North Indian, Biryani, Mughlai",4.1,250,4.092,500.0,Koramangala,No offer,Main Course,Mini Paneer Butter Masala,200.0
+489,Spice Kitchen (Koramangala #4),"North Indian, Biryani, Mughlai",4.1,250,4.092,500.0,Koramangala,No offer,Breads,Butter Naan,175.0
+490,Spice Kitchen (Koramangala #4),"North Indian, Biryani, Mughlai",4.1,250,4.092,500.0,Koramangala,No offer,Breads,Special Butter Naan,175.0
+491,Spice Kitchen (Koramangala #4),"North Indian, Biryani, Mughlai",4.1,250,4.092,500.0,Koramangala,No offer,Breads,Mini Butter Naan,175.0
+492,Spice Kitchen (Koramangala #4),"North Indian, Biryani, Mughlai",4.1,250,4.092,500.0,Koramangala,No offer,Main Course,Dal Makhani,209.0
+493,Spice Kitchen (Koramangala #4),"North Indian, Biryani, Mughlai",4.1,250,4.092,500.0,Koramangala,No offer,Main Course,Special Dal Makhani,262.0
+494,Spice Kitchen (Koramangala #4),"North Indian, Biryani, Mughlai",4.1,250,4.092,500.0,Koramangala,No offer,Main Course,Mini Dal Makhani,175.0
+495,Spice Kitchen (Koramangala #4),"North Indian, Biryani, Mughlai",4.1,250,4.092,500.0,Koramangala,No offer,Breads,Tandoori Roti,175.0
+496,Spice Kitchen (Koramangala #4),"North Indian, Biryani, Mughlai",4.1,250,4.092,500.0,Koramangala,No offer,Breads,Special Tandoori Roti,175.0
+497,Spice Kitchen (Koramangala #4),"North Indian, Biryani, Mughlai",4.1,250,4.092,500.0,Koramangala,No offer,Breads,Mini Tandoori Roti,175.0
+498,Spice Kitchen (Koramangala #4),"North Indian, Biryani, Mughlai",4.1,250,4.092,500.0,Koramangala,No offer,Main Course,Chicken Tikka Masala,303.0
+499,Spice Kitchen (Koramangala #4),"North Indian, Biryani, Mughlai",4.1,250,4.092,500.0,Koramangala,No offer,Main Course,Special Chicken Tikka Masala,378.0
+500,Spice Kitchen (Koramangala #4),"North Indian, Biryani, Mughlai",4.1,250,4.092,500.0,Koramangala,No offer,Main Course,Mini Chicken Tikka Masala,236.0
+501,Spice Kitchen (Koramangala #4),"North Indian, Biryani, Mughlai",4.1,250,4.092,500.0,Koramangala,No offer,Desserts,Gulab Jamun,175.0
+502,Spice Kitchen (Koramangala #4),"North Indian, Biryani, Mughlai",4.1,250,4.092,500.0,Koramangala,No offer,Desserts,Special Gulab Jamun,175.0
+503,Spice Kitchen (Koramangala #4),"North Indian, Biryani, Mughlai",4.1,250,4.092,500.0,Koramangala,No offer,Desserts,Mini Gulab Jamun,175.0
+504,Udupi Bistro (JP Nagar #4),"South Indian, Beverages",4.0,100,4.017,200.0,JP Nagar,No offer,Dosa,Masala Dosa,175.0
+505,Udupi Bistro (JP Nagar #4),"South Indian, Beverages",4.0,100,4.017,200.0,JP Nagar,No offer,Dosa,Special Masala Dosa,175.0
+506,Udupi Bistro (JP Nagar #4),"South Indian, Beverages",4.0,100,4.017,200.0,JP Nagar,No offer,Dosa,Mini Masala Dosa,175.0
+507,Udupi Bistro (JP Nagar #4),"South Indian, Beverages",4.0,100,4.017,200.0,JP Nagar,No offer,Dosa,Butter Masala Dosa,175.0
+508,Udupi Bistro (JP Nagar #4),"South Indian, Beverages",4.0,100,4.017,200.0,JP Nagar,No offer,Dosa,Special Butter Masala Dosa,175.0
+509,Udupi Bistro (JP Nagar #4),"South Indian, Beverages",4.0,100,4.017,200.0,JP Nagar,No offer,Dosa,Mini Butter Masala Dosa,175.0
+510,Udupi Bistro (JP Nagar #4),"South Indian, Beverages",4.0,100,4.017,200.0,JP Nagar,No offer,Dosa,Mysore Masala Dosa,175.0
+511,Udupi Bistro (JP Nagar #4),"South Indian, Beverages",4.0,100,4.017,200.0,JP Nagar,No offer,Dosa,Special Mysore Masala Dosa,175.0
+512,Udupi Bistro (JP Nagar #4),"South Indian, Beverages",4.0,100,4.017,200.0,JP Nagar,No offer,Dosa,Mini Mysore Masala Dosa,175.0
+513,Udupi Bistro (JP Nagar #4),"South Indian, Beverages",4.0,100,4.017,200.0,JP Nagar,No offer,Breakfast,Idli Vada Combo,175.0
+514,Udupi Bistro (JP Nagar #4),"South Indian, Beverages",4.0,100,4.017,200.0,JP Nagar,No offer,Breakfast,Special Idli Vada Combo,175.0
+515,Udupi Bistro (JP Nagar #4),"South Indian, Beverages",4.0,100,4.017,200.0,JP Nagar,No offer,Breakfast,Mini Idli Vada Combo,175.0
+516,Udupi Bistro (JP Nagar #4),"South Indian, Beverages",4.0,100,4.017,200.0,JP Nagar,No offer,Breakfast,Rava Idli,175.0
+517,Udupi Bistro (JP Nagar #4),"South Indian, Beverages",4.0,100,4.017,200.0,JP Nagar,No offer,Breakfast,Special Rava Idli,175.0
+518,Udupi Bistro (JP Nagar #4),"South Indian, Beverages",4.0,100,4.017,200.0,JP Nagar,No offer,Breakfast,Mini Rava Idli,175.0
+519,Udupi Bistro (JP Nagar #4),"South Indian, Beverages",4.0,100,4.017,200.0,JP Nagar,No offer,Beverages,Filter Coffee,175.0
+520,Udupi Bistro (JP Nagar #4),"South Indian, Beverages",4.0,100,4.017,200.0,JP Nagar,No offer,Beverages,Special Filter Coffee,175.0
+521,Udupi Bistro (JP Nagar #4),"South Indian, Beverages",4.0,100,4.017,200.0,JP Nagar,No offer,Beverages,Mini Filter Coffee,175.0
+522,Udupi Bistro (JP Nagar #4),"South Indian, Beverages",4.0,100,4.017,200.0,JP Nagar,No offer,Rice,Curd Rice,175.0
+523,Udupi Bistro (JP Nagar #4),"South Indian, Beverages",4.0,100,4.017,200.0,JP Nagar,No offer,Rice,Special Curd Rice,175.0
+524,Udupi Bistro (JP Nagar #4),"South Indian, Beverages",4.0,100,4.017,200.0,JP Nagar,No offer,Rice,Mini Curd Rice,175.0
+525,Udupi Bistro (JP Nagar #4),"South Indian, Beverages",4.0,100,4.017,200.0,JP Nagar,No offer,Dosa,Ghee Roast Dosa,175.0
+526,Udupi Bistro (JP Nagar #4),"South Indian, Beverages",4.0,100,4.017,200.0,JP Nagar,No offer,Dosa,Special Ghee Roast Dosa,182.0
+527,Udupi Bistro (JP Nagar #4),"South Indian, Beverages",4.0,100,4.017,200.0,JP Nagar,No offer,Dosa,Mini Ghee Roast Dosa,175.0
+528,Wok Hub (Whitefield #4),"Chinese, Asian, Rice",4.6,500,4.55,250.0,Whitefield,Flat ₹50 off above ₹199,Fried Rice,Veg Fried Rice,175.0
+529,Wok Hub (Whitefield #4),"Chinese, Asian, Rice",4.6,500,4.55,250.0,Whitefield,Flat ₹50 off above ₹199,Fried Rice,Special Veg Fried Rice,195.0
+530,Wok Hub (Whitefield #4),"Chinese, Asian, Rice",4.6,500,4.55,250.0,Whitefield,Flat ₹50 off above ₹199,Fried Rice,Mini Veg Fried Rice,175.0
+531,Wok Hub (Whitefield #4),"Chinese, Asian, Rice",4.6,500,4.55,250.0,Whitefield,Flat ₹50 off above ₹199,Fried Rice,Chicken Fried Rice,197.0
+532,Wok Hub (Whitefield #4),"Chinese, Asian, Rice",4.6,500,4.55,250.0,Whitefield,Flat ₹50 off above ₹199,Fried Rice,Special Chicken Fried Rice,247.0
+533,Wok Hub (Whitefield #4),"Chinese, Asian, Rice",4.6,500,4.55,250.0,Whitefield,Flat ₹50 off above ₹199,Fried Rice,Mini Chicken Fried Rice,175.0
+534,Wok Hub (Whitefield #4),"Chinese, Asian, Rice",4.6,500,4.55,250.0,Whitefield,Flat ₹50 off above ₹199,Noodles,Schezwan Noodles,175.0
+535,Wok Hub (Whitefield #4),"Chinese, Asian, Rice",4.6,500,4.55,250.0,Whitefield,Flat ₹50 off above ₹199,Noodles,Special Schezwan Noodles,214.0
+536,Wok Hub (Whitefield #4),"Chinese, Asian, Rice",4.6,500,4.55,250.0,Whitefield,Flat ₹50 off above ₹199,Noodles,Mini Schezwan Noodles,175.0
+537,Wok Hub (Whitefield #4),"Chinese, Asian, Rice",4.6,500,4.55,250.0,Whitefield,Flat ₹50 off above ₹199,Starters,Paneer Chilli Dry,192.0
+538,Wok Hub (Whitefield #4),"Chinese, Asian, Rice",4.6,500,4.55,250.0,Whitefield,Flat ₹50 off above ₹199,Starters,Special Paneer Chilli Dry,240.0
+539,Wok Hub (Whitefield #4),"Chinese, Asian, Rice",4.6,500,4.55,250.0,Whitefield,Flat ₹50 off above ₹199,Starters,Mini Paneer Chilli Dry,175.0
+540,Wok Hub (Whitefield #4),"Chinese, Asian, Rice",4.6,500,4.55,250.0,Whitefield,Flat ₹50 off above ₹199,Momos,Steamed Veg Momos,175.0
+541,Wok Hub (Whitefield #4),"Chinese, Asian, Rice",4.6,500,4.55,250.0,Whitefield,Flat ₹50 off above ₹199,Momos,Special Steamed Veg Momos,175.0
+542,Wok Hub (Whitefield #4),"Chinese, Asian, Rice",4.6,500,4.55,250.0,Whitefield,Flat ₹50 off above ₹199,Momos,Mini Steamed Veg Momos,175.0
+543,Wok Hub (Whitefield #4),"Chinese, Asian, Rice",4.6,500,4.55,250.0,Whitefield,Flat ₹50 off above ₹199,Momos,Chicken Momos,175.0
+544,Wok Hub (Whitefield #4),"Chinese, Asian, Rice",4.6,500,4.55,250.0,Whitefield,Flat ₹50 off above ₹199,Momos,Special Chicken Momos,175.0
+545,Wok Hub (Whitefield #4),"Chinese, Asian, Rice",4.6,500,4.55,250.0,Whitefield,Flat ₹50 off above ₹199,Momos,Mini Chicken Momos,175.0
+546,Wok Hub (Whitefield #4),"Chinese, Asian, Rice",4.6,500,4.55,250.0,Whitefield,Flat ₹50 off above ₹199,Soups,Hot & Sour Soup,175.0
+547,Wok Hub (Whitefield #4),"Chinese, Asian, Rice",4.6,500,4.55,250.0,Whitefield,Flat ₹50 off above ₹199,Soups,Special Hot & Sour Soup,175.0
+548,Wok Hub (Whitefield #4),"Chinese, Asian, Rice",4.6,500,4.55,250.0,Whitefield,Flat ₹50 off above ₹199,Soups,Mini Hot & Sour Soup,175.0
+549,Wok Hub (Whitefield #4),"Chinese, Asian, Rice",4.6,500,4.55,250.0,Whitefield,Flat ₹50 off above ₹199,Beverages,Lemon Iced Tea,175.0
+550,Wok Hub (Whitefield #4),"Chinese, Asian, Rice",4.6,500,4.55,250.0,Whitefield,Flat ₹50 off above ₹199,Beverages,Special Lemon Iced Tea,175.0
+551,Wok Hub (Whitefield #4),"Chinese, Asian, Rice",4.6,500,4.55,250.0,Whitefield,Flat ₹50 off above ₹199,Beverages,Mini Lemon Iced Tea,175.0
+552,Urban Corner (BTM Layout #4),"Fast Food, Burgers, Beverages",4.1,1000,4.098,500.0,BTM Layout,15% off on combos,Burgers,Crispy Veg Burger,175.0
+553,Urban Corner (BTM Layout #4),"Fast Food, Burgers, Beverages",4.1,1000,4.098,500.0,BTM Layout,15% off on combos,Burgers,Special Crispy Veg Burger,175.0
+554,Urban Corner (BTM Layout #4),"Fast Food, Burgers, Beverages",4.1,1000,4.098,500.0,BTM Layout,15% off on combos,Burgers,Mini Crispy Veg Burger,175.0
+555,Urban Corner (BTM Layout #4),"Fast Food, Burgers, Beverages",4.1,1000,4.098,500.0,BTM Layout,15% off on combos,Burgers,Classic Chicken Burger,175.0
+556,Urban Corner (BTM Layout #4),"Fast Food, Burgers, Beverages",4.1,1000,4.098,500.0,BTM Layout,15% off on combos,Burgers,Special Classic Chicken Burger,189.0
+557,Urban Corner (BTM Layout #4),"Fast Food, Burgers, Beverages",4.1,1000,4.098,500.0,BTM Layout,15% off on combos,Burgers,Mini Classic Chicken Burger,175.0
+558,Urban Corner (BTM Layout #4),"Fast Food, Burgers, Beverages",4.1,1000,4.098,500.0,BTM Layout,15% off on combos,Sides,Peri Peri Fries,175.0
+559,Urban Corner (BTM Layout #4),"Fast Food, Burgers, Beverages",4.1,1000,4.098,500.0,BTM Layout,15% off on combos,Sides,Special Peri Peri Fries,175.0
+560,Urban Corner (BTM Layout #4),"Fast Food, Burgers, Beverages",4.1,1000,4.098,500.0,BTM Layout,15% off on combos,Sides,Mini Peri Peri Fries,175.0
+561,Urban Corner (BTM Layout #4),"Fast Food, Burgers, Beverages",4.1,1000,4.098,500.0,BTM Layout,15% off on combos,Burgers,Double Cheese Burger,181.0
+562,Urban Corner (BTM Layout #4),"Fast Food, Burgers, Beverages",4.1,1000,4.098,500.0,BTM Layout,15% off on combos,Burgers,Special Double Cheese Burger,226.0
+563,Urban Corner (BTM Layout #4),"Fast Food, Burgers, Beverages",4.1,1000,4.098,500.0,BTM Layout,15% off on combos,Burgers,Mini Double Cheese Burger,175.0
+564,Urban Corner (BTM Layout #4),"Fast Food, Burgers, Beverages",4.1,1000,4.098,500.0,BTM Layout,15% off on combos,Beverages,Chocolate Thick Shake,175.0
+565,Urban Corner (BTM Layout #4),"Fast Food, Burgers, Beverages",4.1,1000,4.098,500.0,BTM Layout,15% off on combos,Beverages,Special Chocolate Thick Shake,175.0
+566,Urban Corner (BTM Layout #4),"Fast Food, Burgers, Beverages",4.1,1000,4.098,500.0,BTM Layout,15% off on combos,Beverages,Mini Chocolate Thick Shake,175.0
+567,Urban Corner (BTM Layout #4),"Fast Food, Burgers, Beverages",4.1,1000,4.098,500.0,BTM Layout,15% off on combos,Beverages,Cold Coffee,175.0
+568,Urban Corner (BTM Layout #4),"Fast Food, Burgers, Beverages",4.1,1000,4.098,500.0,BTM Layout,15% off on combos,Beverages,Special Cold Coffee,175.0
+569,Urban Corner (BTM Layout #4),"Fast Food, Burgers, Beverages",4.1,1000,4.098,500.0,BTM Layout,15% off on combos,Beverages,Mini Cold Coffee,175.0
+570,Urban Corner (BTM Layout #4),"Fast Food, Burgers, Beverages",4.1,1000,4.098,500.0,BTM Layout,15% off on combos,Sides,Loaded Nachos,175.0
+571,Urban Corner (BTM Layout #4),"Fast Food, Burgers, Beverages",4.1,1000,4.098,500.0,BTM Layout,15% off on combos,Sides,Special Loaded Nachos,175.0
+572,Urban Corner (BTM Layout #4),"Fast Food, Burgers, Beverages",4.1,1000,4.098,500.0,BTM Layout,15% off on combos,Sides,Mini Loaded Nachos,175.0
+573,Urban Corner (BTM Layout #4),"Fast Food, Burgers, Beverages",4.1,1000,4.098,500.0,BTM Layout,15% off on combos,Desserts,Brownie Fudge,175.0
+574,Urban Corner (BTM Layout #4),"Fast Food, Burgers, Beverages",4.1,1000,4.098,500.0,BTM Layout,15% off on combos,Desserts,Special Brownie Fudge,175.0
+575,Urban Corner (BTM Layout #4),"Fast Food, Burgers, Beverages",4.1,1000,4.098,500.0,BTM Layout,15% off on combos,Desserts,Mini Brownie Fudge,175.0
+576,OvenCraft Point (HSR #5),"Italian, Pizza, Pasta",4.5,100,4.35,400.0,HSR,Flat ₹50 off above ₹199,Pizza,Margherita Pizza,278.0
+577,OvenCraft Point (HSR #5),"Italian, Pizza, Pasta",4.5,100,4.35,400.0,HSR,Flat ₹50 off above ₹199,Pizza,Special Margherita Pizza,348.0
+578,OvenCraft Point (HSR #5),"Italian, Pizza, Pasta",4.5,100,4.35,400.0,HSR,Flat ₹50 off above ₹199,Pizza,Mini Margherita Pizza,217.0
+579,OvenCraft Point (HSR #5),"Italian, Pizza, Pasta",4.5,100,4.35,400.0,HSR,Flat ₹50 off above ₹199,Pizza,Farmhouse Veg Pizza,360.0
+580,OvenCraft Point (HSR #5),"Italian, Pizza, Pasta",4.5,100,4.35,400.0,HSR,Flat ₹50 off above ₹199,Pizza,Special Farmhouse Veg Pizza,449.0
+581,OvenCraft Point (HSR #5),"Italian, Pizza, Pasta",4.5,100,4.35,400.0,HSR,Flat ₹50 off above ₹199,Pizza,Mini Farmhouse Veg Pizza,280.0
+582,OvenCraft Point (HSR #5),"Italian, Pizza, Pasta",4.5,100,4.35,400.0,HSR,Flat ₹50 off above ₹199,Pizza,Peri Peri Chicken Pizza,406.0
+583,OvenCraft Point (HSR #5),"Italian, Pizza, Pasta",4.5,100,4.35,400.0,HSR,Flat ₹50 off above ₹199,Pizza,Special Peri Peri Chicken Pizza,507.0
+584,OvenCraft Point (HSR #5),"Italian, Pizza, Pasta",4.5,100,4.35,400.0,HSR,Flat ₹50 off above ₹199,Pizza,Mini Peri Peri Chicken Pizza,317.0
+585,OvenCraft Point (HSR #5),"Italian, Pizza, Pasta",4.5,100,4.35,400.0,HSR,Flat ₹50 off above ₹199,Pasta,White Sauce Penne Pasta,267.0
+586,OvenCraft Point (HSR #5),"Italian, Pizza, Pasta",4.5,100,4.35,400.0,HSR,Flat ₹50 off above ₹199,Pasta,Special White Sauce Penne Pasta,333.0
+587,OvenCraft Point (HSR #5),"Italian, Pizza, Pasta",4.5,100,4.35,400.0,HSR,Flat ₹50 off above ₹199,Pasta,Mini White Sauce Penne Pasta,208.0
+588,OvenCraft Point (HSR #5),"Italian, Pizza, Pasta",4.5,100,4.35,400.0,HSR,Flat ₹50 off above ₹199,Pasta,Arrabbiata Pasta,255.0
+589,OvenCraft Point (HSR #5),"Italian, Pizza, Pasta",4.5,100,4.35,400.0,HSR,Flat ₹50 off above ₹199,Pasta,Special Arrabbiata Pasta,319.0
+590,OvenCraft Point (HSR #5),"Italian, Pizza, Pasta",4.5,100,4.35,400.0,HSR,Flat ₹50 off above ₹199,Pasta,Mini Arrabbiata Pasta,199.0
+591,OvenCraft Point (HSR #5),"Italian, Pizza, Pasta",4.5,100,4.35,400.0,HSR,Flat ₹50 off above ₹199,Sides,Garlic Breadsticks,175.0
+592,OvenCraft Point (HSR #5),"Italian, Pizza, Pasta",4.5,100,4.35,400.0,HSR,Flat ₹50 off above ₹199,Sides,Special Garlic Breadsticks,175.0
+593,OvenCraft Point (HSR #5),"Italian, Pizza, Pasta",4.5,100,4.35,400.0,HSR,Flat ₹50 off above ₹199,Sides,Mini Garlic Breadsticks,175.0
+594,OvenCraft Point (HSR #5),"Italian, Pizza, Pasta",4.5,100,4.35,400.0,HSR,Flat ₹50 off above ₹199,Desserts,Choco Lava Cake,175.0
+595,OvenCraft Point (HSR #5),"Italian, Pizza, Pasta",4.5,100,4.35,400.0,HSR,Flat ₹50 off above ₹199,Desserts,Special Choco Lava Cake,175.0
+596,OvenCraft Point (HSR #5),"Italian, Pizza, Pasta",4.5,100,4.35,400.0,HSR,Flat ₹50 off above ₹199,Desserts,Mini Choco Lava Cake,175.0
+597,OvenCraft Point (HSR #5),"Italian, Pizza, Pasta",4.5,100,4.35,400.0,HSR,Flat ₹50 off above ₹199,Beverages,Mint Mojito,175.0
+598,OvenCraft Point (HSR #5),"Italian, Pizza, Pasta",4.5,100,4.35,400.0,HSR,Flat ₹50 off above ₹199,Beverages,Special Mint Mojito,175.0
+599,OvenCraft Point (HSR #5),"Italian, Pizza, Pasta",4.5,100,4.35,400.0,HSR,Flat ₹50 off above ₹199,Beverages,Mini Mint Mojito,175.0
+600,Spice Express (Indiranagar #5),"North Indian, Biryani, Mughlai",3.7,20,3.95,250.0,Indiranagar,Flat ₹50 off above ₹199,Biryani,Chicken Dum Biryani,259.0
+601,Spice Express (Indiranagar #5),"North Indian, Biryani, Mughlai",3.7,20,3.95,250.0,Indiranagar,Flat ₹50 off above ₹199,Biryani,Special Chicken Dum Biryani,324.0
+602,Spice Express (Indiranagar #5),"North Indian, Biryani, Mughlai",3.7,20,3.95,250.0,Indiranagar,Flat ₹50 off above ₹199,Biryani,Mini Chicken Dum Biryani,202.0
+603,Spice Express (Indiranagar #5),"North Indian, Biryani, Mughlai",3.7,20,3.95,250.0,Indiranagar,Flat ₹50 off above ₹199,Biryani,Veg Paneer Biryani,214.0
+604,Spice Express (Indiranagar #5),"North Indian, Biryani, Mughlai",3.7,20,3.95,250.0,Indiranagar,Flat ₹50 off above ₹199,Biryani,Special Veg Paneer Biryani,268.0
+605,Spice Express (Indiranagar #5),"North Indian, Biryani, Mughlai",3.7,20,3.95,250.0,Indiranagar,Flat ₹50 off above ₹199,Biryani,Mini Veg Paneer Biryani,175.0
+606,Spice Express (Indiranagar #5),"North Indian, Biryani, Mughlai",3.7,20,3.95,250.0,Indiranagar,Flat ₹50 off above ₹199,Main Course,Paneer Butter Masala,248.0
+607,Spice Express (Indiranagar #5),"North Indian, Biryani, Mughlai",3.7,20,3.95,250.0,Indiranagar,Flat ₹50 off above ₹199,Main Course,Special Paneer Butter Masala,310.0
+608,Spice Express (Indiranagar #5),"North Indian, Biryani, Mughlai",3.7,20,3.95,250.0,Indiranagar,Flat ₹50 off above ₹199,Main Course,Mini Paneer Butter Masala,194.0
+609,Spice Express (Indiranagar #5),"North Indian, Biryani, Mughlai",3.7,20,3.95,250.0,Indiranagar,Flat ₹50 off above ₹199,Breads,Butter Naan,175.0
+610,Spice Express (Indiranagar #5),"North Indian, Biryani, Mughlai",3.7,20,3.95,250.0,Indiranagar,Flat ₹50 off above ₹199,Breads,Special Butter Naan,175.0
+611,Spice Express (Indiranagar #5),"North Indian, Biryani, Mughlai",3.7,20,3.95,250.0,Indiranagar,Flat ₹50 off above ₹199,Breads,Mini Butter Naan,175.0
+612,Spice Express (Indiranagar #5),"North Indian, Biryani, Mughlai",3.7,20,3.95,250.0,Indiranagar,Flat ₹50 off above ₹199,Main Course,Dal Makhani,203.0
+613,Spice Express (Indiranagar #5),"North Indian, Biryani, Mughlai",3.7,20,3.95,250.0,Indiranagar,Flat ₹50 off above ₹199,Main Course,Special Dal Makhani,254.0
+614,Spice Express (Indiranagar #5),"North Indian, Biryani, Mughlai",3.7,20,3.95,250.0,Indiranagar,Flat ₹50 off above ₹199,Main Course,Mini Dal Makhani,175.0
+615,Spice Express (Indiranagar #5),"North Indian, Biryani, Mughlai",3.7,20,3.95,250.0,Indiranagar,Flat ₹50 off above ₹199,Breads,Tandoori Roti,175.0
+616,Spice Express (Indiranagar #5),"North Indian, Biryani, Mughlai",3.7,20,3.95,250.0,Indiranagar,Flat ₹50 off above ₹199,Breads,Special Tandoori Roti,175.0
+617,Spice Express (Indiranagar #5),"North Indian, Biryani, Mughlai",3.7,20,3.95,250.0,Indiranagar,Flat ₹50 off above ₹199,Breads,Mini Tandoori Roti,175.0
+618,Spice Express (Indiranagar #5),"North Indian, Biryani, Mughlai",3.7,20,3.95,250.0,Indiranagar,Flat ₹50 off above ₹199,Main Course,Chicken Tikka Masala,293.0
+619,Spice Express (Indiranagar #5),"North Indian, Biryani, Mughlai",3.7,20,3.95,250.0,Indiranagar,Flat ₹50 off above ₹199,Main Course,Special Chicken Tikka Masala,367.0
+620,Spice Express (Indiranagar #5),"North Indian, Biryani, Mughlai",3.7,20,3.95,250.0,Indiranagar,Flat ₹50 off above ₹199,Main Course,Mini Chicken Tikka Masala,229.0
+621,Spice Express (Indiranagar #5),"North Indian, Biryani, Mughlai",3.7,20,3.95,250.0,Indiranagar,Flat ₹50 off above ₹199,Desserts,Gulab Jamun,175.0
+622,Spice Express (Indiranagar #5),"North Indian, Biryani, Mughlai",3.7,20,3.95,250.0,Indiranagar,Flat ₹50 off above ₹199,Desserts,Special Gulab Jamun,175.0
+623,Spice Express (Indiranagar #5),"North Indian, Biryani, Mughlai",3.7,20,3.95,250.0,Indiranagar,Flat ₹50 off above ₹199,Desserts,Mini Gulab Jamun,175.0
+624,Udupi Cafe (Koramangala #5),"South Indian, Beverages",4.1,500,4.095,200.0,Koramangala,No offer,Dosa,Masala Dosa,175.0
+625,Udupi Cafe (Koramangala #5),"South Indian, Beverages",4.1,500,4.095,200.0,Koramangala,No offer,Dosa,Special Masala Dosa,175.0
+626,Udupi Cafe (Koramangala #5),"South Indian, Beverages",4.1,500,4.095,200.0,Koramangala,No offer,Dosa,Mini Masala Dosa,175.0
+627,Udupi Cafe (Koramangala #5),"South Indian, Beverages",4.1,500,4.095,200.0,Koramangala,No offer,Dosa,Butter Masala Dosa,175.0
+628,Udupi Cafe (Koramangala #5),"South Indian, Beverages",4.1,500,4.095,200.0,Koramangala,No offer,Dosa,Special Butter Masala Dosa,175.0
+629,Udupi Cafe (Koramangala #5),"South Indian, Beverages",4.1,500,4.095,200.0,Koramangala,No offer,Dosa,Mini Butter Masala Dosa,175.0
+630,Udupi Cafe (Koramangala #5),"South Indian, Beverages",4.1,500,4.095,200.0,Koramangala,No offer,Dosa,Mysore Masala Dosa,175.0
+631,Udupi Cafe (Koramangala #5),"South Indian, Beverages",4.1,500,4.095,200.0,Koramangala,No offer,Dosa,Special Mysore Masala Dosa,175.0
+632,Udupi Cafe (Koramangala #5),"South Indian, Beverages",4.1,500,4.095,200.0,Koramangala,No offer,Dosa,Mini Mysore Masala Dosa,175.0
+633,Udupi Cafe (Koramangala #5),"South Indian, Beverages",4.1,500,4.095,200.0,Koramangala,No offer,Breakfast,Idli Vada Combo,175.0
+634,Udupi Cafe (Koramangala #5),"South Indian, Beverages",4.1,500,4.095,200.0,Koramangala,No offer,Breakfast,Special Idli Vada Combo,175.0
+635,Udupi Cafe (Koramangala #5),"South Indian, Beverages",4.1,500,4.095,200.0,Koramangala,No offer,Breakfast,Mini Idli Vada Combo,175.0
+636,Udupi Cafe (Koramangala #5),"South Indian, Beverages",4.1,500,4.095,200.0,Koramangala,No offer,Breakfast,Rava Idli,175.0
+637,Udupi Cafe (Koramangala #5),"South Indian, Beverages",4.1,500,4.095,200.0,Koramangala,No offer,Breakfast,Special Rava Idli,175.0
+638,Udupi Cafe (Koramangala #5),"South Indian, Beverages",4.1,500,4.095,200.0,Koramangala,No offer,Breakfast,Mini Rava Idli,175.0
+639,Udupi Cafe (Koramangala #5),"South Indian, Beverages",4.1,500,4.095,200.0,Koramangala,No offer,Beverages,Filter Coffee,175.0
+640,Udupi Cafe (Koramangala #5),"South Indian, Beverages",4.1,500,4.095,200.0,Koramangala,No offer,Beverages,Special Filter Coffee,175.0
+641,Udupi Cafe (Koramangala #5),"South Indian, Beverages",4.1,500,4.095,200.0,Koramangala,No offer,Beverages,Mini Filter Coffee,175.0
+642,Udupi Cafe (Koramangala #5),"South Indian, Beverages",4.1,500,4.095,200.0,Koramangala,No offer,Rice,Curd Rice,175.0
+643,Udupi Cafe (Koramangala #5),"South Indian, Beverages",4.1,500,4.095,200.0,Koramangala,No offer,Rice,Special Curd Rice,175.0
+644,Udupi Cafe (Koramangala #5),"South Indian, Beverages",4.1,500,4.095,200.0,Koramangala,No offer,Rice,Mini Curd Rice,175.0
+645,Udupi Cafe (Koramangala #5),"South Indian, Beverages",4.1,500,4.095,200.0,Koramangala,No offer,Dosa,Ghee Roast Dosa,175.0
+646,Udupi Cafe (Koramangala #5),"South Indian, Beverages",4.1,500,4.095,200.0,Koramangala,No offer,Dosa,Special Ghee Roast Dosa,175.0
+647,Udupi Cafe (Koramangala #5),"South Indian, Beverages",4.1,500,4.095,200.0,Koramangala,No offer,Dosa,Mini Ghee Roast Dosa,175.0
+648,Wok Darbar (JP Nagar #5),"Chinese, Asian, Rice",4.0,250,4.008,400.0,JP Nagar,20% off up to ₹100,Fried Rice,Veg Fried Rice,175.0
+649,Wok Darbar (JP Nagar #5),"Chinese, Asian, Rice",4.0,250,4.008,400.0,JP Nagar,20% off up to ₹100,Fried Rice,Special Veg Fried Rice,175.0
+650,Wok Darbar (JP Nagar #5),"Chinese, Asian, Rice",4.0,250,4.008,400.0,JP Nagar,20% off up to ₹100,Fried Rice,Mini Veg Fried Rice,175.0
+651,Wok Darbar (JP Nagar #5),"Chinese, Asian, Rice",4.0,250,4.008,400.0,JP Nagar,20% off up to ₹100,Fried Rice,Chicken Fried Rice,175.0
+652,Wok Darbar (JP Nagar #5),"Chinese, Asian, Rice",4.0,250,4.008,400.0,JP Nagar,20% off up to ₹100,Fried Rice,Special Chicken Fried Rice,215.0
+653,Wok Darbar (JP Nagar #5),"Chinese, Asian, Rice",4.0,250,4.008,400.0,JP Nagar,20% off up to ₹100,Fried Rice,Mini Chicken Fried Rice,175.0
+654,Wok Darbar (JP Nagar #5),"Chinese, Asian, Rice",4.0,250,4.008,400.0,JP Nagar,20% off up to ₹100,Noodles,Schezwan Noodles,175.0
+655,Wok Darbar (JP Nagar #5),"Chinese, Asian, Rice",4.0,250,4.008,400.0,JP Nagar,20% off up to ₹100,Noodles,Special Schezwan Noodles,187.0
+656,Wok Darbar (JP Nagar #5),"Chinese, Asian, Rice",4.0,250,4.008,400.0,JP Nagar,20% off up to ₹100,Noodles,Mini Schezwan Noodles,175.0
+657,Wok Darbar (JP Nagar #5),"Chinese, Asian, Rice",4.0,250,4.008,400.0,JP Nagar,20% off up to ₹100,Starters,Paneer Chilli Dry,175.0
+658,Wok Darbar (JP Nagar #5),"Chinese, Asian, Rice",4.0,250,4.008,400.0,JP Nagar,20% off up to ₹100,Starters,Special Paneer Chilli Dry,209.0
+659,Wok Darbar (JP Nagar #5),"Chinese, Asian, Rice",4.0,250,4.008,400.0,JP Nagar,20% off up to ₹100,Starters,Mini Paneer Chilli Dry,175.0
+660,Wok Darbar (JP Nagar #5),"Chinese, Asian, Rice",4.0,250,4.008,400.0,JP Nagar,20% off up to ₹100,Momos,Steamed Veg Momos,175.0
+661,Wok Darbar (JP Nagar #5),"Chinese, Asian, Rice",4.0,250,4.008,400.0,JP Nagar,20% off up to ₹100,Momos,Special Steamed Veg Momos,175.0
+662,Wok Darbar (JP Nagar #5),"Chinese, Asian, Rice",4.0,250,4.008,400.0,JP Nagar,20% off up to ₹100,Momos,Mini Steamed Veg Momos,175.0
+663,Wok Darbar (JP Nagar #5),"Chinese, Asian, Rice",4.0,250,4.008,400.0,JP Nagar,20% off up to ₹100,Momos,Chicken Momos,175.0
+664,Wok Darbar (JP Nagar #5),"Chinese, Asian, Rice",4.0,250,4.008,400.0,JP Nagar,20% off up to ₹100,Momos,Special Chicken Momos,175.0
+665,Wok Darbar (JP Nagar #5),"Chinese, Asian, Rice",4.0,250,4.008,400.0,JP Nagar,20% off up to ₹100,Momos,Mini Chicken Momos,175.0
+666,Wok Darbar (JP Nagar #5),"Chinese, Asian, Rice",4.0,250,4.008,400.0,JP Nagar,20% off up to ₹100,Soups,Hot & Sour Soup,175.0
+667,Wok Darbar (JP Nagar #5),"Chinese, Asian, Rice",4.0,250,4.008,400.0,JP Nagar,20% off up to ₹100,Soups,Special Hot & Sour Soup,175.0
+668,Wok Darbar (JP Nagar #5),"Chinese, Asian, Rice",4.0,250,4.008,400.0,JP Nagar,20% off up to ₹100,Soups,Mini Hot & Sour Soup,175.0
+669,Wok Darbar (JP Nagar #5),"Chinese, Asian, Rice",4.0,250,4.008,400.0,JP Nagar,20% off up to ₹100,Beverages,Lemon Iced Tea,175.0
+670,Wok Darbar (JP Nagar #5),"Chinese, Asian, Rice",4.0,250,4.008,400.0,JP Nagar,20% off up to ₹100,Beverages,Special Lemon Iced Tea,175.0
+671,Wok Darbar (JP Nagar #5),"Chinese, Asian, Rice",4.0,250,4.008,400.0,JP Nagar,20% off up to ₹100,Beverages,Mini Lemon Iced Tea,175.0
+672,Urban Junction (Whitefield #5),"Fast Food, Burgers, Beverages",4.6,50,4.325,400.0,Whitefield,No offer,Burgers,Crispy Veg Burger,175.0
+673,Urban Junction (Whitefield #5),"Fast Food, Burgers, Beverages",4.6,50,4.325,400.0,Whitefield,No offer,Burgers,Special Crispy Veg Burger,199.0
+674,Urban Junction (Whitefield #5),"Fast Food, Burgers, Beverages",4.6,50,4.325,400.0,Whitefield,No offer,Burgers,Mini Crispy Veg Burger,175.0
+675,Urban Junction (Whitefield #5),"Fast Food, Burgers, Beverages",4.6,50,4.325,400.0,Whitefield,No offer,Burgers,Classic Chicken Burger,206.0
+676,Urban Junction (Whitefield #5),"Fast Food, Burgers, Beverages",4.6,50,4.325,400.0,Whitefield,No offer,Burgers,Special Classic Chicken Burger,258.0
+677,Urban Junction (Whitefield #5),"Fast Food, Burgers, Beverages",4.6,50,4.325,400.0,Whitefield,No offer,Burgers,Mini Classic Chicken Burger,175.0
+678,Urban Junction (Whitefield #5),"Fast Food, Burgers, Beverages",4.6,50,4.325,400.0,Whitefield,No offer,Sides,Peri Peri Fries,175.0
+679,Urban Junction (Whitefield #5),"Fast Food, Burgers, Beverages",4.6,50,4.325,400.0,Whitefield,No offer,Sides,Special Peri Peri Fries,175.0
+680,Urban Junction (Whitefield #5),"Fast Food, Burgers, Beverages",4.6,50,4.325,400.0,Whitefield,No offer,Sides,Mini Peri Peri Fries,175.0
+681,Urban Junction (Whitefield #5),"Fast Food, Burgers, Beverages",4.6,50,4.325,400.0,Whitefield,No offer,Burgers,Double Cheese Burger,248.0
+682,Urban Junction (Whitefield #5),"Fast Food, Burgers, Beverages",4.6,50,4.325,400.0,Whitefield,No offer,Burgers,Special Double Cheese Burger,310.0
+683,Urban Junction (Whitefield #5),"Fast Food, Burgers, Beverages",4.6,50,4.325,400.0,Whitefield,No offer,Burgers,Mini Double Cheese Burger,193.0
+684,Urban Junction (Whitefield #5),"Fast Food, Burgers, Beverages",4.6,50,4.325,400.0,Whitefield,No offer,Beverages,Chocolate Thick Shake,175.0
+685,Urban Junction (Whitefield #5),"Fast Food, Burgers, Beverages",4.6,50,4.325,400.0,Whitefield,No offer,Beverages,Special Chocolate Thick Shake,214.0
+686,Urban Junction (Whitefield #5),"Fast Food, Burgers, Beverages",4.6,50,4.325,400.0,Whitefield,No offer,Beverages,Mini Chocolate Thick Shake,175.0
+687,Urban Junction (Whitefield #5),"Fast Food, Burgers, Beverages",4.6,50,4.325,400.0,Whitefield,No offer,Beverages,Cold Coffee,175.0
+688,Urban Junction (Whitefield #5),"Fast Food, Burgers, Beverages",4.6,50,4.325,400.0,Whitefield,No offer,Beverages,Special Cold Coffee,177.0
+689,Urban Junction (Whitefield #5),"Fast Food, Burgers, Beverages",4.6,50,4.325,400.0,Whitefield,No offer,Beverages,Mini Cold Coffee,175.0
+690,Urban Junction (Whitefield #5),"Fast Food, Burgers, Beverages",4.6,50,4.325,400.0,Whitefield,No offer,Sides,Loaded Nachos,189.0
+691,Urban Junction (Whitefield #5),"Fast Food, Burgers, Beverages",4.6,50,4.325,400.0,Whitefield,No offer,Sides,Special Loaded Nachos,236.0
+692,Urban Junction (Whitefield #5),"Fast Food, Burgers, Beverages",4.6,50,4.325,400.0,Whitefield,No offer,Sides,Mini Loaded Nachos,175.0
+693,Urban Junction (Whitefield #5),"Fast Food, Burgers, Beverages",4.6,50,4.325,400.0,Whitefield,No offer,Desserts,Brownie Fudge,175.0
+694,Urban Junction (Whitefield #5),"Fast Food, Burgers, Beverages",4.6,50,4.325,400.0,Whitefield,No offer,Desserts,Special Brownie Fudge,175.0
+695,Urban Junction (Whitefield #5),"Fast Food, Burgers, Beverages",4.6,50,4.325,400.0,Whitefield,No offer,Desserts,Mini Brownie Fudge,175.0
+696,OvenCraft Palace (BTM Layout #5),"Italian, Pizza, Pasta",4.0,250,4.008,200.0,BTM Layout,20% off up to ₹100,Pizza,Margherita Pizza,264.0
+697,OvenCraft Palace (BTM Layout #5),"Italian, Pizza, Pasta",4.0,250,4.008,200.0,BTM Layout,20% off up to ₹100,Pizza,Special Margherita Pizza,330.0
+698,OvenCraft Palace (BTM Layout #5),"Italian, Pizza, Pasta",4.0,250,4.008,200.0,BTM Layout,20% off up to ₹100,Pizza,Mini Margherita Pizza,206.0
+699,OvenCraft Palace (BTM Layout #5),"Italian, Pizza, Pasta",4.0,250,4.008,200.0,BTM Layout,20% off up to ₹100,Pizza,Farmhouse Veg Pizza,341.0
+700,OvenCraft Palace (BTM Layout #5),"Italian, Pizza, Pasta",4.0,250,4.008,200.0,BTM Layout,20% off up to ₹100,Pizza,Special Farmhouse Veg Pizza,426.0
+701,OvenCraft Palace (BTM Layout #5),"Italian, Pizza, Pasta",4.0,250,4.008,200.0,BTM Layout,20% off up to ₹100,Pizza,Mini Farmhouse Veg Pizza,266.0
+702,OvenCraft Palace (BTM Layout #5),"Italian, Pizza, Pasta",4.0,250,4.008,200.0,BTM Layout,20% off up to ₹100,Pizza,Peri Peri Chicken Pizza,385.0
+703,OvenCraft Palace (BTM Layout #5),"Italian, Pizza, Pasta",4.0,250,4.008,200.0,BTM Layout,20% off up to ₹100,Pizza,Special Peri Peri Chicken Pizza,481.0
+704,OvenCraft Palace (BTM Layout #5),"Italian, Pizza, Pasta",4.0,250,4.008,200.0,BTM Layout,20% off up to ₹100,Pizza,Mini Peri Peri Chicken Pizza,300.0
+705,OvenCraft Palace (BTM Layout #5),"Italian, Pizza, Pasta",4.0,250,4.008,200.0,BTM Layout,20% off up to ₹100,Pasta,White Sauce Penne Pasta,253.0
+706,OvenCraft Palace (BTM Layout #5),"Italian, Pizza, Pasta",4.0,250,4.008,200.0,BTM Layout,20% off up to ₹100,Pasta,Special White Sauce Penne Pasta,316.0
+707,OvenCraft Palace (BTM Layout #5),"Italian, Pizza, Pasta",4.0,250,4.008,200.0,BTM Layout,20% off up to ₹100,Pasta,Mini White Sauce Penne Pasta,197.0
+708,OvenCraft Palace (BTM Layout #5),"Italian, Pizza, Pasta",4.0,250,4.008,200.0,BTM Layout,20% off up to ₹100,Pasta,Arrabbiata Pasta,242.0
+709,OvenCraft Palace (BTM Layout #5),"Italian, Pizza, Pasta",4.0,250,4.008,200.0,BTM Layout,20% off up to ₹100,Pasta,Special Arrabbiata Pasta,302.0
+710,OvenCraft Palace (BTM Layout #5),"Italian, Pizza, Pasta",4.0,250,4.008,200.0,BTM Layout,20% off up to ₹100,Pasta,Mini Arrabbiata Pasta,189.0
+711,OvenCraft Palace (BTM Layout #5),"Italian, Pizza, Pasta",4.0,250,4.008,200.0,BTM Layout,20% off up to ₹100,Sides,Garlic Breadsticks,175.0
+712,OvenCraft Palace (BTM Layout #5),"Italian, Pizza, Pasta",4.0,250,4.008,200.0,BTM Layout,20% off up to ₹100,Sides,Special Garlic Breadsticks,175.0
+713,OvenCraft Palace (BTM Layout #5),"Italian, Pizza, Pasta",4.0,250,4.008,200.0,BTM Layout,20% off up to ₹100,Sides,Mini Garlic Breadsticks,175.0
+714,OvenCraft Palace (BTM Layout #5),"Italian, Pizza, Pasta",4.0,250,4.008,200.0,BTM Layout,20% off up to ₹100,Desserts,Choco Lava Cake,175.0
+715,OvenCraft Palace (BTM Layout #5),"Italian, Pizza, Pasta",4.0,250,4.008,200.0,BTM Layout,20% off up to ₹100,Desserts,Special Choco Lava Cake,175.0
+716,OvenCraft Palace (BTM Layout #5),"Italian, Pizza, Pasta",4.0,250,4.008,200.0,BTM Layout,20% off up to ₹100,Desserts,Mini Choco Lava Cake,175.0
+717,OvenCraft Palace (BTM Layout #5),"Italian, Pizza, Pasta",4.0,250,4.008,200.0,BTM Layout,20% off up to ₹100,Beverages,Mint Mojito,175.0
+718,OvenCraft Palace (BTM Layout #5),"Italian, Pizza, Pasta",4.0,250,4.008,200.0,BTM Layout,20% off up to ₹100,Beverages,Special Mint Mojito,175.0
+719,OvenCraft Palace (BTM Layout #5),"Italian, Pizza, Pasta",4.0,250,4.008,200.0,BTM Layout,20% off up to ₹100,Beverages,Mini Mint Mojito,175.0
+720,Spice Kitchen (HSR #6),"North Indian, Biryani, Mughlai",4.0,500,4.005,300.0,HSR,20% off up to ₹100,Biryani,Chicken Dum Biryani,233.0
+721,Spice Kitchen (HSR #6),"North Indian, Biryani, Mughlai",4.0,500,4.005,300.0,HSR,20% off up to ₹100,Biryani,Special Chicken Dum Biryani,291.0
+722,Spice Kitchen (HSR #6),"North Indian, Biryani, Mughlai",4.0,500,4.005,300.0,HSR,20% off up to ₹100,Biryani,Mini Chicken Dum Biryani,182.0
+723,Spice Kitchen (HSR #6),"North Indian, Biryani, Mughlai",4.0,500,4.005,300.0,HSR,20% off up to ₹100,Biryani,Veg Paneer Biryani,193.0
+724,Spice Kitchen (HSR #6),"North Indian, Biryani, Mughlai",4.0,500,4.005,300.0,HSR,20% off up to ₹100,Biryani,Special Veg Paneer Biryani,241.0
+725,Spice Kitchen (HSR #6),"North Indian, Biryani, Mughlai",4.0,500,4.005,300.0,HSR,20% off up to ₹100,Biryani,Mini Veg Paneer Biryani,175.0
+726,Spice Kitchen (HSR #6),"North Indian, Biryani, Mughlai",4.0,500,4.005,300.0,HSR,20% off up to ₹100,Main Course,Paneer Butter Masala,223.0
+727,Spice Kitchen (HSR #6),"North Indian, Biryani, Mughlai",4.0,500,4.005,300.0,HSR,20% off up to ₹100,Main Course,Special Paneer Butter Masala,279.0
+728,Spice Kitchen (HSR #6),"North Indian, Biryani, Mughlai",4.0,500,4.005,300.0,HSR,20% off up to ₹100,Main Course,Mini Paneer Butter Masala,175.0
+729,Spice Kitchen (HSR #6),"North Indian, Biryani, Mughlai",4.0,500,4.005,300.0,HSR,20% off up to ₹100,Breads,Butter Naan,175.0
+730,Spice Kitchen (HSR #6),"North Indian, Biryani, Mughlai",4.0,500,4.005,300.0,HSR,20% off up to ₹100,Breads,Special Butter Naan,175.0
+731,Spice Kitchen (HSR #6),"North Indian, Biryani, Mughlai",4.0,500,4.005,300.0,HSR,20% off up to ₹100,Breads,Mini Butter Naan,175.0
+732,Spice Kitchen (HSR #6),"North Indian, Biryani, Mughlai",4.0,500,4.005,300.0,HSR,20% off up to ₹100,Main Course,Dal Makhani,182.0
+733,Spice Kitchen (HSR #6),"North Indian, Biryani, Mughlai",4.0,500,4.005,300.0,HSR,20% off up to ₹100,Main Course,Special Dal Makhani,228.0
+734,Spice Kitchen (HSR #6),"North Indian, Biryani, Mughlai",4.0,500,4.005,300.0,HSR,20% off up to ₹100,Main Course,Mini Dal Makhani,175.0
+735,Spice Kitchen (HSR #6),"North Indian, Biryani, Mughlai",4.0,500,4.005,300.0,HSR,20% off up to ₹100,Breads,Tandoori Roti,175.0
+736,Spice Kitchen (HSR #6),"North Indian, Biryani, Mughlai",4.0,500,4.005,300.0,HSR,20% off up to ₹100,Breads,Special Tandoori Roti,175.0
+737,Spice Kitchen (HSR #6),"North Indian, Biryani, Mughlai",4.0,500,4.005,300.0,HSR,20% off up to ₹100,Breads,Mini Tandoori Roti,175.0
+738,Spice Kitchen (HSR #6),"North Indian, Biryani, Mughlai",4.0,500,4.005,300.0,HSR,20% off up to ₹100,Main Course,Chicken Tikka Masala,264.0
+739,Spice Kitchen (HSR #6),"North Indian, Biryani, Mughlai",4.0,500,4.005,300.0,HSR,20% off up to ₹100,Main Course,Special Chicken Tikka Masala,329.0
+740,Spice Kitchen (HSR #6),"North Indian, Biryani, Mughlai",4.0,500,4.005,300.0,HSR,20% off up to ₹100,Main Course,Mini Chicken Tikka Masala,206.0
+741,Spice Kitchen (HSR #6),"North Indian, Biryani, Mughlai",4.0,500,4.005,300.0,HSR,20% off up to ₹100,Desserts,Gulab Jamun,175.0
+742,Spice Kitchen (HSR #6),"North Indian, Biryani, Mughlai",4.0,500,4.005,300.0,HSR,20% off up to ₹100,Desserts,Special Gulab Jamun,175.0
+743,Spice Kitchen (HSR #6),"North Indian, Biryani, Mughlai",4.0,500,4.005,300.0,HSR,20% off up to ₹100,Desserts,Mini Gulab Jamun,175.0
+744,Udupi Bistro (Indiranagar #6),"South Indian, Beverages",3.7,20,3.95,250.0,Indiranagar,No offer,Dosa,Masala Dosa,175.0
+745,Udupi Bistro (Indiranagar #6),"South Indian, Beverages",3.7,20,3.95,250.0,Indiranagar,No offer,Dosa,Special Masala Dosa,175.0
+746,Udupi Bistro (Indiranagar #6),"South Indian, Beverages",3.7,20,3.95,250.0,Indiranagar,No offer,Dosa,Mini Masala Dosa,175.0
+747,Udupi Bistro (Indiranagar #6),"South Indian, Beverages",3.7,20,3.95,250.0,Indiranagar,No offer,Dosa,Butter Masala Dosa,175.0
+748,Udupi Bistro (Indiranagar #6),"South Indian, Beverages",3.7,20,3.95,250.0,Indiranagar,No offer,Dosa,Special Butter Masala Dosa,175.0
+749,Udupi Bistro (Indiranagar #6),"South Indian, Beverages",3.7,20,3.95,250.0,Indiranagar,No offer,Dosa,Mini Butter Masala Dosa,175.0
+750,Udupi Bistro (Indiranagar #6),"South Indian, Beverages",3.7,20,3.95,250.0,Indiranagar,No offer,Dosa,Mysore Masala Dosa,175.0
+751,Udupi Bistro (Indiranagar #6),"South Indian, Beverages",3.7,20,3.95,250.0,Indiranagar,No offer,Dosa,Special Mysore Masala Dosa,175.0
+752,Udupi Bistro (Indiranagar #6),"South Indian, Beverages",3.7,20,3.95,250.0,Indiranagar,No offer,Dosa,Mini Mysore Masala Dosa,175.0
+753,Udupi Bistro (Indiranagar #6),"South Indian, Beverages",3.7,20,3.95,250.0,Indiranagar,No offer,Breakfast,Idli Vada Combo,175.0
+754,Udupi Bistro (Indiranagar #6),"South Indian, Beverages",3.7,20,3.95,250.0,Indiranagar,No offer,Breakfast,Special Idli Vada Combo,175.0
+755,Udupi Bistro (Indiranagar #6),"South Indian, Beverages",3.7,20,3.95,250.0,Indiranagar,No offer,Breakfast,Mini Idli Vada Combo,175.0
+756,Udupi Bistro (Indiranagar #6),"South Indian, Beverages",3.7,20,3.95,250.0,Indiranagar,No offer,Breakfast,Rava Idli,175.0
+757,Udupi Bistro (Indiranagar #6),"South Indian, Beverages",3.7,20,3.95,250.0,Indiranagar,No offer,Breakfast,Special Rava Idli,175.0
+758,Udupi Bistro (Indiranagar #6),"South Indian, Beverages",3.7,20,3.95,250.0,Indiranagar,No offer,Breakfast,Mini Rava Idli,175.0
+759,Udupi Bistro (Indiranagar #6),"South Indian, Beverages",3.7,20,3.95,250.0,Indiranagar,No offer,Beverages,Filter Coffee,175.0
+760,Udupi Bistro (Indiranagar #6),"South Indian, Beverages",3.7,20,3.95,250.0,Indiranagar,No offer,Beverages,Special Filter Coffee,175.0
+761,Udupi Bistro (Indiranagar #6),"South Indian, Beverages",3.7,20,3.95,250.0,Indiranagar,No offer,Beverages,Mini Filter Coffee,175.0
+762,Udupi Bistro (Indiranagar #6),"South Indian, Beverages",3.7,20,3.95,250.0,Indiranagar,No offer,Rice,Curd Rice,175.0
+763,Udupi Bistro (Indiranagar #6),"South Indian, Beverages",3.7,20,3.95,250.0,Indiranagar,No offer,Rice,Special Curd Rice,175.0
+764,Udupi Bistro (Indiranagar #6),"South Indian, Beverages",3.7,20,3.95,250.0,Indiranagar,No offer,Rice,Mini Curd Rice,175.0
+765,Udupi Bistro (Indiranagar #6),"South Indian, Beverages",3.7,20,3.95,250.0,Indiranagar,No offer,Dosa,Ghee Roast Dosa,175.0
+766,Udupi Bistro (Indiranagar #6),"South Indian, Beverages",3.7,20,3.95,250.0,Indiranagar,No offer,Dosa,Special Ghee Roast Dosa,175.0
+767,Udupi Bistro (Indiranagar #6),"South Indian, Beverages",3.7,20,3.95,250.0,Indiranagar,No offer,Dosa,Mini Ghee Roast Dosa,175.0
+768,Wok Hub (Koramangala #6),"Chinese, Asian, Rice",4.3,100,4.217,300.0,Koramangala,20% off up to ₹100,Fried Rice,Veg Fried Rice,175.0
+769,Wok Hub (Koramangala #6),"Chinese, Asian, Rice",4.3,100,4.217,300.0,Koramangala,20% off up to ₹100,Fried Rice,Special Veg Fried Rice,183.0
+770,Wok Hub (Koramangala #6),"Chinese, Asian, Rice",4.3,100,4.217,300.0,Koramangala,20% off up to ₹100,Fried Rice,Mini Veg Fried Rice,175.0
+771,Wok Hub (Koramangala #6),"Chinese, Asian, Rice",4.3,100,4.217,300.0,Koramangala,20% off up to ₹100,Fried Rice,Chicken Fried Rice,185.0
+772,Wok Hub (Koramangala #6),"Chinese, Asian, Rice",4.3,100,4.217,300.0,Koramangala,20% off up to ₹100,Fried Rice,Special Chicken Fried Rice,232.0
+773,Wok Hub (Koramangala #6),"Chinese, Asian, Rice",4.3,100,4.217,300.0,Koramangala,20% off up to ₹100,Fried Rice,Mini Chicken Fried Rice,175.0
+774,Wok Hub (Koramangala #6),"Chinese, Asian, Rice",4.3,100,4.217,300.0,Koramangala,20% off up to ₹100,Noodles,Schezwan Noodles,175.0
+775,Wok Hub (Koramangala #6),"Chinese, Asian, Rice",4.3,100,4.217,300.0,Koramangala,20% off up to ₹100,Noodles,Special Schezwan Noodles,201.0
+776,Wok Hub (Koramangala #6),"Chinese, Asian, Rice",4.3,100,4.217,300.0,Koramangala,20% off up to ₹100,Noodles,Mini Schezwan Noodles,175.0
+777,Wok Hub (Koramangala #6),"Chinese, Asian, Rice",4.3,100,4.217,300.0,Koramangala,20% off up to ₹100,Starters,Paneer Chilli Dry,181.0
+778,Wok Hub (Koramangala #6),"Chinese, Asian, Rice",4.3,100,4.217,300.0,Koramangala,20% off up to ₹100,Starters,Special Paneer Chilli Dry,226.0
+779,Wok Hub (Koramangala #6),"Chinese, Asian, Rice",4.3,100,4.217,300.0,Koramangala,20% off up to ₹100,Starters,Mini Paneer Chilli Dry,175.0
+780,Wok Hub (Koramangala #6),"Chinese, Asian, Rice",4.3,100,4.217,300.0,Koramangala,20% off up to ₹100,Momos,Steamed Veg Momos,175.0
+781,Wok Hub (Koramangala #6),"Chinese, Asian, Rice",4.3,100,4.217,300.0,Koramangala,20% off up to ₹100,Momos,Special Steamed Veg Momos,175.0
+782,Wok Hub (Koramangala #6),"Chinese, Asian, Rice",4.3,100,4.217,300.0,Koramangala,20% off up to ₹100,Momos,Mini Steamed Veg Momos,175.0
+783,Wok Hub (Koramangala #6),"Chinese, Asian, Rice",4.3,100,4.217,300.0,Koramangala,20% off up to ₹100,Momos,Chicken Momos,175.0
+784,Wok Hub (Koramangala #6),"Chinese, Asian, Rice",4.3,100,4.217,300.0,Koramangala,20% off up to ₹100,Momos,Special Chicken Momos,175.0
+785,Wok Hub (Koramangala #6),"Chinese, Asian, Rice",4.3,100,4.217,300.0,Koramangala,20% off up to ₹100,Momos,Mini Chicken Momos,175.0
+786,Wok Hub (Koramangala #6),"Chinese, Asian, Rice",4.3,100,4.217,300.0,Koramangala,20% off up to ₹100,Soups,Hot & Sour Soup,175.0
+787,Wok Hub (Koramangala #6),"Chinese, Asian, Rice",4.3,100,4.217,300.0,Koramangala,20% off up to ₹100,Soups,Special Hot & Sour Soup,175.0
+788,Wok Hub (Koramangala #6),"Chinese, Asian, Rice",4.3,100,4.217,300.0,Koramangala,20% off up to ₹100,Soups,Mini Hot & Sour Soup,175.0
+789,Wok Hub (Koramangala #6),"Chinese, Asian, Rice",4.3,100,4.217,300.0,Koramangala,20% off up to ₹100,Beverages,Lemon Iced Tea,175.0
+790,Wok Hub (Koramangala #6),"Chinese, Asian, Rice",4.3,100,4.217,300.0,Koramangala,20% off up to ₹100,Beverages,Special Lemon Iced Tea,175.0
+791,Wok Hub (Koramangala #6),"Chinese, Asian, Rice",4.3,100,4.217,300.0,Koramangala,20% off up to ₹100,Beverages,Mini Lemon Iced Tea,175.0
+792,Urban Corner (JP Nagar #6),"Fast Food, Burgers, Beverages",3.6,100,3.75,200.0,JP Nagar,Free delivery on ₹149+,Burgers,Crispy Veg Burger,175.0
+793,Urban Corner (JP Nagar #6),"Fast Food, Burgers, Beverages",3.6,100,3.75,200.0,JP Nagar,Free delivery on ₹149+,Burgers,Special Crispy Veg Burger,175.0
+794,Urban Corner (JP Nagar #6),"Fast Food, Burgers, Beverages",3.6,100,3.75,200.0,JP Nagar,Free delivery on ₹149+,Burgers,Mini Crispy Veg Burger,175.0
+795,Urban Corner (JP Nagar #6),"Fast Food, Burgers, Beverages",3.6,100,3.75,200.0,JP Nagar,Free delivery on ₹149+,Burgers,Classic Chicken Burger,175.0
+796,Urban Corner (JP Nagar #6),"Fast Food, Burgers, Beverages",3.6,100,3.75,200.0,JP Nagar,Free delivery on ₹149+,Burgers,Special Classic Chicken Burger,189.0
+797,Urban Corner (JP Nagar #6),"Fast Food, Burgers, Beverages",3.6,100,3.75,200.0,JP Nagar,Free delivery on ₹149+,Burgers,Mini Classic Chicken Burger,175.0
+798,Urban Corner (JP Nagar #6),"Fast Food, Burgers, Beverages",3.6,100,3.75,200.0,JP Nagar,Free delivery on ₹149+,Sides,Peri Peri Fries,175.0
+799,Urban Corner (JP Nagar #6),"Fast Food, Burgers, Beverages",3.6,100,3.75,200.0,JP Nagar,Free delivery on ₹149+,Sides,Special Peri Peri Fries,175.0
+800,Urban Corner (JP Nagar #6),"Fast Food, Burgers, Beverages",3.6,100,3.75,200.0,JP Nagar,Free delivery on ₹149+,Sides,Mini Peri Peri Fries,175.0
+801,Urban Corner (JP Nagar #6),"Fast Food, Burgers, Beverages",3.6,100,3.75,200.0,JP Nagar,Free delivery on ₹149+,Burgers,Double Cheese Burger,182.0
+802,Urban Corner (JP Nagar #6),"Fast Food, Burgers, Beverages",3.6,100,3.75,200.0,JP Nagar,Free delivery on ₹149+,Burgers,Special Double Cheese Burger,227.0
+803,Urban Corner (JP Nagar #6),"Fast Food, Burgers, Beverages",3.6,100,3.75,200.0,JP Nagar,Free delivery on ₹149+,Burgers,Mini Double Cheese Burger,175.0
+804,Urban Corner (JP Nagar #6),"Fast Food, Burgers, Beverages",3.6,100,3.75,200.0,JP Nagar,Free delivery on ₹149+,Beverages,Chocolate Thick Shake,175.0
+805,Urban Corner (JP Nagar #6),"Fast Food, Burgers, Beverages",3.6,100,3.75,200.0,JP Nagar,Free delivery on ₹149+,Beverages,Special Chocolate Thick Shake,175.0
+806,Urban Corner (JP Nagar #6),"Fast Food, Burgers, Beverages",3.6,100,3.75,200.0,JP Nagar,Free delivery on ₹149+,Beverages,Mini Chocolate Thick Shake,175.0
+807,Urban Corner (JP Nagar #6),"Fast Food, Burgers, Beverages",3.6,100,3.75,200.0,JP Nagar,Free delivery on ₹149+,Beverages,Cold Coffee,175.0
+808,Urban Corner (JP Nagar #6),"Fast Food, Burgers, Beverages",3.6,100,3.75,200.0,JP Nagar,Free delivery on ₹149+,Beverages,Special Cold Coffee,175.0
+809,Urban Corner (JP Nagar #6),"Fast Food, Burgers, Beverages",3.6,100,3.75,200.0,JP Nagar,Free delivery on ₹149+,Beverages,Mini Cold Coffee,175.0
+810,Urban Corner (JP Nagar #6),"Fast Food, Burgers, Beverages",3.6,100,3.75,200.0,JP Nagar,Free delivery on ₹149+,Sides,Loaded Nachos,175.0
+811,Urban Corner (JP Nagar #6),"Fast Food, Burgers, Beverages",3.6,100,3.75,200.0,JP Nagar,Free delivery on ₹149+,Sides,Special Loaded Nachos,175.0
+812,Urban Corner (JP Nagar #6),"Fast Food, Burgers, Beverages",3.6,100,3.75,200.0,JP Nagar,Free delivery on ₹149+,Sides,Mini Loaded Nachos,175.0
+813,Urban Corner (JP Nagar #6),"Fast Food, Burgers, Beverages",3.6,100,3.75,200.0,JP Nagar,Free delivery on ₹149+,Desserts,Brownie Fudge,175.0
+814,Urban Corner (JP Nagar #6),"Fast Food, Burgers, Beverages",3.6,100,3.75,200.0,JP Nagar,Free delivery on ₹149+,Desserts,Special Brownie Fudge,175.0
+815,Urban Corner (JP Nagar #6),"Fast Food, Burgers, Beverages",3.6,100,3.75,200.0,JP Nagar,Free delivery on ₹149+,Desserts,Mini Brownie Fudge,175.0
+816,OvenCraft Point (Whitefield #6),"Italian, Pizza, Pasta",3.8,100,3.883,500.0,Whitefield,20% off up to ₹100,Pizza,Margherita Pizza,237.0
+817,OvenCraft Point (Whitefield #6),"Italian, Pizza, Pasta",3.8,100,3.883,500.0,Whitefield,20% off up to ₹100,Pizza,Special Margherita Pizza,296.0
+818,OvenCraft Point (Whitefield #6),"Italian, Pizza, Pasta",3.8,100,3.883,500.0,Whitefield,20% off up to ₹100,Pizza,Mini Margherita Pizza,185.0
+819,OvenCraft Point (Whitefield #6),"Italian, Pizza, Pasta",3.8,100,3.883,500.0,Whitefield,20% off up to ₹100,Pizza,Farmhouse Veg Pizza,306.0
+820,OvenCraft Point (Whitefield #6),"Italian, Pizza, Pasta",3.8,100,3.883,500.0,Whitefield,20% off up to ₹100,Pizza,Special Farmhouse Veg Pizza,382.0
+821,OvenCraft Point (Whitefield #6),"Italian, Pizza, Pasta",3.8,100,3.883,500.0,Whitefield,20% off up to ₹100,Pizza,Mini Farmhouse Veg Pizza,239.0
+822,OvenCraft Point (Whitefield #6),"Italian, Pizza, Pasta",3.8,100,3.883,500.0,Whitefield,20% off up to ₹100,Pizza,Peri Peri Chicken Pizza,345.0
+823,OvenCraft Point (Whitefield #6),"Italian, Pizza, Pasta",3.8,100,3.883,500.0,Whitefield,20% off up to ₹100,Pizza,Special Peri Peri Chicken Pizza,432.0
+824,OvenCraft Point (Whitefield #6),"Italian, Pizza, Pasta",3.8,100,3.883,500.0,Whitefield,20% off up to ₹100,Pizza,Mini Peri Peri Chicken Pizza,269.0
+825,OvenCraft Point (Whitefield #6),"Italian, Pizza, Pasta",3.8,100,3.883,500.0,Whitefield,20% off up to ₹100,Pasta,White Sauce Penne Pasta,227.0
+826,OvenCraft Point (Whitefield #6),"Italian, Pizza, Pasta",3.8,100,3.883,500.0,Whitefield,20% off up to ₹100,Pasta,Special White Sauce Penne Pasta,284.0
+827,OvenCraft Point (Whitefield #6),"Italian, Pizza, Pasta",3.8,100,3.883,500.0,Whitefield,20% off up to ₹100,Pasta,Mini White Sauce Penne Pasta,177.0
+828,OvenCraft Point (Whitefield #6),"Italian, Pizza, Pasta",3.8,100,3.883,500.0,Whitefield,20% off up to ₹100,Pasta,Arrabbiata Pasta,217.0
+829,OvenCraft Point (Whitefield #6),"Italian, Pizza, Pasta",3.8,100,3.883,500.0,Whitefield,20% off up to ₹100,Pasta,Special Arrabbiata Pasta,271.0
+830,OvenCraft Point (Whitefield #6),"Italian, Pizza, Pasta",3.8,100,3.883,500.0,Whitefield,20% off up to ₹100,Pasta,Mini Arrabbiata Pasta,175.0
+831,OvenCraft Point (Whitefield #6),"Italian, Pizza, Pasta",3.8,100,3.883,500.0,Whitefield,20% off up to ₹100,Sides,Garlic Breadsticks,175.0
+832,OvenCraft Point (Whitefield #6),"Italian, Pizza, Pasta",3.8,100,3.883,500.0,Whitefield,20% off up to ₹100,Sides,Special Garlic Breadsticks,175.0
+833,OvenCraft Point (Whitefield #6),"Italian, Pizza, Pasta",3.8,100,3.883,500.0,Whitefield,20% off up to ₹100,Sides,Mini Garlic Breadsticks,175.0
+834,OvenCraft Point (Whitefield #6),"Italian, Pizza, Pasta",3.8,100,3.883,500.0,Whitefield,20% off up to ₹100,Desserts,Choco Lava Cake,175.0
+835,OvenCraft Point (Whitefield #6),"Italian, Pizza, Pasta",3.8,100,3.883,500.0,Whitefield,20% off up to ₹100,Desserts,Special Choco Lava Cake,175.0
+836,OvenCraft Point (Whitefield #6),"Italian, Pizza, Pasta",3.8,100,3.883,500.0,Whitefield,20% off up to ₹100,Desserts,Mini Choco Lava Cake,175.0
+837,OvenCraft Point (Whitefield #6),"Italian, Pizza, Pasta",3.8,100,3.883,500.0,Whitefield,20% off up to ₹100,Beverages,Mint Mojito,175.0
+838,OvenCraft Point (Whitefield #6),"Italian, Pizza, Pasta",3.8,100,3.883,500.0,Whitefield,20% off up to ₹100,Beverages,Special Mint Mojito,175.0
+839,OvenCraft Point (Whitefield #6),"Italian, Pizza, Pasta",3.8,100,3.883,500.0,Whitefield,20% off up to ₹100,Beverages,Mini Mint Mojito,175.0
+840,Spice Express (BTM Layout #6),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Biryani,Chicken Dum Biryani,228.0
+841,Spice Express (BTM Layout #6),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Biryani,Special Chicken Dum Biryani,284.0
+842,Spice Express (BTM Layout #6),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Biryani,Mini Chicken Dum Biryani,177.0
+843,Spice Express (BTM Layout #6),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Biryani,Veg Paneer Biryani,188.0
+844,Spice Express (BTM Layout #6),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Biryani,Special Veg Paneer Biryani,235.0
+845,Spice Express (BTM Layout #6),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Biryani,Mini Veg Paneer Biryani,175.0
+846,Spice Express (BTM Layout #6),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Main Course,Paneer Butter Masala,218.0
+847,Spice Express (BTM Layout #6),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Main Course,Special Paneer Butter Masala,272.0
+848,Spice Express (BTM Layout #6),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Main Course,Mini Paneer Butter Masala,175.0
+849,Spice Express (BTM Layout #6),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Breads,Butter Naan,175.0
+850,Spice Express (BTM Layout #6),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Breads,Special Butter Naan,175.0
+851,Spice Express (BTM Layout #6),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Breads,Mini Butter Naan,175.0
+852,Spice Express (BTM Layout #6),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Main Course,Dal Makhani,178.0
+853,Spice Express (BTM Layout #6),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Main Course,Special Dal Makhani,223.0
+854,Spice Express (BTM Layout #6),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Main Course,Mini Dal Makhani,175.0
+855,Spice Express (BTM Layout #6),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Breads,Tandoori Roti,175.0
+856,Spice Express (BTM Layout #6),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Breads,Special Tandoori Roti,175.0
+857,Spice Express (BTM Layout #6),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Breads,Mini Tandoori Roti,175.0
+858,Spice Express (BTM Layout #6),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Main Course,Chicken Tikka Masala,257.0
+859,Spice Express (BTM Layout #6),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Main Course,Special Chicken Tikka Masala,322.0
+860,Spice Express (BTM Layout #6),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Main Course,Mini Chicken Tikka Masala,201.0
+861,Spice Express (BTM Layout #6),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Desserts,Gulab Jamun,175.0
+862,Spice Express (BTM Layout #6),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Desserts,Special Gulab Jamun,175.0
+863,Spice Express (BTM Layout #6),"North Indian, Biryani, Mughlai",4.3,100,4.217,300.0,BTM Layout,Flat ₹50 off above ₹199,Desserts,Mini Gulab Jamun,175.0
+864,Udupi Cafe (HSR #7),"South Indian, Beverages",3.9,20,4.007,400.0,HSR,Flat ₹50 off above ₹199,Dosa,Masala Dosa,175.0
+865,Udupi Cafe (HSR #7),"South Indian, Beverages",3.9,20,4.007,400.0,HSR,Flat ₹50 off above ₹199,Dosa,Special Masala Dosa,175.0
+866,Udupi Cafe (HSR #7),"South Indian, Beverages",3.9,20,4.007,400.0,HSR,Flat ₹50 off above ₹199,Dosa,Mini Masala Dosa,175.0
+867,Udupi Cafe (HSR #7),"South Indian, Beverages",3.9,20,4.007,400.0,HSR,Flat ₹50 off above ₹199,Dosa,Butter Masala Dosa,175.0
+868,Udupi Cafe (HSR #7),"South Indian, Beverages",3.9,20,4.007,400.0,HSR,Flat ₹50 off above ₹199,Dosa,Special Butter Masala Dosa,175.0
+869,Udupi Cafe (HSR #7),"South Indian, Beverages",3.9,20,4.007,400.0,HSR,Flat ₹50 off above ₹199,Dosa,Mini Butter Masala Dosa,175.0
+870,Udupi Cafe (HSR #7),"South Indian, Beverages",3.9,20,4.007,400.0,HSR,Flat ₹50 off above ₹199,Dosa,Mysore Masala Dosa,175.0
+871,Udupi Cafe (HSR #7),"South Indian, Beverages",3.9,20,4.007,400.0,HSR,Flat ₹50 off above ₹199,Dosa,Special Mysore Masala Dosa,175.0
+872,Udupi Cafe (HSR #7),"South Indian, Beverages",3.9,20,4.007,400.0,HSR,Flat ₹50 off above ₹199,Dosa,Mini Mysore Masala Dosa,175.0
+873,Udupi Cafe (HSR #7),"South Indian, Beverages",3.9,20,4.007,400.0,HSR,Flat ₹50 off above ₹199,Breakfast,Idli Vada Combo,175.0
+874,Udupi Cafe (HSR #7),"South Indian, Beverages",3.9,20,4.007,400.0,HSR,Flat ₹50 off above ₹199,Breakfast,Special Idli Vada Combo,175.0
+875,Udupi Cafe (HSR #7),"South Indian, Beverages",3.9,20,4.007,400.0,HSR,Flat ₹50 off above ₹199,Breakfast,Mini Idli Vada Combo,175.0
+876,Udupi Cafe (HSR #7),"South Indian, Beverages",3.9,20,4.007,400.0,HSR,Flat ₹50 off above ₹199,Breakfast,Rava Idli,175.0
+877,Udupi Cafe (HSR #7),"South Indian, Beverages",3.9,20,4.007,400.0,HSR,Flat ₹50 off above ₹199,Breakfast,Special Rava Idli,175.0
+878,Udupi Cafe (HSR #7),"South Indian, Beverages",3.9,20,4.007,400.0,HSR,Flat ₹50 off above ₹199,Breakfast,Mini Rava Idli,175.0
+879,Udupi Cafe (HSR #7),"South Indian, Beverages",3.9,20,4.007,400.0,HSR,Flat ₹50 off above ₹199,Beverages,Filter Coffee,175.0
+880,Udupi Cafe (HSR #7),"South Indian, Beverages",3.9,20,4.007,400.0,HSR,Flat ₹50 off above ₹199,Beverages,Special Filter Coffee,175.0
+881,Udupi Cafe (HSR #7),"South Indian, Beverages",3.9,20,4.007,400.0,HSR,Flat ₹50 off above ₹199,Beverages,Mini Filter Coffee,175.0
+882,Udupi Cafe (HSR #7),"South Indian, Beverages",3.9,20,4.007,400.0,HSR,Flat ₹50 off above ₹199,Rice,Curd Rice,175.0
+883,Udupi Cafe (HSR #7),"South Indian, Beverages",3.9,20,4.007,400.0,HSR,Flat ₹50 off above ₹199,Rice,Special Curd Rice,175.0
+884,Udupi Cafe (HSR #7),"South Indian, Beverages",3.9,20,4.007,400.0,HSR,Flat ₹50 off above ₹199,Rice,Mini Curd Rice,175.0
+885,Udupi Cafe (HSR #7),"South Indian, Beverages",3.9,20,4.007,400.0,HSR,Flat ₹50 off above ₹199,Dosa,Ghee Roast Dosa,175.0
+886,Udupi Cafe (HSR #7),"South Indian, Beverages",3.9,20,4.007,400.0,HSR,Flat ₹50 off above ₹199,Dosa,Special Ghee Roast Dosa,175.0
+887,Udupi Cafe (HSR #7),"South Indian, Beverages",3.9,20,4.007,400.0,HSR,Flat ₹50 off above ₹199,Dosa,Mini Ghee Roast Dosa,175.0
+888,Wok Darbar (Indiranagar #7),"Chinese, Asian, Rice",4.6,20,4.207,500.0,Indiranagar,Free delivery on ₹149+,Fried Rice,Veg Fried Rice,175.0
+889,Wok Darbar (Indiranagar #7),"Chinese, Asian, Rice",4.6,20,4.207,500.0,Indiranagar,Free delivery on ₹149+,Fried Rice,Special Veg Fried Rice,195.0
+890,Wok Darbar (Indiranagar #7),"Chinese, Asian, Rice",4.6,20,4.207,500.0,Indiranagar,Free delivery on ₹149+,Fried Rice,Mini Veg Fried Rice,175.0
+891,Wok Darbar (Indiranagar #7),"Chinese, Asian, Rice",4.6,20,4.207,500.0,Indiranagar,Free delivery on ₹149+,Fried Rice,Chicken Fried Rice,197.0
+892,Wok Darbar (Indiranagar #7),"Chinese, Asian, Rice",4.6,20,4.207,500.0,Indiranagar,Free delivery on ₹149+,Fried Rice,Special Chicken Fried Rice,247.0
+893,Wok Darbar (Indiranagar #7),"Chinese, Asian, Rice",4.6,20,4.207,500.0,Indiranagar,Free delivery on ₹149+,Fried Rice,Mini Chicken Fried Rice,175.0
+894,Wok Darbar (Indiranagar #7),"Chinese, Asian, Rice",4.6,20,4.207,500.0,Indiranagar,Free delivery on ₹149+,Noodles,Schezwan Noodles,175.0
+895,Wok Darbar (Indiranagar #7),"Chinese, Asian, Rice",4.6,20,4.207,500.0,Indiranagar,Free delivery on ₹149+,Noodles,Special Schezwan Noodles,214.0
+896,Wok Darbar (Indiranagar #7),"Chinese, Asian, Rice",4.6,20,4.207,500.0,Indiranagar,Free delivery on ₹149+,Noodles,Mini Schezwan Noodles,175.0
+897,Wok Darbar (Indiranagar #7),"Chinese, Asian, Rice",4.6,20,4.207,500.0,Indiranagar,Free delivery on ₹149+,Starters,Paneer Chilli Dry,192.0
+898,Wok Darbar (Indiranagar #7),"Chinese, Asian, Rice",4.6,20,4.207,500.0,Indiranagar,Free delivery on ₹149+,Starters,Special Paneer Chilli Dry,240.0
+899,Wok Darbar (Indiranagar #7),"Chinese, Asian, Rice",4.6,20,4.207,500.0,Indiranagar,Free delivery on ₹149+,Starters,Mini Paneer Chilli Dry,175.0
+900,Wok Darbar (Indiranagar #7),"Chinese, Asian, Rice",4.6,20,4.207,500.0,Indiranagar,Free delivery on ₹149+,Momos,Steamed Veg Momos,175.0
+901,Wok Darbar (Indiranagar #7),"Chinese, Asian, Rice",4.6,20,4.207,500.0,Indiranagar,Free delivery on ₹149+,Momos,Special Steamed Veg Momos,175.0
+902,Wok Darbar (Indiranagar #7),"Chinese, Asian, Rice",4.6,20,4.207,500.0,Indiranagar,Free delivery on ₹149+,Momos,Mini Steamed Veg Momos,175.0
+903,Wok Darbar (Indiranagar #7),"Chinese, Asian, Rice",4.6,20,4.207,500.0,Indiranagar,Free delivery on ₹149+,Momos,Chicken Momos,175.0
+904,Wok Darbar (Indiranagar #7),"Chinese, Asian, Rice",4.6,20,4.207,500.0,Indiranagar,Free delivery on ₹149+,Momos,Special Chicken Momos,175.0
+905,Wok Darbar (Indiranagar #7),"Chinese, Asian, Rice",4.6,20,4.207,500.0,Indiranagar,Free delivery on ₹149+,Momos,Mini Chicken Momos,175.0
+906,Wok Darbar (Indiranagar #7),"Chinese, Asian, Rice",4.6,20,4.207,500.0,Indiranagar,Free delivery on ₹149+,Soups,Hot & Sour Soup,175.0
+907,Wok Darbar (Indiranagar #7),"Chinese, Asian, Rice",4.6,20,4.207,500.0,Indiranagar,Free delivery on ₹149+,Soups,Special Hot & Sour Soup,175.0
+908,Wok Darbar (Indiranagar #7),"Chinese, Asian, Rice",4.6,20,4.207,500.0,Indiranagar,Free delivery on ₹149+,Soups,Mini Hot & Sour Soup,175.0
+909,Wok Darbar (Indiranagar #7),"Chinese, Asian, Rice",4.6,20,4.207,500.0,Indiranagar,Free delivery on ₹149+,Beverages,Lemon Iced Tea,175.0
+910,Wok Darbar (Indiranagar #7),"Chinese, Asian, Rice",4.6,20,4.207,500.0,Indiranagar,Free delivery on ₹149+,Beverages,Special Lemon Iced Tea,175.0
+911,Wok Darbar (Indiranagar #7),"Chinese, Asian, Rice",4.6,20,4.207,500.0,Indiranagar,Free delivery on ₹149+,Beverages,Mini Lemon Iced Tea,175.0
+912,Urban Junction (Koramangala #7),"Fast Food, Burgers, Beverages",3.9,500,3.914,200.0,Koramangala,Free delivery on ₹149+,Burgers,Crispy Veg Burger,175.0
+913,Urban Junction (Koramangala #7),"Fast Food, Burgers, Beverages",3.9,500,3.914,200.0,Koramangala,Free delivery on ₹149+,Burgers,Special Crispy Veg Burger,210.0
+914,Urban Junction (Koramangala #7),"Fast Food, Burgers, Beverages",3.9,500,3.914,200.0,Koramangala,Free delivery on ₹149+,Burgers,Mini Crispy Veg Burger,175.0
+915,Urban Junction (Koramangala #7),"Fast Food, Burgers, Beverages",3.9,500,3.914,200.0,Koramangala,Free delivery on ₹149+,Burgers,Classic Chicken Burger,218.0
+916,Urban Junction (Koramangala #7),"Fast Food, Burgers, Beverages",3.9,500,3.914,200.0,Koramangala,Free delivery on ₹149+,Burgers,Special Classic Chicken Burger,272.0
+917,Urban Junction (Koramangala #7),"Fast Food, Burgers, Beverages",3.9,500,3.914,200.0,Koramangala,Free delivery on ₹149+,Burgers,Mini Classic Chicken Burger,175.0
+918,Urban Junction (Koramangala #7),"Fast Food, Burgers, Beverages",3.9,500,3.914,200.0,Koramangala,Free delivery on ₹149+,Sides,Peri Peri Fries,175.0
+919,Urban Junction (Koramangala #7),"Fast Food, Burgers, Beverages",3.9,500,3.914,200.0,Koramangala,Free delivery on ₹149+,Sides,Special Peri Peri Fries,175.0
+920,Urban Junction (Koramangala #7),"Fast Food, Burgers, Beverages",3.9,500,3.914,200.0,Koramangala,Free delivery on ₹149+,Sides,Mini Peri Peri Fries,175.0
+921,Urban Junction (Koramangala #7),"Fast Food, Burgers, Beverages",3.9,500,3.914,200.0,Koramangala,Free delivery on ₹149+,Burgers,Double Cheese Burger,261.0
+922,Urban Junction (Koramangala #7),"Fast Food, Burgers, Beverages",3.9,500,3.914,200.0,Koramangala,Free delivery on ₹149+,Burgers,Special Double Cheese Burger,326.0
+923,Urban Junction (Koramangala #7),"Fast Food, Burgers, Beverages",3.9,500,3.914,200.0,Koramangala,Free delivery on ₹149+,Burgers,Mini Double Cheese Burger,204.0
+924,Urban Junction (Koramangala #7),"Fast Food, Burgers, Beverages",3.9,500,3.914,200.0,Koramangala,Free delivery on ₹149+,Beverages,Chocolate Thick Shake,180.0
+925,Urban Junction (Koramangala #7),"Fast Food, Burgers, Beverages",3.9,500,3.914,200.0,Koramangala,Free delivery on ₹149+,Beverages,Special Chocolate Thick Shake,225.0
+926,Urban Junction (Koramangala #7),"Fast Food, Burgers, Beverages",3.9,500,3.914,200.0,Koramangala,Free delivery on ₹149+,Beverages,Mini Chocolate Thick Shake,175.0
+927,Urban Junction (Koramangala #7),"Fast Food, Burgers, Beverages",3.9,500,3.914,200.0,Koramangala,Free delivery on ₹149+,Beverages,Cold Coffee,175.0
+928,Urban Junction (Koramangala #7),"Fast Food, Burgers, Beverages",3.9,500,3.914,200.0,Koramangala,Free delivery on ₹149+,Beverages,Special Cold Coffee,187.0
+929,Urban Junction (Koramangala #7),"Fast Food, Burgers, Beverages",3.9,500,3.914,200.0,Koramangala,Free delivery on ₹149+,Beverages,Mini Cold Coffee,175.0
+930,Urban Junction (Koramangala #7),"Fast Food, Burgers, Beverages",3.9,500,3.914,200.0,Koramangala,Free delivery on ₹149+,Sides,Loaded Nachos,199.0
+931,Urban Junction (Koramangala #7),"Fast Food, Burgers, Beverages",3.9,500,3.914,200.0,Koramangala,Free delivery on ₹149+,Sides,Special Loaded Nachos,249.0
+932,Urban Junction (Koramangala #7),"Fast Food, Burgers, Beverages",3.9,500,3.914,200.0,Koramangala,Free delivery on ₹149+,Sides,Mini Loaded Nachos,175.0
+933,Urban Junction (Koramangala #7),"Fast Food, Burgers, Beverages",3.9,500,3.914,200.0,Koramangala,Free delivery on ₹149+,Desserts,Brownie Fudge,175.0
+934,Urban Junction (Koramangala #7),"Fast Food, Burgers, Beverages",3.9,500,3.914,200.0,Koramangala,Free delivery on ₹149+,Desserts,Special Brownie Fudge,179.0
+935,Urban Junction (Koramangala #7),"Fast Food, Burgers, Beverages",3.9,500,3.914,200.0,Koramangala,Free delivery on ₹149+,Desserts,Mini Brownie Fudge,175.0
+936,OvenCraft Palace (JP Nagar #7),"Italian, Pizza, Pasta",4.6,1000,4.574,300.0,JP Nagar,15% off on combos,Pizza,Margherita Pizza,262.0
+937,OvenCraft Palace (JP Nagar #7),"Italian, Pizza, Pasta",4.6,1000,4.574,300.0,JP Nagar,15% off on combos,Pizza,Special Margherita Pizza,328.0
+938,OvenCraft Palace (JP Nagar #7),"Italian, Pizza, Pasta",4.6,1000,4.574,300.0,JP Nagar,15% off on combos,Pizza,Mini Margherita Pizza,205.0
+939,OvenCraft Palace (JP Nagar #7),"Italian, Pizza, Pasta",4.6,1000,4.574,300.0,JP Nagar,15% off on combos,Pizza,Farmhouse Veg Pizza,339.0
+940,OvenCraft Palace (JP Nagar #7),"Italian, Pizza, Pasta",4.6,1000,4.574,300.0,JP Nagar,15% off on combos,Pizza,Special Farmhouse Veg Pizza,424.0
+941,OvenCraft Palace (JP Nagar #7),"Italian, Pizza, Pasta",4.6,1000,4.574,300.0,JP Nagar,15% off on combos,Pizza,Mini Farmhouse Veg Pizza,264.0
+942,OvenCraft Palace (JP Nagar #7),"Italian, Pizza, Pasta",4.6,1000,4.574,300.0,JP Nagar,15% off on combos,Pizza,Peri Peri Chicken Pizza,383.0
+943,OvenCraft Palace (JP Nagar #7),"Italian, Pizza, Pasta",4.6,1000,4.574,300.0,JP Nagar,15% off on combos,Pizza,Special Peri Peri Chicken Pizza,478.0
+944,OvenCraft Palace (JP Nagar #7),"Italian, Pizza, Pasta",4.6,1000,4.574,300.0,JP Nagar,15% off on combos,Pizza,Mini Peri Peri Chicken Pizza,298.0
+945,OvenCraft Palace (JP Nagar #7),"Italian, Pizza, Pasta",4.6,1000,4.574,300.0,JP Nagar,15% off on combos,Pasta,White Sauce Penne Pasta,251.0
+946,OvenCraft Palace (JP Nagar #7),"Italian, Pizza, Pasta",4.6,1000,4.574,300.0,JP Nagar,15% off on combos,Pasta,Special White Sauce Penne Pasta,314.0
+947,OvenCraft Palace (JP Nagar #7),"Italian, Pizza, Pasta",4.6,1000,4.574,300.0,JP Nagar,15% off on combos,Pasta,Mini White Sauce Penne Pasta,196.0
+948,OvenCraft Palace (JP Nagar #7),"Italian, Pizza, Pasta",4.6,1000,4.574,300.0,JP Nagar,15% off on combos,Pasta,Arrabbiata Pasta,240.0
+949,OvenCraft Palace (JP Nagar #7),"Italian, Pizza, Pasta",4.6,1000,4.574,300.0,JP Nagar,15% off on combos,Pasta,Special Arrabbiata Pasta,301.0
+950,OvenCraft Palace (JP Nagar #7),"Italian, Pizza, Pasta",4.6,1000,4.574,300.0,JP Nagar,15% off on combos,Pasta,Mini Arrabbiata Pasta,188.0
+951,OvenCraft Palace (JP Nagar #7),"Italian, Pizza, Pasta",4.6,1000,4.574,300.0,JP Nagar,15% off on combos,Sides,Garlic Breadsticks,175.0
+952,OvenCraft Palace (JP Nagar #7),"Italian, Pizza, Pasta",4.6,1000,4.574,300.0,JP Nagar,15% off on combos,Sides,Special Garlic Breadsticks,175.0
+953,OvenCraft Palace (JP Nagar #7),"Italian, Pizza, Pasta",4.6,1000,4.574,300.0,JP Nagar,15% off on combos,Sides,Mini Garlic Breadsticks,175.0
+954,OvenCraft Palace (JP Nagar #7),"Italian, Pizza, Pasta",4.6,1000,4.574,300.0,JP Nagar,15% off on combos,Desserts,Choco Lava Cake,175.0
+955,OvenCraft Palace (JP Nagar #7),"Italian, Pizza, Pasta",4.6,1000,4.574,300.0,JP Nagar,15% off on combos,Desserts,Special Choco Lava Cake,175.0
+956,OvenCraft Palace (JP Nagar #7),"Italian, Pizza, Pasta",4.6,1000,4.574,300.0,JP Nagar,15% off on combos,Desserts,Mini Choco Lava Cake,175.0
+957,OvenCraft Palace (JP Nagar #7),"Italian, Pizza, Pasta",4.6,1000,4.574,300.0,JP Nagar,15% off on combos,Beverages,Mint Mojito,175.0
+958,OvenCraft Palace (JP Nagar #7),"Italian, Pizza, Pasta",4.6,1000,4.574,300.0,JP Nagar,15% off on combos,Beverages,Special Mint Mojito,175.0
+959,OvenCraft Palace (JP Nagar #7),"Italian, Pizza, Pasta",4.6,1000,4.574,300.0,JP Nagar,15% off on combos,Beverages,Mini Mint Mojito,175.0
+960,Spice Kitchen (Whitefield #7),"North Indian, Biryani, Mughlai",3.9,20,4.007,500.0,Whitefield,20% off up to ₹100,Biryani,Chicken Dum Biryani,220.0
+961,Spice Kitchen (Whitefield #7),"North Indian, Biryani, Mughlai",3.9,20,4.007,500.0,Whitefield,20% off up to ₹100,Biryani,Special Chicken Dum Biryani,275.0
+962,Spice Kitchen (Whitefield #7),"North Indian, Biryani, Mughlai",3.9,20,4.007,500.0,Whitefield,20% off up to ₹100,Biryani,Mini Chicken Dum Biryani,175.0
+963,Spice Kitchen (Whitefield #7),"North Indian, Biryani, Mughlai",3.9,20,4.007,500.0,Whitefield,20% off up to ₹100,Biryani,Veg Paneer Biryani,182.0
+964,Spice Kitchen (Whitefield #7),"North Indian, Biryani, Mughlai",3.9,20,4.007,500.0,Whitefield,20% off up to ₹100,Biryani,Special Veg Paneer Biryani,227.0
+965,Spice Kitchen (Whitefield #7),"North Indian, Biryani, Mughlai",3.9,20,4.007,500.0,Whitefield,20% off up to ₹100,Biryani,Mini Veg Paneer Biryani,175.0
+966,Spice Kitchen (Whitefield #7),"North Indian, Biryani, Mughlai",3.9,20,4.007,500.0,Whitefield,20% off up to ₹100,Main Course,Paneer Butter Masala,210.0
+967,Spice Kitchen (Whitefield #7),"North Indian, Biryani, Mughlai",3.9,20,4.007,500.0,Whitefield,20% off up to ₹100,Main Course,Special Paneer Butter Masala,263.0
+968,Spice Kitchen (Whitefield #7),"North Indian, Biryani, Mughlai",3.9,20,4.007,500.0,Whitefield,20% off up to ₹100,Main Course,Mini Paneer Butter Masala,175.0
+969,Spice Kitchen (Whitefield #7),"North Indian, Biryani, Mughlai",3.9,20,4.007,500.0,Whitefield,20% off up to ₹100,Breads,Butter Naan,175.0
+970,Spice Kitchen (Whitefield #7),"North Indian, Biryani, Mughlai",3.9,20,4.007,500.0,Whitefield,20% off up to ₹100,Breads,Special Butter Naan,175.0
+971,Spice Kitchen (Whitefield #7),"North Indian, Biryani, Mughlai",3.9,20,4.007,500.0,Whitefield,20% off up to ₹100,Breads,Mini Butter Naan,175.0
+972,Spice Kitchen (Whitefield #7),"North Indian, Biryani, Mughlai",3.9,20,4.007,500.0,Whitefield,20% off up to ₹100,Main Course,Dal Makhani,175.0
+973,Spice Kitchen (Whitefield #7),"North Indian, Biryani, Mughlai",3.9,20,4.007,500.0,Whitefield,20% off up to ₹100,Main Course,Special Dal Makhani,215.0
+974,Spice Kitchen (Whitefield #7),"North Indian, Biryani, Mughlai",3.9,20,4.007,500.0,Whitefield,20% off up to ₹100,Main Course,Mini Dal Makhani,175.0
+975,Spice Kitchen (Whitefield #7),"North Indian, Biryani, Mughlai",3.9,20,4.007,500.0,Whitefield,20% off up to ₹100,Breads,Tandoori Roti,175.0
+976,Spice Kitchen (Whitefield #7),"North Indian, Biryani, Mughlai",3.9,20,4.007,500.0,Whitefield,20% off up to ₹100,Breads,Special Tandoori Roti,175.0
+977,Spice Kitchen (Whitefield #7),"North Indian, Biryani, Mughlai",3.9,20,4.007,500.0,Whitefield,20% off up to ₹100,Breads,Mini Tandoori Roti,175.0
+978,Spice Kitchen (Whitefield #7),"North Indian, Biryani, Mughlai",3.9,20,4.007,500.0,Whitefield,20% off up to ₹100,Main Course,Chicken Tikka Masala,249.0
+979,Spice Kitchen (Whitefield #7),"North Indian, Biryani, Mughlai",3.9,20,4.007,500.0,Whitefield,20% off up to ₹100,Main Course,Special Chicken Tikka Masala,311.0
+980,Spice Kitchen (Whitefield #7),"North Indian, Biryani, Mughlai",3.9,20,4.007,500.0,Whitefield,20% off up to ₹100,Main Course,Mini Chicken Tikka Masala,194.0
+981,Spice Kitchen (Whitefield #7),"North Indian, Biryani, Mughlai",3.9,20,4.007,500.0,Whitefield,20% off up to ₹100,Desserts,Gulab Jamun,175.0
+982,Spice Kitchen (Whitefield #7),"North Indian, Biryani, Mughlai",3.9,20,4.007,500.0,Whitefield,20% off up to ₹100,Desserts,Special Gulab Jamun,175.0
+983,Spice Kitchen (Whitefield #7),"North Indian, Biryani, Mughlai",3.9,20,4.007,500.0,Whitefield,20% off up to ₹100,Desserts,Mini Gulab Jamun,175.0
+984,Udupi Bistro (BTM Layout #7),"South Indian, Beverages",3.9,250,3.925,250.0,BTM Layout,Flat ₹50 off above ₹199,Dosa,Masala Dosa,175.0
+985,Udupi Bistro (BTM Layout #7),"South Indian, Beverages",3.9,250,3.925,250.0,BTM Layout,Flat ₹50 off above ₹199,Dosa,Special Masala Dosa,175.0
+986,Udupi Bistro (BTM Layout #7),"South Indian, Beverages",3.9,250,3.925,250.0,BTM Layout,Flat ₹50 off above ₹199,Dosa,Mini Masala Dosa,175.0
+987,Udupi Bistro (BTM Layout #7),"South Indian, Beverages",3.9,250,3.925,250.0,BTM Layout,Flat ₹50 off above ₹199,Dosa,Butter Masala Dosa,175.0
+988,Udupi Bistro (BTM Layout #7),"South Indian, Beverages",3.9,250,3.925,250.0,BTM Layout,Flat ₹50 off above ₹199,Dosa,Special Butter Masala Dosa,175.0
+989,Udupi Bistro (BTM Layout #7),"South Indian, Beverages",3.9,250,3.925,250.0,BTM Layout,Flat ₹50 off above ₹199,Dosa,Mini Butter Masala Dosa,175.0
+990,Udupi Bistro (BTM Layout #7),"South Indian, Beverages",3.9,250,3.925,250.0,BTM Layout,Flat ₹50 off above ₹199,Dosa,Mysore Masala Dosa,175.0
+991,Udupi Bistro (BTM Layout #7),"South Indian, Beverages",3.9,250,3.925,250.0,BTM Layout,Flat ₹50 off above ₹199,Dosa,Special Mysore Masala Dosa,175.0
+992,Udupi Bistro (BTM Layout #7),"South Indian, Beverages",3.9,250,3.925,250.0,BTM Layout,Flat ₹50 off above ₹199,Dosa,Mini Mysore Masala Dosa,175.0
+993,Udupi Bistro (BTM Layout #7),"South Indian, Beverages",3.9,250,3.925,250.0,BTM Layout,Flat ₹50 off above ₹199,Breakfast,Idli Vada Combo,175.0
+994,Udupi Bistro (BTM Layout #7),"South Indian, Beverages",3.9,250,3.925,250.0,BTM Layout,Flat ₹50 off above ₹199,Breakfast,Special Idli Vada Combo,175.0
+995,Udupi Bistro (BTM Layout #7),"South Indian, Beverages",3.9,250,3.925,250.0,BTM Layout,Flat ₹50 off above ₹199,Breakfast,Mini Idli Vada Combo,175.0
+996,Udupi Bistro (BTM Layout #7),"South Indian, Beverages",3.9,250,3.925,250.0,BTM Layout,Flat ₹50 off above ₹199,Breakfast,Rava Idli,175.0
+997,Udupi Bistro (BTM Layout #7),"South Indian, Beverages",3.9,250,3.925,250.0,BTM Layout,Flat ₹50 off above ₹199,Breakfast,Special Rava Idli,175.0
+998,Udupi Bistro (BTM Layout #7),"South Indian, Beverages",3.9,250,3.925,250.0,BTM Layout,Flat ₹50 off above ₹199,Breakfast,Mini Rava Idli,175.0
+999,Udupi Bistro (BTM Layout #7),"South Indian, Beverages",3.9,250,3.925,250.0,BTM Layout,Flat ₹50 off above ₹199,Beverages,Filter Coffee,175.0
+1000,Udupi Bistro (BTM Layout #7),"South Indian, Beverages",3.9,250,3.925,250.0,BTM Layout,Flat ₹50 off above ₹199,Beverages,Special Filter Coffee,175.0
+1001,Udupi Bistro (BTM Layout #7),"South Indian, Beverages",3.9,250,3.925,250.0,BTM Layout,Flat ₹50 off above ₹199,Beverages,Mini Filter Coffee,175.0
+1002,Udupi Bistro (BTM Layout #7),"South Indian, Beverages",3.9,250,3.925,250.0,BTM Layout,Flat ₹50 off above ₹199,Rice,Curd Rice,175.0
+1003,Udupi Bistro (BTM Layout #7),"South Indian, Beverages",3.9,250,3.925,250.0,BTM Layout,Flat ₹50 off above ₹199,Rice,Special Curd Rice,175.0
+1004,Udupi Bistro (BTM Layout #7),"South Indian, Beverages",3.9,250,3.925,250.0,BTM Layout,Flat ₹50 off above ₹199,Rice,Mini Curd Rice,175.0
+1005,Udupi Bistro (BTM Layout #7),"South Indian, Beverages",3.9,250,3.925,250.0,BTM Layout,Flat ₹50 off above ₹199,Dosa,Ghee Roast Dosa,175.0
+1006,Udupi Bistro (BTM Layout #7),"South Indian, Beverages",3.9,250,3.925,250.0,BTM Layout,Flat ₹50 off above ₹199,Dosa,Special Ghee Roast Dosa,175.0
+1007,Udupi Bistro (BTM Layout #7),"South Indian, Beverages",3.9,250,3.925,250.0,BTM Layout,Flat ₹50 off above ₹199,Dosa,Mini Ghee Roast Dosa,175.0
+1008,Wok Hub (HSR #8),"Chinese, Asian, Rice",4.4,1000,4.383,200.0,HSR,Free delivery on ₹149+,Fried Rice,Veg Fried Rice,175.0
+1009,Wok Hub (HSR #8),"Chinese, Asian, Rice",4.4,1000,4.383,200.0,HSR,Free delivery on ₹149+,Fried Rice,Special Veg Fried Rice,219.0
+1010,Wok Hub (HSR #8),"Chinese, Asian, Rice",4.4,1000,4.383,200.0,HSR,Free delivery on ₹149+,Fried Rice,Mini Veg Fried Rice,175.0
+1011,Wok Hub (HSR #8),"Chinese, Asian, Rice",4.4,1000,4.383,200.0,HSR,Free delivery on ₹149+,Fried Rice,Chicken Fried Rice,222.0
+1012,Wok Hub (HSR #8),"Chinese, Asian, Rice",4.4,1000,4.383,200.0,HSR,Free delivery on ₹149+,Fried Rice,Special Chicken Fried Rice,277.0
+1013,Wok Hub (HSR #8),"Chinese, Asian, Rice",4.4,1000,4.383,200.0,HSR,Free delivery on ₹149+,Fried Rice,Mini Chicken Fried Rice,175.0
+1014,Wok Hub (HSR #8),"Chinese, Asian, Rice",4.4,1000,4.383,200.0,HSR,Free delivery on ₹149+,Noodles,Schezwan Noodles,192.0
+1015,Wok Hub (HSR #8),"Chinese, Asian, Rice",4.4,1000,4.383,200.0,HSR,Free delivery on ₹149+,Noodles,Special Schezwan Noodles,241.0
+1016,Wok Hub (HSR #8),"Chinese, Asian, Rice",4.4,1000,4.383,200.0,HSR,Free delivery on ₹149+,Noodles,Mini Schezwan Noodles,175.0
+1017,Wok Hub (HSR #8),"Chinese, Asian, Rice",4.4,1000,4.383,200.0,HSR,Free delivery on ₹149+,Starters,Paneer Chilli Dry,216.0
+1018,Wok Hub (HSR #8),"Chinese, Asian, Rice",4.4,1000,4.383,200.0,HSR,Free delivery on ₹149+,Starters,Special Paneer Chilli Dry,270.0
+1019,Wok Hub (HSR #8),"Chinese, Asian, Rice",4.4,1000,4.383,200.0,HSR,Free delivery on ₹149+,Starters,Mini Paneer Chilli Dry,175.0
+1020,Wok Hub (HSR #8),"Chinese, Asian, Rice",4.4,1000,4.383,200.0,HSR,Free delivery on ₹149+,Momos,Steamed Veg Momos,175.0
+1021,Wok Hub (HSR #8),"Chinese, Asian, Rice",4.4,1000,4.383,200.0,HSR,Free delivery on ₹149+,Momos,Special Steamed Veg Momos,175.0
+1022,Wok Hub (HSR #8),"Chinese, Asian, Rice",4.4,1000,4.383,200.0,HSR,Free delivery on ₹149+,Momos,Mini Steamed Veg Momos,175.0
+1023,Wok Hub (HSR #8),"Chinese, Asian, Rice",4.4,1000,4.383,200.0,HSR,Free delivery on ₹149+,Momos,Chicken Momos,175.0
+1024,Wok Hub (HSR #8),"Chinese, Asian, Rice",4.4,1000,4.383,200.0,HSR,Free delivery on ₹149+,Momos,Special Chicken Momos,197.0
+1025,Wok Hub (HSR #8),"Chinese, Asian, Rice",4.4,1000,4.383,200.0,HSR,Free delivery on ₹149+,Momos,Mini Chicken Momos,175.0
+1026,Wok Hub (HSR #8),"Chinese, Asian, Rice",4.4,1000,4.383,200.0,HSR,Free delivery on ₹149+,Soups,Hot & Sour Soup,175.0
+1027,Wok Hub (HSR #8),"Chinese, Asian, Rice",4.4,1000,4.383,200.0,HSR,Free delivery on ₹149+,Soups,Special Hot & Sour Soup,175.0
+1028,Wok Hub (HSR #8),"Chinese, Asian, Rice",4.4,1000,4.383,200.0,HSR,Free delivery on ₹149+,Soups,Mini Hot & Sour Soup,175.0
+1029,Wok Hub (HSR #8),"Chinese, Asian, Rice",4.4,1000,4.383,200.0,HSR,Free delivery on ₹149+,Beverages,Lemon Iced Tea,175.0
+1030,Wok Hub (HSR #8),"Chinese, Asian, Rice",4.4,1000,4.383,200.0,HSR,Free delivery on ₹149+,Beverages,Special Lemon Iced Tea,175.0
+1031,Wok Hub (HSR #8),"Chinese, Asian, Rice",4.4,1000,4.383,200.0,HSR,Free delivery on ₹149+,Beverages,Mini Lemon Iced Tea,175.0
+1032,Urban Corner (Indiranagar #8),"Fast Food, Burgers, Beverages",4.4,1000,4.383,300.0,Indiranagar,20% off up to ₹100,Burgers,Crispy Veg Burger,175.0
+1033,Urban Corner (Indiranagar #8),"Fast Food, Burgers, Beverages",4.4,1000,4.383,300.0,Indiranagar,20% off up to ₹100,Burgers,Special Crispy Veg Burger,175.0
+1034,Urban Corner (Indiranagar #8),"Fast Food, Burgers, Beverages",4.4,1000,4.383,300.0,Indiranagar,20% off up to ₹100,Burgers,Mini Crispy Veg Burger,175.0
+1035,Urban Corner (Indiranagar #8),"Fast Food, Burgers, Beverages",4.4,1000,4.383,300.0,Indiranagar,20% off up to ₹100,Burgers,Classic Chicken Burger,175.0
+1036,Urban Corner (Indiranagar #8),"Fast Food, Burgers, Beverages",4.4,1000,4.383,300.0,Indiranagar,20% off up to ₹100,Burgers,Special Classic Chicken Burger,194.0
+1037,Urban Corner (Indiranagar #8),"Fast Food, Burgers, Beverages",4.4,1000,4.383,300.0,Indiranagar,20% off up to ₹100,Burgers,Mini Classic Chicken Burger,175.0
+1038,Urban Corner (Indiranagar #8),"Fast Food, Burgers, Beverages",4.4,1000,4.383,300.0,Indiranagar,20% off up to ₹100,Sides,Peri Peri Fries,175.0
+1039,Urban Corner (Indiranagar #8),"Fast Food, Burgers, Beverages",4.4,1000,4.383,300.0,Indiranagar,20% off up to ₹100,Sides,Special Peri Peri Fries,175.0
+1040,Urban Corner (Indiranagar #8),"Fast Food, Burgers, Beverages",4.4,1000,4.383,300.0,Indiranagar,20% off up to ₹100,Sides,Mini Peri Peri Fries,175.0
+1041,Urban Corner (Indiranagar #8),"Fast Food, Burgers, Beverages",4.4,1000,4.383,300.0,Indiranagar,20% off up to ₹100,Burgers,Double Cheese Burger,186.0
+1042,Urban Corner (Indiranagar #8),"Fast Food, Burgers, Beverages",4.4,1000,4.383,300.0,Indiranagar,20% off up to ₹100,Burgers,Special Double Cheese Burger,233.0
+1043,Urban Corner (Indiranagar #8),"Fast Food, Burgers, Beverages",4.4,1000,4.383,300.0,Indiranagar,20% off up to ₹100,Burgers,Mini Double Cheese Burger,175.0
+1044,Urban Corner (Indiranagar #8),"Fast Food, Burgers, Beverages",4.4,1000,4.383,300.0,Indiranagar,20% off up to ₹100,Beverages,Chocolate Thick Shake,175.0
+1045,Urban Corner (Indiranagar #8),"Fast Food, Burgers, Beverages",4.4,1000,4.383,300.0,Indiranagar,20% off up to ₹100,Beverages,Special Chocolate Thick Shake,175.0
+1046,Urban Corner (Indiranagar #8),"Fast Food, Burgers, Beverages",4.4,1000,4.383,300.0,Indiranagar,20% off up to ₹100,Beverages,Mini Chocolate Thick Shake,175.0
+1047,Urban Corner (Indiranagar #8),"Fast Food, Burgers, Beverages",4.4,1000,4.383,300.0,Indiranagar,20% off up to ₹100,Beverages,Cold Coffee,175.0
+1048,Urban Corner (Indiranagar #8),"Fast Food, Burgers, Beverages",4.4,1000,4.383,300.0,Indiranagar,20% off up to ₹100,Beverages,Special Cold Coffee,175.0
+1049,Urban Corner (Indiranagar #8),"Fast Food, Burgers, Beverages",4.4,1000,4.383,300.0,Indiranagar,20% off up to ₹100,Beverages,Mini Cold Coffee,175.0
+1050,Urban Corner (Indiranagar #8),"Fast Food, Burgers, Beverages",4.4,1000,4.383,300.0,Indiranagar,20% off up to ₹100,Sides,Loaded Nachos,175.0
+1051,Urban Corner (Indiranagar #8),"Fast Food, Burgers, Beverages",4.4,1000,4.383,300.0,Indiranagar,20% off up to ₹100,Sides,Special Loaded Nachos,177.0
+1052,Urban Corner (Indiranagar #8),"Fast Food, Burgers, Beverages",4.4,1000,4.383,300.0,Indiranagar,20% off up to ₹100,Sides,Mini Loaded Nachos,175.0
+1053,Urban Corner (Indiranagar #8),"Fast Food, Burgers, Beverages",4.4,1000,4.383,300.0,Indiranagar,20% off up to ₹100,Desserts,Brownie Fudge,175.0
+1054,Urban Corner (Indiranagar #8),"Fast Food, Burgers, Beverages",4.4,1000,4.383,300.0,Indiranagar,20% off up to ₹100,Desserts,Special Brownie Fudge,175.0
+1055,Urban Corner (Indiranagar #8),"Fast Food, Burgers, Beverages",4.4,1000,4.383,300.0,Indiranagar,20% off up to ₹100,Desserts,Mini Brownie Fudge,175.0
+1056,OvenCraft Point (Koramangala #8),"Italian, Pizza, Pasta",4.3,50,4.175,500.0,Koramangala,20% off up to ₹100,Pizza,Margherita Pizza,208.0
+1057,OvenCraft Point (Koramangala #8),"Italian, Pizza, Pasta",4.3,50,4.175,500.0,Koramangala,20% off up to ₹100,Pizza,Special Margherita Pizza,260.0
+1058,OvenCraft Point (Koramangala #8),"Italian, Pizza, Pasta",4.3,50,4.175,500.0,Koramangala,20% off up to ₹100,Pizza,Mini Margherita Pizza,175.0
+1059,OvenCraft Point (Koramangala #8),"Italian, Pizza, Pasta",4.3,50,4.175,500.0,Koramangala,20% off up to ₹100,Pizza,Farmhouse Veg Pizza,268.0
+1060,OvenCraft Point (Koramangala #8),"Italian, Pizza, Pasta",4.3,50,4.175,500.0,Koramangala,20% off up to ₹100,Pizza,Special Farmhouse Veg Pizza,336.0
+1061,OvenCraft Point (Koramangala #8),"Italian, Pizza, Pasta",4.3,50,4.175,500.0,Koramangala,20% off up to ₹100,Pizza,Mini Farmhouse Veg Pizza,209.0
+1062,OvenCraft Point (Koramangala #8),"Italian, Pizza, Pasta",4.3,50,4.175,500.0,Koramangala,20% off up to ₹100,Pizza,Peri Peri Chicken Pizza,303.0
+1063,OvenCraft Point (Koramangala #8),"Italian, Pizza, Pasta",4.3,50,4.175,500.0,Koramangala,20% off up to ₹100,Pizza,Special Peri Peri Chicken Pizza,379.0
+1064,OvenCraft Point (Koramangala #8),"Italian, Pizza, Pasta",4.3,50,4.175,500.0,Koramangala,20% off up to ₹100,Pizza,Mini Peri Peri Chicken Pizza,236.0
+1065,OvenCraft Point (Koramangala #8),"Italian, Pizza, Pasta",4.3,50,4.175,500.0,Koramangala,20% off up to ₹100,Pasta,White Sauce Penne Pasta,199.0
+1066,OvenCraft Point (Koramangala #8),"Italian, Pizza, Pasta",4.3,50,4.175,500.0,Koramangala,20% off up to ₹100,Pasta,Special White Sauce Penne Pasta,249.0
+1067,OvenCraft Point (Koramangala #8),"Italian, Pizza, Pasta",4.3,50,4.175,500.0,Koramangala,20% off up to ₹100,Pasta,Mini White Sauce Penne Pasta,175.0
+1068,OvenCraft Point (Koramangala #8),"Italian, Pizza, Pasta",4.3,50,4.175,500.0,Koramangala,20% off up to ₹100,Pasta,Arrabbiata Pasta,191.0
+1069,OvenCraft Point (Koramangala #8),"Italian, Pizza, Pasta",4.3,50,4.175,500.0,Koramangala,20% off up to ₹100,Pasta,Special Arrabbiata Pasta,238.0
+1070,OvenCraft Point (Koramangala #8),"Italian, Pizza, Pasta",4.3,50,4.175,500.0,Koramangala,20% off up to ₹100,Pasta,Mini Arrabbiata Pasta,175.0
+1071,OvenCraft Point (Koramangala #8),"Italian, Pizza, Pasta",4.3,50,4.175,500.0,Koramangala,20% off up to ₹100,Sides,Garlic Breadsticks,175.0
+1072,OvenCraft Point (Koramangala #8),"Italian, Pizza, Pasta",4.3,50,4.175,500.0,Koramangala,20% off up to ₹100,Sides,Special Garlic Breadsticks,175.0
+1073,OvenCraft Point (Koramangala #8),"Italian, Pizza, Pasta",4.3,50,4.175,500.0,Koramangala,20% off up to ₹100,Sides,Mini Garlic Breadsticks,175.0
+1074,OvenCraft Point (Koramangala #8),"Italian, Pizza, Pasta",4.3,50,4.175,500.0,Koramangala,20% off up to ₹100,Desserts,Choco Lava Cake,175.0
+1075,OvenCraft Point (Koramangala #8),"Italian, Pizza, Pasta",4.3,50,4.175,500.0,Koramangala,20% off up to ₹100,Desserts,Special Choco Lava Cake,175.0
+1076,OvenCraft Point (Koramangala #8),"Italian, Pizza, Pasta",4.3,50,4.175,500.0,Koramangala,20% off up to ₹100,Desserts,Mini Choco Lava Cake,175.0
+1077,OvenCraft Point (Koramangala #8),"Italian, Pizza, Pasta",4.3,50,4.175,500.0,Koramangala,20% off up to ₹100,Beverages,Mint Mojito,175.0
+1078,OvenCraft Point (Koramangala #8),"Italian, Pizza, Pasta",4.3,50,4.175,500.0,Koramangala,20% off up to ₹100,Beverages,Special Mint Mojito,175.0
+1079,OvenCraft Point (Koramangala #8),"Italian, Pizza, Pasta",4.3,50,4.175,500.0,Koramangala,20% off up to ₹100,Beverages,Mini Mint Mojito,175.0
+1080,Spice Express (JP Nagar #8),"North Indian, Biryani, Mughlai",3.9,100,3.95,400.0,JP Nagar,No offer,Biryani,Chicken Dum Biryani,276.0
+1081,Spice Express (JP Nagar #8),"North Indian, Biryani, Mughlai",3.9,100,3.95,400.0,JP Nagar,No offer,Biryani,Special Chicken Dum Biryani,345.0
+1082,Spice Express (JP Nagar #8),"North Indian, Biryani, Mughlai",3.9,100,3.95,400.0,JP Nagar,No offer,Biryani,Mini Chicken Dum Biryani,215.0
+1083,Spice Express (JP Nagar #8),"North Indian, Biryani, Mughlai",3.9,100,3.95,400.0,JP Nagar,No offer,Biryani,Veg Paneer Biryani,228.0
+1084,Spice Express (JP Nagar #8),"North Indian, Biryani, Mughlai",3.9,100,3.95,400.0,JP Nagar,No offer,Biryani,Special Veg Paneer Biryani,285.0
+1085,Spice Express (JP Nagar #8),"North Indian, Biryani, Mughlai",3.9,100,3.95,400.0,JP Nagar,No offer,Biryani,Mini Veg Paneer Biryani,178.0
+1086,Spice Express (JP Nagar #8),"North Indian, Biryani, Mughlai",3.9,100,3.95,400.0,JP Nagar,No offer,Main Course,Paneer Butter Masala,264.0
+1087,Spice Express (JP Nagar #8),"North Indian, Biryani, Mughlai",3.9,100,3.95,400.0,JP Nagar,No offer,Main Course,Special Paneer Butter Masala,330.0
+1088,Spice Express (JP Nagar #8),"North Indian, Biryani, Mughlai",3.9,100,3.95,400.0,JP Nagar,No offer,Main Course,Mini Paneer Butter Masala,206.0
+1089,Spice Express (JP Nagar #8),"North Indian, Biryani, Mughlai",3.9,100,3.95,400.0,JP Nagar,No offer,Breads,Butter Naan,175.0
+1090,Spice Express (JP Nagar #8),"North Indian, Biryani, Mughlai",3.9,100,3.95,400.0,JP Nagar,No offer,Breads,Special Butter Naan,175.0
+1091,Spice Express (JP Nagar #8),"North Indian, Biryani, Mughlai",3.9,100,3.95,400.0,JP Nagar,No offer,Breads,Mini Butter Naan,175.0
+1092,Spice Express (JP Nagar #8),"North Indian, Biryani, Mughlai",3.9,100,3.95,400.0,JP Nagar,No offer,Main Course,Dal Makhani,216.0
+1093,Spice Express (JP Nagar #8),"North Indian, Biryani, Mughlai",3.9,100,3.95,400.0,JP Nagar,No offer,Main Course,Special Dal Makhani,270.0
+1094,Spice Express (JP Nagar #8),"North Indian, Biryani, Mughlai",3.9,100,3.95,400.0,JP Nagar,No offer,Main Course,Mini Dal Makhani,175.0
+1095,Spice Express (JP Nagar #8),"North Indian, Biryani, Mughlai",3.9,100,3.95,400.0,JP Nagar,No offer,Breads,Tandoori Roti,175.0
+1096,Spice Express (JP Nagar #8),"North Indian, Biryani, Mughlai",3.9,100,3.95,400.0,JP Nagar,No offer,Breads,Special Tandoori Roti,175.0
+1097,Spice Express (JP Nagar #8),"North Indian, Biryani, Mughlai",3.9,100,3.95,400.0,JP Nagar,No offer,Breads,Mini Tandoori Roti,175.0
+1098,Spice Express (JP Nagar #8),"North Indian, Biryani, Mughlai",3.9,100,3.95,400.0,JP Nagar,No offer,Main Course,Chicken Tikka Masala,312.0
+1099,Spice Express (JP Nagar #8),"North Indian, Biryani, Mughlai",3.9,100,3.95,400.0,JP Nagar,No offer,Main Course,Special Chicken Tikka Masala,390.0
+1100,Spice Express (JP Nagar #8),"North Indian, Biryani, Mughlai",3.9,100,3.95,400.0,JP Nagar,No offer,Main Course,Mini Chicken Tikka Masala,243.0
+1101,Spice Express (JP Nagar #8),"North Indian, Biryani, Mughlai",3.9,100,3.95,400.0,JP Nagar,No offer,Desserts,Gulab Jamun,175.0
+1102,Spice Express (JP Nagar #8),"North Indian, Biryani, Mughlai",3.9,100,3.95,400.0,JP Nagar,No offer,Desserts,Special Gulab Jamun,175.0
+1103,Spice Express (JP Nagar #8),"North Indian, Biryani, Mughlai",3.9,100,3.95,400.0,JP Nagar,No offer,Desserts,Mini Gulab Jamun,175.0
+1104,Udupi Cafe (Whitefield #8),"South Indian, Beverages",3.8,100,3.883,200.0,Whitefield,Flat ₹50 off above ₹199,Dosa,Masala Dosa,175.0
+1105,Udupi Cafe (Whitefield #8),"South Indian, Beverages",3.8,100,3.883,200.0,Whitefield,Flat ₹50 off above ₹199,Dosa,Special Masala Dosa,175.0
+1106,Udupi Cafe (Whitefield #8),"South Indian, Beverages",3.8,100,3.883,200.0,Whitefield,Flat ₹50 off above ₹199,Dosa,Mini Masala Dosa,175.0
+1107,Udupi Cafe (Whitefield #8),"South Indian, Beverages",3.8,100,3.883,200.0,Whitefield,Flat ₹50 off above ₹199,Dosa,Butter Masala Dosa,175.0
+1108,Udupi Cafe (Whitefield #8),"South Indian, Beverages",3.8,100,3.883,200.0,Whitefield,Flat ₹50 off above ₹199,Dosa,Special Butter Masala Dosa,175.0
+1109,Udupi Cafe (Whitefield #8),"South Indian, Beverages",3.8,100,3.883,200.0,Whitefield,Flat ₹50 off above ₹199,Dosa,Mini Butter Masala Dosa,175.0
+1110,Udupi Cafe (Whitefield #8),"South Indian, Beverages",3.8,100,3.883,200.0,Whitefield,Flat ₹50 off above ₹199,Dosa,Mysore Masala Dosa,175.0
+1111,Udupi Cafe (Whitefield #8),"South Indian, Beverages",3.8,100,3.883,200.0,Whitefield,Flat ₹50 off above ₹199,Dosa,Special Mysore Masala Dosa,175.0
+1112,Udupi Cafe (Whitefield #8),"South Indian, Beverages",3.8,100,3.883,200.0,Whitefield,Flat ₹50 off above ₹199,Dosa,Mini Mysore Masala Dosa,175.0
+1113,Udupi Cafe (Whitefield #8),"South Indian, Beverages",3.8,100,3.883,200.0,Whitefield,Flat ₹50 off above ₹199,Breakfast,Idli Vada Combo,175.0
+1114,Udupi Cafe (Whitefield #8),"South Indian, Beverages",3.8,100,3.883,200.0,Whitefield,Flat ₹50 off above ₹199,Breakfast,Special Idli Vada Combo,175.0
+1115,Udupi Cafe (Whitefield #8),"South Indian, Beverages",3.8,100,3.883,200.0,Whitefield,Flat ₹50 off above ₹199,Breakfast,Mini Idli Vada Combo,175.0
+1116,Udupi Cafe (Whitefield #8),"South Indian, Beverages",3.8,100,3.883,200.0,Whitefield,Flat ₹50 off above ₹199,Breakfast,Rava Idli,175.0
+1117,Udupi Cafe (Whitefield #8),"South Indian, Beverages",3.8,100,3.883,200.0,Whitefield,Flat ₹50 off above ₹199,Breakfast,Special Rava Idli,175.0
+1118,Udupi Cafe (Whitefield #8),"South Indian, Beverages",3.8,100,3.883,200.0,Whitefield,Flat ₹50 off above ₹199,Breakfast,Mini Rava Idli,175.0
+1119,Udupi Cafe (Whitefield #8),"South Indian, Beverages",3.8,100,3.883,200.0,Whitefield,Flat ₹50 off above ₹199,Beverages,Filter Coffee,175.0
+1120,Udupi Cafe (Whitefield #8),"South Indian, Beverages",3.8,100,3.883,200.0,Whitefield,Flat ₹50 off above ₹199,Beverages,Special Filter Coffee,175.0
+1121,Udupi Cafe (Whitefield #8),"South Indian, Beverages",3.8,100,3.883,200.0,Whitefield,Flat ₹50 off above ₹199,Beverages,Mini Filter Coffee,175.0
+1122,Udupi Cafe (Whitefield #8),"South Indian, Beverages",3.8,100,3.883,200.0,Whitefield,Flat ₹50 off above ₹199,Rice,Curd Rice,175.0
+1123,Udupi Cafe (Whitefield #8),"South Indian, Beverages",3.8,100,3.883,200.0,Whitefield,Flat ₹50 off above ₹199,Rice,Special Curd Rice,175.0
+1124,Udupi Cafe (Whitefield #8),"South Indian, Beverages",3.8,100,3.883,200.0,Whitefield,Flat ₹50 off above ₹199,Rice,Mini Curd Rice,175.0
+1125,Udupi Cafe (Whitefield #8),"South Indian, Beverages",3.8,100,3.883,200.0,Whitefield,Flat ₹50 off above ₹199,Dosa,Ghee Roast Dosa,175.0
+1126,Udupi Cafe (Whitefield #8),"South Indian, Beverages",3.8,100,3.883,200.0,Whitefield,Flat ₹50 off above ₹199,Dosa,Special Ghee Roast Dosa,175.0
+1127,Udupi Cafe (Whitefield #8),"South Indian, Beverages",3.8,100,3.883,200.0,Whitefield,Flat ₹50 off above ₹199,Dosa,Mini Ghee Roast Dosa,175.0
+1128,Wok Darbar (BTM Layout #8),"Chinese, Asian, Rice",4.5,100,4.35,200.0,BTM Layout,15% off on combos,Fried Rice,Veg Fried Rice,175.0
+1129,Wok Darbar (BTM Layout #8),"Chinese, Asian, Rice",4.5,100,4.35,200.0,BTM Layout,15% off on combos,Fried Rice,Special Veg Fried Rice,175.0
+1130,Wok Darbar (BTM Layout #8),"Chinese, Asian, Rice",4.5,100,4.35,200.0,BTM Layout,15% off on combos,Fried Rice,Mini Veg Fried Rice,175.0
+1131,Wok Darbar (BTM Layout #8),"Chinese, Asian, Rice",4.5,100,4.35,200.0,BTM Layout,15% off on combos,Fried Rice,Chicken Fried Rice,176.0
+1132,Wok Darbar (BTM Layout #8),"Chinese, Asian, Rice",4.5,100,4.35,200.0,BTM Layout,15% off on combos,Fried Rice,Special Chicken Fried Rice,220.0
+1133,Wok Darbar (BTM Layout #8),"Chinese, Asian, Rice",4.5,100,4.35,200.0,BTM Layout,15% off on combos,Fried Rice,Mini Chicken Fried Rice,175.0
+1134,Wok Darbar (BTM Layout #8),"Chinese, Asian, Rice",4.5,100,4.35,200.0,BTM Layout,15% off on combos,Noodles,Schezwan Noodles,175.0
+1135,Wok Darbar (BTM Layout #8),"Chinese, Asian, Rice",4.5,100,4.35,200.0,BTM Layout,15% off on combos,Noodles,Special Schezwan Noodles,191.0
+1136,Wok Darbar (BTM Layout #8),"Chinese, Asian, Rice",4.5,100,4.35,200.0,BTM Layout,15% off on combos,Noodles,Mini Schezwan Noodles,175.0
+1137,Wok Darbar (BTM Layout #8),"Chinese, Asian, Rice",4.5,100,4.35,200.0,BTM Layout,15% off on combos,Starters,Paneer Chilli Dry,175.0
+1138,Wok Darbar (BTM Layout #8),"Chinese, Asian, Rice",4.5,100,4.35,200.0,BTM Layout,15% off on combos,Starters,Special Paneer Chilli Dry,214.0
+1139,Wok Darbar (BTM Layout #8),"Chinese, Asian, Rice",4.5,100,4.35,200.0,BTM Layout,15% off on combos,Starters,Mini Paneer Chilli Dry,175.0
+1140,Wok Darbar (BTM Layout #8),"Chinese, Asian, Rice",4.5,100,4.35,200.0,BTM Layout,15% off on combos,Momos,Steamed Veg Momos,175.0
+1141,Wok Darbar (BTM Layout #8),"Chinese, Asian, Rice",4.5,100,4.35,200.0,BTM Layout,15% off on combos,Momos,Special Steamed Veg Momos,175.0
+1142,Wok Darbar (BTM Layout #8),"Chinese, Asian, Rice",4.5,100,4.35,200.0,BTM Layout,15% off on combos,Momos,Mini Steamed Veg Momos,175.0
+1143,Wok Darbar (BTM Layout #8),"Chinese, Asian, Rice",4.5,100,4.35,200.0,BTM Layout,15% off on combos,Momos,Chicken Momos,175.0
+1144,Wok Darbar (BTM Layout #8),"Chinese, Asian, Rice",4.5,100,4.35,200.0,BTM Layout,15% off on combos,Momos,Special Chicken Momos,175.0
+1145,Wok Darbar (BTM Layout #8),"Chinese, Asian, Rice",4.5,100,4.35,200.0,BTM Layout,15% off on combos,Momos,Mini Chicken Momos,175.0
+1146,Wok Darbar (BTM Layout #8),"Chinese, Asian, Rice",4.5,100,4.35,200.0,BTM Layout,15% off on combos,Soups,Hot & Sour Soup,175.0
+1147,Wok Darbar (BTM Layout #8),"Chinese, Asian, Rice",4.5,100,4.35,200.0,BTM Layout,15% off on combos,Soups,Special Hot & Sour Soup,175.0
+1148,Wok Darbar (BTM Layout #8),"Chinese, Asian, Rice",4.5,100,4.35,200.0,BTM Layout,15% off on combos,Soups,Mini Hot & Sour Soup,175.0
+1149,Wok Darbar (BTM Layout #8),"Chinese, Asian, Rice",4.5,100,4.35,200.0,BTM Layout,15% off on combos,Beverages,Lemon Iced Tea,175.0
+1150,Wok Darbar (BTM Layout #8),"Chinese, Asian, Rice",4.5,100,4.35,200.0,BTM Layout,15% off on combos,Beverages,Special Lemon Iced Tea,175.0
+1151,Wok Darbar (BTM Layout #8),"Chinese, Asian, Rice",4.5,100,4.35,200.0,BTM Layout,15% off on combos,Beverages,Mini Lemon Iced Tea,175.0
+1152,Urban Junction (HSR #9),"Fast Food, Burgers, Beverages",4.0,50,4.025,250.0,HSR,20% off up to ₹100,Burgers,Crispy Veg Burger,175.0
+1153,Urban Junction (HSR #9),"Fast Food, Burgers, Beverages",4.0,50,4.025,250.0,HSR,20% off up to ₹100,Burgers,Special Crispy Veg Burger,214.0
+1154,Urban Junction (HSR #9),"Fast Food, Burgers, Beverages",4.0,50,4.025,250.0,HSR,20% off up to ₹100,Burgers,Mini Crispy Veg Burger,175.0
+1155,Urban Junction (HSR #9),"Fast Food, Burgers, Beverages",4.0,50,4.025,250.0,HSR,20% off up to ₹100,Burgers,Classic Chicken Burger,222.0
+1156,Urban Junction (HSR #9),"Fast Food, Burgers, Beverages",4.0,50,4.025,250.0,HSR,20% off up to ₹100,Burgers,Special Classic Chicken Burger,277.0
+1157,Urban Junction (HSR #9),"Fast Food, Burgers, Beverages",4.0,50,4.025,250.0,HSR,20% off up to ₹100,Burgers,Mini Classic Chicken Burger,175.0
+1158,Urban Junction (HSR #9),"Fast Food, Burgers, Beverages",4.0,50,4.025,250.0,HSR,20% off up to ₹100,Sides,Peri Peri Fries,175.0
+1159,Urban Junction (HSR #9),"Fast Food, Burgers, Beverages",4.0,50,4.025,250.0,HSR,20% off up to ₹100,Sides,Special Peri Peri Fries,175.0
+1160,Urban Junction (HSR #9),"Fast Food, Burgers, Beverages",4.0,50,4.025,250.0,HSR,20% off up to ₹100,Sides,Mini Peri Peri Fries,175.0
+1161,Urban Junction (HSR #9),"Fast Food, Burgers, Beverages",4.0,50,4.025,250.0,HSR,20% off up to ₹100,Burgers,Double Cheese Burger,266.0
+1162,Urban Junction (HSR #9),"Fast Food, Burgers, Beverages",4.0,50,4.025,250.0,HSR,20% off up to ₹100,Burgers,Special Double Cheese Burger,333.0
+1163,Urban Junction (HSR #9),"Fast Food, Burgers, Beverages",4.0,50,4.025,250.0,HSR,20% off up to ₹100,Burgers,Mini Double Cheese Burger,208.0
+1164,Urban Junction (HSR #9),"Fast Food, Burgers, Beverages",4.0,50,4.025,250.0,HSR,20% off up to ₹100,Beverages,Chocolate Thick Shake,184.0
+1165,Urban Junction (HSR #9),"Fast Food, Burgers, Beverages",4.0,50,4.025,250.0,HSR,20% off up to ₹100,Beverages,Special Chocolate Thick Shake,230.0
+1166,Urban Junction (HSR #9),"Fast Food, Burgers, Beverages",4.0,50,4.025,250.0,HSR,20% off up to ₹100,Beverages,Mini Chocolate Thick Shake,175.0
+1167,Urban Junction (HSR #9),"Fast Food, Burgers, Beverages",4.0,50,4.025,250.0,HSR,20% off up to ₹100,Beverages,Cold Coffee,175.0
+1168,Urban Junction (HSR #9),"Fast Food, Burgers, Beverages",4.0,50,4.025,250.0,HSR,20% off up to ₹100,Beverages,Special Cold Coffee,190.0
+1169,Urban Junction (HSR #9),"Fast Food, Burgers, Beverages",4.0,50,4.025,250.0,HSR,20% off up to ₹100,Beverages,Mini Cold Coffee,175.0
+1170,Urban Junction (HSR #9),"Fast Food, Burgers, Beverages",4.0,50,4.025,250.0,HSR,20% off up to ₹100,Sides,Loaded Nachos,203.0
+1171,Urban Junction (HSR #9),"Fast Food, Burgers, Beverages",4.0,50,4.025,250.0,HSR,20% off up to ₹100,Sides,Special Loaded Nachos,253.0
+1172,Urban Junction (HSR #9),"Fast Food, Burgers, Beverages",4.0,50,4.025,250.0,HSR,20% off up to ₹100,Sides,Mini Loaded Nachos,175.0
+1173,Urban Junction (HSR #9),"Fast Food, Burgers, Beverages",4.0,50,4.025,250.0,HSR,20% off up to ₹100,Desserts,Brownie Fudge,175.0
+1174,Urban Junction (HSR #9),"Fast Food, Burgers, Beverages",4.0,50,4.025,250.0,HSR,20% off up to ₹100,Desserts,Special Brownie Fudge,182.0
+1175,Urban Junction (HSR #9),"Fast Food, Burgers, Beverages",4.0,50,4.025,250.0,HSR,20% off up to ₹100,Desserts,Mini Brownie Fudge,175.0
+1176,OvenCraft Palace (Indiranagar #9),"Italian, Pizza, Pasta",4.2,500,4.186,200.0,Indiranagar,Flat ₹50 off above ₹199,Pizza,Margherita Pizza,286.0
+1177,OvenCraft Palace (Indiranagar #9),"Italian, Pizza, Pasta",4.2,500,4.186,200.0,Indiranagar,Flat ₹50 off above ₹199,Pizza,Special Margherita Pizza,358.0
+1178,OvenCraft Palace (Indiranagar #9),"Italian, Pizza, Pasta",4.2,500,4.186,200.0,Indiranagar,Flat ₹50 off above ₹199,Pizza,Mini Margherita Pizza,223.0
+1179,OvenCraft Palace (Indiranagar #9),"Italian, Pizza, Pasta",4.2,500,4.186,200.0,Indiranagar,Flat ₹50 off above ₹199,Pizza,Farmhouse Veg Pizza,370.0
+1180,OvenCraft Palace (Indiranagar #9),"Italian, Pizza, Pasta",4.2,500,4.186,200.0,Indiranagar,Flat ₹50 off above ₹199,Pizza,Special Farmhouse Veg Pizza,462.0
+1181,OvenCraft Palace (Indiranagar #9),"Italian, Pizza, Pasta",4.2,500,4.186,200.0,Indiranagar,Flat ₹50 off above ₹199,Pizza,Mini Farmhouse Veg Pizza,289.0
+1182,OvenCraft Palace (Indiranagar #9),"Italian, Pizza, Pasta",4.2,500,4.186,200.0,Indiranagar,Flat ₹50 off above ₹199,Pizza,Peri Peri Chicken Pizza,418.0
+1183,OvenCraft Palace (Indiranagar #9),"Italian, Pizza, Pasta",4.2,500,4.186,200.0,Indiranagar,Flat ₹50 off above ₹199,Pizza,Special Peri Peri Chicken Pizza,522.0
+1184,OvenCraft Palace (Indiranagar #9),"Italian, Pizza, Pasta",4.2,500,4.186,200.0,Indiranagar,Flat ₹50 off above ₹199,Pizza,Mini Peri Peri Chicken Pizza,326.0
+1185,OvenCraft Palace (Indiranagar #9),"Italian, Pizza, Pasta",4.2,500,4.186,200.0,Indiranagar,Flat ₹50 off above ₹199,Pasta,White Sauce Penne Pasta,275.0
+1186,OvenCraft Palace (Indiranagar #9),"Italian, Pizza, Pasta",4.2,500,4.186,200.0,Indiranagar,Flat ₹50 off above ₹199,Pasta,Special White Sauce Penne Pasta,343.0
+1187,OvenCraft Palace (Indiranagar #9),"Italian, Pizza, Pasta",4.2,500,4.186,200.0,Indiranagar,Flat ₹50 off above ₹199,Pasta,Mini White Sauce Penne Pasta,214.0
+1188,OvenCraft Palace (Indiranagar #9),"Italian, Pizza, Pasta",4.2,500,4.186,200.0,Indiranagar,Flat ₹50 off above ₹199,Pasta,Arrabbiata Pasta,263.0
+1189,OvenCraft Palace (Indiranagar #9),"Italian, Pizza, Pasta",4.2,500,4.186,200.0,Indiranagar,Flat ₹50 off above ₹199,Pasta,Special Arrabbiata Pasta,328.0
+1190,OvenCraft Palace (Indiranagar #9),"Italian, Pizza, Pasta",4.2,500,4.186,200.0,Indiranagar,Flat ₹50 off above ₹199,Pasta,Mini Arrabbiata Pasta,205.0
+1191,OvenCraft Palace (Indiranagar #9),"Italian, Pizza, Pasta",4.2,500,4.186,200.0,Indiranagar,Flat ₹50 off above ₹199,Sides,Garlic Breadsticks,175.0
+1192,OvenCraft Palace (Indiranagar #9),"Italian, Pizza, Pasta",4.2,500,4.186,200.0,Indiranagar,Flat ₹50 off above ₹199,Sides,Special Garlic Breadsticks,179.0
+1193,OvenCraft Palace (Indiranagar #9),"Italian, Pizza, Pasta",4.2,500,4.186,200.0,Indiranagar,Flat ₹50 off above ₹199,Sides,Mini Garlic Breadsticks,175.0
+1194,OvenCraft Palace (Indiranagar #9),"Italian, Pizza, Pasta",4.2,500,4.186,200.0,Indiranagar,Flat ₹50 off above ₹199,Desserts,Choco Lava Cake,175.0
+1195,OvenCraft Palace (Indiranagar #9),"Italian, Pizza, Pasta",4.2,500,4.186,200.0,Indiranagar,Flat ₹50 off above ₹199,Desserts,Special Choco Lava Cake,175.0
+1196,OvenCraft Palace (Indiranagar #9),"Italian, Pizza, Pasta",4.2,500,4.186,200.0,Indiranagar,Flat ₹50 off above ₹199,Desserts,Mini Choco Lava Cake,175.0
+1197,OvenCraft Palace (Indiranagar #9),"Italian, Pizza, Pasta",4.2,500,4.186,200.0,Indiranagar,Flat ₹50 off above ₹199,Beverages,Mint Mojito,175.0
+1198,OvenCraft Palace (Indiranagar #9),"Italian, Pizza, Pasta",4.2,500,4.186,200.0,Indiranagar,Flat ₹50 off above ₹199,Beverages,Special Mint Mojito,175.0
+1199,OvenCraft Palace (Indiranagar #9),"Italian, Pizza, Pasta",4.2,500,4.186,200.0,Indiranagar,Flat ₹50 off above ₹199,Beverages,Mini Mint Mojito,175.0

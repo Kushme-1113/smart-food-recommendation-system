@@ -12,8 +12,8 @@ sys.path.insert(0, str(BASE_DIR))
 from src.pricing_analysis import discount_sensitivity_grid, simulate_order_unit_economics
 from src.recommender import FoodRecommender
 
-PROCESSED_DIR = BASE_DIR / "data" / "processed"
-CATALOG_PATH = PROCESSED_DIR / "clean_menu_catalog.csv"
+CATALOG_PATH = BASE_DIR / "data" / "processed" / "clean_menu_catalog.csv"
+DEMO_CATALOG_PATH = BASE_DIR / "demo_data" / "synthetic_menu_catalog.csv"
 
 st.set_page_config(
     page_title="Smart Food Recommendation & Price Optimization",
@@ -22,23 +22,35 @@ st.set_page_config(
 )
 
 st.title("Smart Food Recommendation & Price Optimization")
-st.caption(
-    "Explainable Content-Based & Cold-Start Recommender + Transparent Price Comparison + "
-    "Simulated Unit Economics"
-)
 
-if not CATALOG_PATH.exists():
-    st.error("Catalog not found. Run `python3 -m src.pipeline` first.")
+if CATALOG_PATH.exists():
+    active_path = CATALOG_PATH
+    is_synthetic = False
+    st.caption(
+        "Full Local Mode (132,440-item cleaned archive) | Explainable TF-IDF & Cold-Start "
+        "Recommender + Price Comparison + Simulated Unit Economics"
+    )
+elif DEMO_CATALOG_PATH.exists():
+    active_path = DEMO_CATALOG_PATH
+    is_synthetic = True
+    st.info(
+        "**Synthetic Public Demo Mode:** To respect third-party data permissions, this hosted "
+        "preview uses a **synthetic** 1,200-item catalog across 50 synthetic restaurants "
+        "(zero scraped platform data). All TF-IDF recommendation, cold-start, price-comparison, "
+        "and margin simulation algorithms run identically to the offline benchmark."
+    )
+else:
+    st.error("Catalog not found. Run `python3 -m src.pipeline` or restore `demo_data/synthetic_menu_catalog.csv`.")
     st.stop()
 
 
 @st.cache_resource
-def load_recommender() -> FoodRecommender:
-    df = pd.read_csv(CATALOG_PATH)
+def load_recommender(path_str: str) -> FoodRecommender:
+    df = pd.read_csv(path_str)
     return FoodRecommender(df)
 
 
-rec = load_recommender()
+rec = load_recommender(str(active_path))
 catalog = rec.catalog
 
 # Sidebar Filters
@@ -46,7 +58,11 @@ st.sidebar.header("Preferences & Budget")
 budget = st.sidebar.slider("Max Dish Budget (INR)", 50, 1000, 250, 25)
 min_rating = st.sidebar.slider("Minimum Bayesian Rating", 3.0, 4.5, 3.8, 0.1)
 areas = ["All"] + sorted(catalog["area"].dropna().unique().tolist())
-selected_area = st.sidebar.selectbox("Bangalore Area", areas)
+selected_area = st.sidebar.selectbox("Area", areas)
+cuisines = ["All"] + sorted(
+    {c.strip() for row in catalog["cuisines_text"].dropna() for c in str(row).split(",") if c.strip()}
+)
+selected_cuisine = st.sidebar.selectbox("Cuisine Preference", cuisines)
 mode = st.sidebar.selectbox("Ranking Mode", ["hybrid", "content", "popularity"])
 
 tab1, tab2, tab3, tab4 = st.tabs(
@@ -69,6 +85,7 @@ with tab1:
         max_price=float(budget),
         min_rating=float(min_rating),
         area=selected_area,
+        cuisine_filter=selected_cuisine,
         top_k=10,
         mode=mode,
     )
@@ -93,7 +110,13 @@ with tab1:
 with tab2:
     st.subheader("Search Restaurants & Menu Items")
     q = st.text_input("Search keyword (dish, restaurant, or category)", value="dosa")
-    res = rec.search(query=q, max_price=float(budget), area=selected_area, top_k=25)
+    res = rec.search(
+        query=q,
+        max_price=float(budget),
+        area=selected_area,
+        cuisine_filter=selected_cuisine,
+        top_k=25,
+    )
     st.write(f"Found {len(res)} top matches (capped at 25):")
     st.dataframe(res, use_container_width=True)
 
