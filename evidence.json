@@ -1,0 +1,57 @@
+{
+  "dataset": {
+    "source": "Public GitHub Swiggy Bangalore Menu & Restaurant Archive (rahul08Yadav/Swiggy_restuarant_menu_scraping)",
+    "license_note": "No explicit OSI/CC license in source repository; raw CSVs are excluded from git redistribution.",
+    "multi_branch_dedup_note": "Raw restaurant file has 1,948 rows (1,947 unique res_name+Location) across 1,430 unique res_name; menu CSV joins only on res_name, so deduplication keeps the highest-reviewed branch per chain.",
+    "collaborative_filtering_omitted_reason": "No genuine user-item click or order interaction logs are present in the dataset; fabricating synthetic user-interaction matrices was intentionally avoided.",
+    "quality": {
+      "raw_menu_rows": 206390,
+      "raw_restaurant_rows": 1948,
+      "clean_unique_restaurants": 1429,
+      "clean_menu_items": 168425,
+      "merged_catalog_items": 132440,
+      "merged_restaurants": 1109,
+      "restaurants_with_numeric_rating": 785,
+      "restaurants_too_few_ratings": 644,
+      "median_dish_price_inr": 151.0,
+      "mean_dish_price_inr": 213.9,
+      "global_mean_rating": 3.993
+    }
+  },
+  "benchmark_limitation_note": "Proxy metrics across 8 sample queries check query coherence, budget compliance, diversity, and latency; 8 queries do NOT establish general recommendation accuracy without genuine user click/relevance labels.",
+  "recommender_proxy_evaluation": [
+    {
+      "mode": "popularity",
+      "query_token_coherence_at_10": 0.0875,
+      "budget_compliance_pct": 100.0,
+      "intra_list_diversity": 0.921,
+      "avg_unique_restaurants_in_top10": 5.0,
+      "avg_latency_ms": 79.22
+    },
+    {
+      "mode": "content",
+      "query_token_coherence_at_10": 1.0,
+      "budget_compliance_pct": 100.0,
+      "intra_list_diversity": 0.2921,
+      "avg_unique_restaurants_in_top10": 9.0,
+      "avg_latency_ms": 75.53
+    },
+    {
+      "mode": "hybrid",
+      "query_token_coherence_at_10": 1.0,
+      "budget_compliance_pct": 100.0,
+      "intra_list_diversity": 0.2975,
+      "avg_unique_restaurants_in_top10": 9.0,
+      "avg_latency_ms": 79.24
+    }
+  ],
+  "sample_price_comparison_biryani": {
+    "dish_keyword": "biryani",
+    "matching_listings": 3757,
+    "unique_restaurants": 504,
+    "min_price_inr": 40.0,
+    "median_price_inr": 210.0,
+    "max_price_inr": 9979.0
+  },
+  "simulated_unit_economics_note": "Simulated contribution-margin model using configurable assumptions (22% commission, \u20b935 delivery cost, \u20b915 customer fee, 2% PG fee)."
+}
