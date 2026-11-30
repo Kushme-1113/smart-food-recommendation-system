@@ -45,12 +45,12 @@ else:
 
 
 @st.cache_resource
-def load_recommender(path_str: str) -> FoodRecommender:
+def load_recommender(path_str: str, _version: int = 2) -> FoodRecommender:
     df = pd.read_csv(path_str)
     return FoodRecommender(df)
 
 
-rec = load_recommender(str(active_path))
+rec = load_recommender(str(active_path), _version=2)
 catalog = rec.catalog
 
 # Sidebar Filters
