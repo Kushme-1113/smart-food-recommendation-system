@@ -1,5 +1,7 @@
 # Smart Food Recommendation & Price Optimization
 
+**Live Demo:** https://smart-food-recommendation-system-glnbqhetdx7s5lykzpgrrx.streamlit.app/ *(Synthetic 1,200-item catalog public demo — offline 132,440-item metrics preserved in `evidence.json`)*
+
 An explainable food discovery, cross-restaurant price comparison, and simulated contribution-margin application built on **132,440 menu items** across **1,109 restaurants**.
 
 ## 1. Business Problem
